@@ -102,7 +102,7 @@ Notepad++ v7.9.2 Enhancements & bug-fixes:
 27. Fix folder icon display issue in "Folder as Workspace" after "Expand/Collapse All".
 28. Make "Clipboard History" and "Character Panel" togglable.
 29. Fix Find in found results dialog launch failure after macro execution.
-30. Disallow Goto dlg offset option from moving to position inside multi-byte char or between CR and LF.
+30. Disallow Goto dialog offset option from moving to position inside multi-byte char or between CR and LF.
 31. Fix "Go to..." dialog wrong Offset value in empty files.
 32. Prevent corruption possibility when using -p command line parameter in a UTF file.
 33. Improve indent guidelines on non-brace control block languages.
@@ -199,7 +199,7 @@ Notepad++ v7.8.9 Enhancements & bug-fixes:
 1.  Fix Line operations (join lines, split lines, remove duplicate lines and sort lines) doing one too many lines issue.
 2.  Fix the regression of jump line failure via command line (-n).
 3.  Fix URL Hovered colour disappears after modifying any Clickable Link Settings regression.
-4.  Fix URL is not clickable in certain stuation while wrapped is enabled.
+4.  Fix URL is not clickable in certain situation while wrapped is enabled.
 5.  Fix "Save" not working in Windows dialog.
 6.  Fix Flickering cursor after double clicking a found line in find results.
 7.  Fix Found line may not be centered by double clicking in find results, if word wrap is on.
@@ -647,7 +647,7 @@ Notepad++ 7.5.2 new features/enhancements & bug-fixes:
 
 ### 7.5.1
 
-Notepad++ 7.5.1 new featurs/enhancements & bug-fixes:
+Notepad++ 7.5.1 new features/enhancements & bug-fixes:
 
 1.  Fix some excluded language cannot be remembered bug.
 2.  Fix a localization regression bug.
@@ -663,7 +663,7 @@ Notepad++ 7.5.1 new featurs/enhancements & bug-fixes:
 
 ### 7.5
 
-Notepad++ 7.5 new featurs/enhancements & bug-fixes:
+Notepad++ 7.5 new features/enhancements & bug-fixes:
 
 1.  Add new languages support: ASN.1, AviSynth, Blitz Basic, Csound, Erlang, escript, Forth, FreeBASIC, LaTeX, MMIX, Nimrod, nnCron, OScript, PureBasic, Rebol, registry, Rust, SPICE, txt2tags
 2.  Add "Open file in its default viewer" command.
@@ -694,7 +694,7 @@ Updater (Installer only):
 
 ### 7.4.2
 
-Notepad++ 7.4.2 new featurs/enhancements & bug-fixes:
+Notepad++ 7.4.2 new features/enhancements & bug-fixes:
 
 1.  Add SWIFT language support.
 2.  Fix replace in files regression.
@@ -713,7 +713,7 @@ Notepad++ v7.4.1 bug-fixes:
 
 ### 7.4
 
-Notepad++ 7.4 new featurs/enhancements & bug-fixes:
+Notepad++ 7.4 new features/enhancements & bug-fixes:
 
 1.  Add document peek feature (while mouse hovering on tab).
 2.  Add peek on document map feature.
@@ -748,7 +748,7 @@ Updater (Installer only):
 
 ### 7.3.3
 
-Notepad++ 7.3.3 bug-fixs & enhancements:
+Notepad++ 7.3.3 bug-fixes & enhancements:
 
 1.  Fix CIA Hacking Notepad++ issue (https://wikileaks.org/ciav7p1/cms/page_26968090.html).
 2.  Fix mouse wheel to task list scroll crash bug.
@@ -757,20 +757,20 @@ Notepad++ 7.3.3 bug-fixs & enhancements:
 5.  Improve multi-line tab: maintaining the selected tab position.
 6.  Fix add char into word char list bug.
 7.  Add Shift+Enter in Find dialog for searching in the opposite direction.
-8.  Fix a regression that delimiter settings is not retained correctely.
+8.  Fix a regression that delimiter settings is not retained correctly.
 9.  Add clear command button in shortcut mapper.
 10. Enhancement: file extension supported in Load/Save Session dialog if a session file extension is set.
 
 ### 7.3.2
 
-Notepad++ 7.3.2 bug-fixs & enhancements:
+Notepad++ 7.3.2 bug-fixes & enhancements:
 
 1.  Fix crash issue on column mode editor.
 2.  Fix "Use new style save dialog" setting's regression.
 3.  Enhance "Open file" command - open a file from editor zone without selecting its full path.
 4.  Fix word char list settings not applying on next launch issue.
 5.  Fix block uncomment for line comment bug.
-6.  BaanC Language is surpported.
+6.  BaanC Language is supported.
 7.  Add error notification on run dialog.
 8.  Fix the caret position not maintained issue between document move.
 9.  Fix caret goes to wrong position after word completion.
@@ -782,7 +782,7 @@ Notepad++ 7.3.2 bug-fixs & enhancements:
 
 Notepad++ 7.3.1 bug-fix & enhancement:
 
-1.  Fix geneation of MD5 on Unicode bug.
+1.  Fix generation of MD5 on Unicode bug.
 2.  Enhancement : make "Word characters list" customizable.
 
 ### 7.3
@@ -811,7 +811,7 @@ Updater (Installer only):
 Notepad++ 7.2.2 bug-fixes:
 
 1.  Fix auto-updater setting toggles between startups bug.
-2.  Fix "Replace All" button shortcut accelerator in Replce dialog not working regression.
+2.  Fix "Replace All" button shortcut accelerator in Replace dialog not working regression.
 3.  Fix unusual plugin update prompt after upgrade to 7.2.1 version.
 
 ### 7.2.1
@@ -826,7 +826,7 @@ Notepad++ 7.2.1 bug-fixes:
 
 Notepad++ 7.2 enhancements and bug-fixes:
 
-1.  Add option for smart highlighting extension to anothe view.
+1.  Add option for smart highlighting extension to another view.
 2.  Fix Installer for 64-bit fails with argument "/D".
 3.  Fix uninstaller silent mode issue.
 4.  Fix a tab settings regression.
@@ -855,7 +855,7 @@ Notepad++ 7.1 enhancements and bug-fixes:
 6.  Reshow CallTip text on separator character.
 7.  Skip Auto-Complete self-closing HTML tags (<br>, <base>, <track>... etc).
 8.  Fix 2 UI issues for RTL layout.
-9.  Fix Folder as Workspace toolbar button inconsist behaviour.
+9.  Fix Folder as Workspace toolbar button inconsistent behaviour.
 10. Add option to skip word completion on numbers (default: ON).
 11. Fix bookmarks toggled off's bug.
 12. Sort plugin menu by plugin name.
@@ -915,7 +915,7 @@ Updater (Installer only):
 
 Notepad++ v6.9.2 new features and bug-fixes:
 
-1.  Add most wanted feature: Log Mornitoring (tail -f).
+1.  Add most wanted feature: Log Monitoring (tail -f).
 2.  Add new feature: Find in Finder.
 3.  Fix status bar display bug in high dpi environment.
 4.  Fix open in explorer problem while path contain unusual characters.
@@ -1062,14 +1062,14 @@ Notepad++ v6.8.2 bug-fixes:
 
 Notepad++ v6.8.1 bug-fixes:
 
-1.  Fix the Source Code Pro font making OS hanging issue (for some specific hardware congiguration).
+1.  Fix the Source Code Pro font making OS hanging issue (for some specific hardware configuration).
 2.  Make current default font (Source Code Pro) prettier by adding its bold, italic and bold-italic fonts.
-3.  Fix "Restore recent close file" text disappearing issue for some circonstance.
+3.  Fix "Restore recent close file" text disappearing issue for some circumstance.
 4.  Fix snapshot file after saving being always dirty problem.
 5.  Fix document tab moving by clicking close button issue due to splitter inaccuracy.
 6.  Fix a regression of Preferences dialog in which some modified options are not applied immediately.
-7.  Fix inconsistant untitled document name issue (new 0 instead of new 1).
-8.  Fix Macro button on toolbar inconsistant issue at Notepad++ startup.
+7.  Fix inconsistent untitled document name issue (new 0 instead of new 1).
+8.  Fix Macro button on toolbar inconsistent issue at Notepad++ startup.
 
 ### 6.8
 
@@ -1350,7 +1350,7 @@ Notepad++ v6.5.3 new features and bug fixes:
 2.  Enhance sort lines feature: if several lines are selected, only the selected lines are sorted.
 3.  Add hex value column in Ascii Insert Panel.
 4.  Enhance performance: prevent switched-in document from being parsed by function list and by document map while these 2 panels are hidden.
-5.  Fix the bug that modified tab interface colour settings cannot be saved in stylers configurator.
+5.  Fix the bug that modified tab interface colour settings cannot be saved in style configurator.
 6.  Fix text crazy flickering while resizing the frame on a specific position.
 7.  Fix the context menu not shown for the all other users (accounts) in the same PC.
 
@@ -1362,7 +1362,7 @@ Notepad++ v6.5.2 new features and bug fixes:
 1.  Add sort lines feature.
 2.  Make 2 external commands as build-in commands: Open containing folder in Explorer/cmd.
 3.  URL hovered highlighting can be customized.
-4.  Fix the bug that Global Styles are not loaded completely in Stylers Configurator.
+4.  Fix the bug that Global Styles are not loaded completely in Style Configurator.
 5.  Improve php and js parsers in functionList.
 6.  Add panel icons for 6 panels: ascii insertion, clipboard history, doc map, doc switcher, function list and project.
 7.  Fix function list class border determination problem (while open/close symbols are in the comment zone).
@@ -1426,7 +1426,7 @@ Notepad++ v6.4.4 new features and bug fixes:
 2.  Fix UTF-8 (w/o BOM) detection bug.
 3.  Fix line numbers space problem while folding.
 4.  Fix opening file in Notepad++ makes Aero-snapped cancelled.
-5.  Change behaviour: statusbar reports the number of selected characters instead of number of bytes now.
+5.  Change behaviour: status bar reports the number of selected characters instead of number of bytes now.
 6.  Add "close all tab to left" and "close all tab to right" features.
 7.  Add direct access to the tab feature (Ctrl + NumPad).
 8.  Fix macro replaying crash issue.
@@ -1464,8 +1464,8 @@ Notepad++ v6.4.2 new features and bug fixes:
 
 Notepad++ v6.4 new features and bug fixes:
 
-1.  Add Function List Panel (customizable, support C++ and Javascript for the moment).
-2.  Display the error/result in the new added statusbar of Find/Replace dialog instead in popup dialogs.
+1.  Add Function List Panel (customizable, support C++ and JavaScript for the moment).
+2.  Display the error/result in the new added status bar of Find/Replace dialog instead in popup dialogs.
 3.  Add delimiter select by ctrl+Double click feature.
 4.  Add set begin position feature for selection.
 5.  Fix fold all command bug (which folds partially).
@@ -1529,8 +1529,8 @@ Notepad++ v6.3 fixed bugs and added features:
 7.  Fix applying wrong UDL bug while several UDL exist.
 8.  Fix UDL incorrect folding while Unix EOL is used.
 9.  Fix UDL stream comment hanging problem.
-10. Fix UDL multi-part keywords recongnition problem while "Ignore case" is checked.
-11. Fix a UDL number recongnition problem.
+10. Fix UDL multi-part keywords recognition problem while "Ignore case" is checked.
+11. Fix a UDL number recognition problem.
 12. Fix crashing on XP problem in UDL.
 13. Fix the bug that double clicking on tab with 2 views doesn't open new file.
 14. Fix the bug that file cannot be opened via Explorer context menu when Notepad++ is run as administrator.
@@ -1563,22 +1563,22 @@ Notepad++ v6.2.2 fixed bugs and added features:
 
 Notepad++ v6.2.1 fixed bugs:
 
-1.  Fix link hotspot colourising issue.
+1.  Fix link hotspot colorizing issue.
 2.  Fix a regression bug about Configurator GUI: font setting controls are disabled.
 3.  Fix a crash issue due to the inconsistent userDefineLang.xml.
-4.  Fixed bug of UDL2 where "Folder in code" keywords were detected even outside of commnets.
+4.  Fixed bug of UDL2 where "Folder in code" keywords were detected even outside of comments.
 5.  Fixed for the hex number detection bug of UDL2 (for example, 0xfece57 ok, but not 0xfe57ce).
 6.  Fix a crash bug while file path as argument and its length is more than 260 characters.
 
 ### 6.2
 
-Notepad++ v6.2 includes a new User Defined Languge (UDL2) system, the key features of UDL2 are:
+Notepad++ v6.2 includes a new User Defined Language (UDL2) system, the key features of UDL2 are:
 
 1.  More keyword groups were added (more syntax highlighting can be defined):
   - 3 folding groups
   - 8 keyword groups
   - 2 comment groups
-  - 1 number definitons
+  - 1 number definitions
   - 2 operators groups
   - 8 delimiter sets
 2.  Multipart keywords are supported (for example: "else if" can be defined as a single keyword)
@@ -1587,7 +1587,7 @@ Notepad++ v6.2 includes a new User Defined Languge (UDL2) system, the key featur
 5.  Operators and delimiters can be longer than one character.
 6.  The same characters can be used as comments AND operators.
 7.  Comments and delimiters support nesting (even within each other).
-8.  Improvments to Comments include:
+8.  Improvements to Comments include:
   - Comment folding
   - Comment continuation
   - Comment only start at the beginning of line
@@ -1748,7 +1748,7 @@ Notepad++ v5.9.6.1 new features and fixed bugs:
 
 Notepad++ v5.9.6 new features and fixed bugs:
 
-1.  Add a new feature "Adding files recursively from a floder" in Project Manager.
+1.  Add a new feature "Adding files recursively from a folder" in Project Manager.
 2.  Fix a bug in Project Manager regarding open and reload commands.
 
 ### 5.9.5
@@ -1944,9 +1944,9 @@ Notepad++ v5.8 new features and fixed bugs (from v5.7) :
 17. Remove characters count feature from the status bar due to its performance issue with UTF8 file.
 18. Fix crash issue due to themes switching.
 19. Make folding margin hidable.
-20. Add NPPM_GETCURRENTNATIVELANGENCODING, NPPM_ALLOCATECMDID and NPPM_ALLOCATEMARKER message (to get the current native language enconding).
+20. Add NPPM_GETCURRENTNATIVELANGENCODING, NPPM_ALLOCATECMDID and NPPM_ALLOCATEMARKER message (to get the current native language encoding).
 21. Change editing settings saving behaviour : one set of settings are applied in 2 scintilla controls (except zoom).
-22. Add Statistics feature which is accessible from the menu command "Summary..." (under menu "View") and the 2nd zone of statusbar (double click).
+22. Add Statistics feature which is accessible from the menu command "Summary..." (under menu "View") and the 2nd zone of status bar (double click).
 
 Included plugins (Unicode):
 
@@ -2025,7 +2025,7 @@ Notepad++ v5.6.7 new features and fixed bugs (from v5.6.6) :
 1.  Fix "Find in files" crash bug.
 2.  Focus (switch to) the dirty document while asking to save unsaved document when user close Notepad++.
 3.  Fix the bug while giving command C:\NppDir>notepad++ (w/o quote), npp try to open file "notepad++".
-4.  Enlarge regconition of clickable link from "http://" to any URI.
+4.  Enlarge recognition of clickable link from "http://" to any URI.
 5.  Fix the bug while changing the language list in Style Configurator, the "Save and close" button is enabled.
 
 ### 5.6.6
@@ -2045,8 +2045,8 @@ Notepad++ v5.6.5 new features and fixed bugs (from v5.6.4) :
 5.  Add JSP.
 6.  Recover langs.xml while its length is zero.
 7.  Fix "Close Window(s)" in Window dialog bug (if file is dirty and cancel to close).
-8.  Fix finding "\0" or "\x00" issue in find extened mode.
-9.  Add "\u" in find extened mode to find Unicode encoding character(ex. "\u00e9" find 'é').
+8.  Fix finding "\0" or "\x00" issue in find extended mode.
+9.  Add "\u" in find extended mode to find Unicode encoding character(ex. "\u00e9" find 'é').
 
 ### 5.6.4
 
@@ -2067,7 +2067,7 @@ Notepad++ v5.6.3 new features and fixed bugs (from v5.6.2) :
 Notepad++ v5.6.2 new features and fixed bugs (from v5.6.1) :
 
 1.  Fix the Unicode localization file display problem.
-2.  Update templat localization file (english.xml) to v5.6.1.
+2.  Update template localization file (english.xml) to v5.6.1.
 3.  Fix tag highlighting bug while disabling indent guide lines.
 4.  Fix the translated sub menu entries applying on the menu item.
 5.  Display more information while catching of plugins crash.
@@ -2149,7 +2149,7 @@ Notepad++ v5.5.1 new features and fixed bugs (from v5.5) :
 Notepad++ v5.5 new features and fixed bugs (from v5.4.5) :
 
 1.  Update : upgrade Scintilla from v1.78 to v2.01.
-2.  New icon : change from old icon to a cool chamelon icon.
+2.  New icon : change from old icon to a cool chameleon icon.
 3.  New feature : virtual space for column mode.
 4.  New feature : multi-editing / selection.
 5.  New feature : tab settings for per language.
@@ -2239,7 +2239,7 @@ Notepad++ v5.4.2 fixed bugs (from v5.4.1) :
 
 1.  Fix the localization switcher bug while w/o doLocalConf.xml.
 2.  Fix only one document "Move to other view" close Notepad++ instance issue.
-3.  Fix plugin menu boolean check box bug.
+3.  Fix plugin menu Boolean check box bug.
 
 ### 5.4.1
 
@@ -2250,19 +2250,19 @@ Notepad++ v5.4.1 new features and fixed bugs (from v5.4) :
 3.  Make installer update contextMenu.xml (backup the old one then override it with the new one).
 4.  Fix lastRecentFileList localization issue.
 5.  Add readonly change status notification for plugin system.
-6.  Fix Styler Configurator user extension handler.
+6.  Fix Style Configurator user extension handler.
 
 ### 5.4
 
 Notepad++ v5.4 new features and fixed bugs (from v5.3.1) :
 
 1.  Add theme selector to switch styles.xml on the fly, change styles.xml on one click.
-2.  Add google chrome drag and derop tab feature : drag out tab to create a new instance, transfer documents among several instances by drag and drop.
+2.  Add google chrome drag and drop tab feature : drag out tab to create a new instance, transfer documents among several instances by drag and drop.
 3.  Add Mark all extension : user can mark any occurrence with 5 different colours.
 4.  Add new feature : column selection allows to insertion a string by typing characters in sequence (w/o column mode editor).
 5.  Detect UTF16 encoding (BE and LE) w/o BOM.
 6.  Fix crash bug : Double click a file associated with an older version of Notepad++ while a newer version of Notepad++ instance is running.
-7.  lmprove main menu structure (more compact). Language Menu can be compacted as well (optional, in Preference dialog).
+7.  improve main menu structure (more compact). Language Menu can be compacted as well (optional, in Preference dialog).
 8.  Fine numbers margin width is changed dynamically according to the needed space (but keeping at least 3 digits).
 9.  File history list (under the File menu) is limited to 100 characters per item. Longer file names are fitted to 100 characters by replacing path components with ellipses.
 10. Update Scintilla from v1.75 to v1.77.
@@ -2277,7 +2277,7 @@ Notepad++ v5.4 new features and fixed bugs (from v5.3.1) :
 19. Add 2 plugins messages : NPPN_FILEBEFORELOAD and NPPN_FILELOADFAILED.
 20. Fix New document not be switched while double clicking in Find in files result panel.
 21. Fix conversion min to Maj and Maj to min (or vice et versa) in column selection bug.
-22. Fix bug when the find dialog was closed the translucaent shadow remained in Windows 7.
+22. Fix bug when the find dialog was closed the translucent shadow remained in Windows 7.
 23. Fix crash bug of find in files feature.
 24. Add "follow current doc" checkbox in Find in file dialog.
 25. Add the ability of tag match feature to not highlight comment zone in html/xml.
@@ -2333,7 +2333,7 @@ Notepad++ v5.3 new feature and fixed bugs (from v5.2) :
 10. Change behaviour : no popup dialog while closing an unsaved empty untitled document.
 11. Changing "Search result" stylers via Styler Configurator takes visual effect on the fly now.
 12. Fix for L_EXTERNAL in loadSession.
-13. Variable $(CURRENT_WORD) is enlarged to 2039 charraters.
+13. Variable $(CURRENT_WORD) is enlarged to 2039 characters.
 14. Fix the bug the Notepad++ is launched several instances but show nothing.
 15. Fix Find in files regression : The result panel doesn't show Unicode characters correctly.
 
@@ -2468,7 +2468,7 @@ Notepad++ v5.1 fixed bugs and added features (from v5.0.3) :
 2.  Fix crash issue due to the incoherent modification/creation date.
 3.  Enhance Find in files feature : launch in thread, stop as wish.
 4.  Add find/replace dialog memorize capacity.
-5.  Fix "find in all opened files" and "find in files" unicode text search bug.
+5.  Fix "find in all opened files" and "find in files" Unicode text search bug.
 6.  Fix "replace" and "replace all" bug.
 7.  Fix tag match highlighting mismatched bug.
 8.  Make tag match highlighting on non html zone optional.
@@ -2572,9 +2572,9 @@ Notepad++ v5 fixed bugs and added features (from v4.9.2) :
 15. Add "Select all" and "copy" context menu items in Find in files results window.
 16. Fix goto line with command line bug.
 17. Improve smart highlight / mark all / incremental search highlight all visibility
-18. Tabbar's coulours is configurable via Stylers Configurator(Active tab Text, Inactive tab text, Inactive tab background, Active tab focused indicator and Active tab unfocused indicator).
+18. Tabbar's coulours is configurable via Style Configurator(Active tab Text, Inactive tab text, Inactive tab background, Active tab focused indicator and Active tab unfocused indicator).
 19. Add the smart highlight file size limit - 1.5 MB in order to improve the performance.
-20. Add exception handling (dumping filedata).
+20. Add exception handling (dumping file data).
 21. Fix go to line command line bug.
 22. Enhance Find in files and Find in all opened files features' performance.
 23. Fix dialog off screen problem under multi-monitor environment.
@@ -2611,7 +2611,7 @@ Notepad++ v4.9.2 fixed bugs and added features (from v4.8.5) :
 11. Add places bar in save as dialog
 12. Fix non-recognized relative path bug in command line mode (under Dos prompt).
 13. Add 2 messages for doc monitor plugin.
-14. Fix the transparency bug (in Styler Configurator).
+14. Fix the transparency bug (in Style Configurator).
 15. Make search in hidden directory (for Find in files) optional.
 16. Fix the replace bug while replacing nothing.
 17. Fix the F3 searching direction bug.
@@ -2647,7 +2647,7 @@ Notepad++ v4.9.1 fixed bugs and added features (from v4.8.5) :
 11. Add places bar in save as dialog
 12. Fix non-recognized relative path bug in command line mode (under Dos prompt).
 13. Add 2 messages for doc monitor plugin.
-14. Fix the transparency bug (in Styler Configurator).
+14. Fix the transparency bug (in Style Configurator).
 15. Make search in hidden directory (for Find in files) optional.
 16. Fix the replace bug while replacing nothing.
 17. Fix the F3 searching direction bug.
@@ -2681,7 +2681,7 @@ Notepad++ v4.9 fixed bugs and added features (from v4.8.5) :
 11. Add places bar in save as dialog
 12. Fix non-recognized relative path bug in command line mode (under Dos prompt).
 13. Add 2 messages for doc monitor plugin.
-14. Fix the transparency bug (in Styler Configurator).
+14. Fix the transparency bug (in Style Configurator).
 15. Make search in hidden directory (for Find in files) optional.
 
 Included plugins :
@@ -2724,9 +2724,9 @@ Included plugins :
 
 Notepad++ v4.8.2 fixed bugs and added features (from v4.8.1) :
 
-1.  Fix unicode input problem for non-western language.
+1.  Fix Unicode input problem for non-western language.
 2.  Add the capacity (behaviour) of keeping line highlighting even when Notepad++ loss its focus.
-3.  Fix missing fonts problem in font list of Stylers configurator.
+3.  Fix missing fonts problem in font list of Style configurator.
 4.  Fix the hot key problem : make Alt+f+s work again.
 5.  Fix the hardware problem : make keyboard commands (such as "e-mail", "calculator",
 "sound", ...) works again.
@@ -3009,9 +3009,9 @@ Notepad++ v4.3 fixed bugs and added features (from v4.2.2) :
 1.  Fix the crash bug due to the corrupted configuration file (config.xml and session.xml).
 2.  Fix the crash bug while the shortcut command is absent in shortcut.xml.
 3.  Fix the file status auto-detection bug :  a unwanted selection after a pop-up dialog.
-4.  Enhance Styler Configurator : the visual effect is updated immediately while the setting is changing.
-5.  Add Global override feature (in Styler Configurator).
-6.  Fix the bold/italic/underline refresh problem in Stylers Configurator for Scintilla component.
+4.  Enhance Style Configurator : the visual effect is updated immediately while the setting is changing.
+5.  Add Global override feature (in Style Configurator).
+6.  Fix the bold/italic/underline refresh problem in Style Configurator for Scintilla component.
 7.  Add hide lines feature (Menu : View->Hide lines).
 8.  Add new capacity (optional setting in Preferences dialog : Backup/Auto-completion tab) to trigger Auto-Completion(Function Completion or Word completion) automatically .
 9.  The set languages in session are remembered now.
@@ -3063,11 +3063,11 @@ Plugins included in v4.2.2 :
 v4.1.2 fixed bugs and added features (from v4.1.1) :
 
 1.  Fix crash problem of updating v4.1.1 from v3.9 (or previous version).
-2.  Fix the bug of the settings "Remember the last operation directory" : this parameter is remembered by acrossing the sessions.
+2.  Fix the bug of the settings "Remember the last operation directory" : this parameter is remembered by crossing the sessions.
 3.  Fix Ruby source file buffer overflow bug.
 4.  Increase User Define Language keywords buffers from 1024*20 to 1024*30 characters.
 5.  Increase the buffer of Extension defined by user from 20 to 256 characters in Style Configurator.
-6.  Fix the bug of user defined keywords field in Styler configurator.
+6.  Fix the bug of user defined keywords field in Style configurator.
 7.  Add URL "Notepad++ Home", "Notepad++ Project Page", "Online help" and "Forum" into menu.
 
 ### 4.1.1
@@ -3143,14 +3143,14 @@ v4.0 new features and fixed bugs (from v3.9) :
 
 1.  Fix the crash issue.
 2.  Add Docking feature for plugin dialogs.
-3.  Fix the bug that current "open" and "save as" directory are inchanged with the shortcut Ctrl+Tab.
+3.  Fix the bug that current "open" and "save as" directory are unchanged with the shortcut Ctrl+Tab.
 4.  Fix the bug that the new added languages in v3.9 can not be hidden from the language menu.
 5.  Fix the volatile search direction bug.
 6.  Fix the Tab display problem.
 7.  Add Haskell, InnoSetup languages support.
 8.  Add the option to open/save files in the last operation directory.
 9.  Enhance Document switcher (MRU and switch crossing view abilities)
-10. Fix "Find Next" unicode bug for Find Replace Dialog.
+10. Fix "Find Next" Unicode bug for Find Replace Dialog.
 11. Support Unicode in displayed result of Find in files & Find in all opened files.
 12. Add Reload from disk feature.
 13. Fix bug : quite (close or restart Windows) without prompt to save.
@@ -3160,14 +3160,14 @@ v4.0 new features and fixed bugs (from v3.9) :
 
 ### 3.9
 
-02:32 lundi 25 septembre 2006
+02:32 25/09/2006
 
 v3.9 new features and fixed bugs (from v3.8) :
 
-1.  Remember the bookmarks, maitaining of identation, zoom level and visibilities of white space/EOL characters in each saved session.
+1.  Remember the bookmarks, maintaining of indentation, zoom level and visibilities of white space/EOL characters in each saved session.
 2.  Add the capacity to clear read only attribute.
 3.  Fix the reload bug for read-only file.
-4.  Add the capacity to write the files which have the system attribte.
+4.  Add the capacity to write the files which have the system attribute.
 5.  Backup file on each save (optional : verbose mode & normal mode).
 6.  Add the close button for each tab like Opera (optional).
 7.  Add double click on tab to close document feature (optional).
@@ -3200,7 +3200,7 @@ v3.7 new features and fixed bugs (from v3.6) :
 
 1.  Fix UCS2 LE bug.
 2.  Fix search/replace in UTF-8 file problem.
-3.  Fix the bug to paste the EOL which is not conforme to destination document.
+3.  Fix the bug to paste the EOL which is not conform to destination document.
 4.  Add the auto-expansion capacity (reacting on the cursor position) for search feature (Ctrl+F / Ctrl+Alt+I).
 5.  Add the window (document) list feature.
 6.  Add updating file silently feature (to enable it via Preference Dialog).
@@ -3220,14 +3220,6 @@ v3.6 new features and fixed bugs (from v3.5) :
 6.  Make printing parameters customizable : colour, marges, headers and footers.
 7.  Fix the search with match case bug for non latin-1.
 
-1.  Ajout de la boîte de dialogue "Préférence".
-2.  Ajout de la capacité de paramétrer format/encodage/langage pour un nouveau document (dans la boîte de dialogue "Préférence").
-3.  Ajout de la capacité de paramétrer  (cacher ou afficher) les items du menu langage (dans la boîte de dialogue "Préférence").
-4.  Correction du bug d'impression (la couleur de fond de l'entęte et du pied de page).
-5.  Ajout de 2 variables d'environnement pour la boîte de dialogue "Exécution" : $(NAME_PART) and $(EXT_PART).
-6.  Ajout de la capacité de paramétrer les options d'impression : les couleurs, les marges, les entętes et les pieds de page.
-7.  Correction du bug de la recherche avec la casse sensible pour les codages non latin-1.
-
 ### 3.5
 
 v3.5 new features and fixed bugs (from v3.4) :
@@ -3240,13 +3232,6 @@ v3.5 new features and fixed bugs (from v3.4) :
 6.  Add the "incremental search" feature.
 7.  New toolbar feel & look (For the standard icons).
 
-1.  Double clic sur la zone des onglets pour ouvrir un nouveau document (comme dans Firefox)
-2.  Ajout de la commande "appliquer la lecture seule au document courant".
-3.  Correction du bug de garder le répertoire du dernier fichier fermé comme répertoire courant.
-4.  Ajout de la fonctionnalité de copie du chemin d'accčs, du nom du fichier ou du répertoire courant, dans le clipboard.
-5.  Ajout d'un bouton X en haut ŕ droite pour fermer le document courant.
-6.  Ajout de la fonctionnalité de recherche incrémentielle.
-7.  Nouveau look.
 
 ### 3.4
 
@@ -3261,14 +3246,6 @@ v3.4 new features and fixed bugs (from v3.3) :
 7.  Enhance HOME/END key in Wrap text mode.
 8.  Add Always on top feature.
 
-1.  Auto-detection du fichier UTF-8 sans BOM.
-2.  Ajout de la synchronisation du scroll entre 2 vues.
-3.  Ajout des racourcis (couper/copier/coller, annuler/établir...) dans le Gestionaire de racourci.
-4.  Ajout de la capacité d'ouvrir un fichier avec le chemin relatif en ligne de commande.
-5.  Correction du bug de purge la coloration des mots trouvés (dans la boîte de dialogue Rechercher/Remplacer) en mode de text normal.
-6.  Correction du bug de conversion en MAJUSCULE et en minuscule sous windows95/98.
-7.  Amélioration des racourcis début/fin en mode du retour automatique ŕ la ligne.
-8.  Ajout de la fonctionnalité "Toujours devant".
 
 ### 3.3
 
@@ -3285,22 +3262,11 @@ v3.3 new features and fixed bugs (from v3.2) :
 9.  Add customizable styles for line number margin and fold margin.
 10. The shortcut (hot key) assignment for plugin command is supported.
 
-1.  Ajout de la capacité de garder tous les fichiers de configuration de Notepad++ dans son répertoire d'installation.
-2.  Ajout du racourci Alt+F4 ŕ la commande "Exit" (l'utilisateur peut re-définir ce racourci).
-3.  Ajout du racourci Ctrl+Alt+S ŕ la commande "Sauvegarder Sous".
-4.  Ajout d'un bouton dans la boîte de dialogue de Rechercher/Remplacer pour basculer entre 2 boîtes de dialogue.
-5.  Support de heredoc pour php.
-6.  Correction du bug de la fuite de mémoire lors de la fermeture d'un document.
-7.  Amélioration des fonctionnalités de "convertir en minuscule" et de "CONVERTIR EN MAJUSCULE"
-8.  Ajout des langages TCL, Assembler, Ruby, Lisp, Scheme, Properties, Diff, Smalltalk, Postscript et VHDL.
-9.  Ajout de la capacité de parametrer la marge de la ligne de numéro ainsi que de controle du relief
-10. Ajout de la capacité de gérer les racourcis pour les commandes des plugins.
-
 ### 3.2
 
 v3.2 new features and fixed bugs (from v3.1) :
 
-1.  Change the behaviour for nativeLang.xml : nativeLang.xml which in the application directoy will be loaded as the absence of %AppData%\Notepad++\nativeLang.xml.
+1.  Change the behaviour for nativeLang.xml : nativeLang.xml which in the application directory will be loaded as the absence of %AppData%\Notepad++\nativeLang.xml.
 2.  Support XP visual style.
 3.  Fix replace all + direction up bug.
 4.  Fix the bug that scrolls down one line as launching Notepad++ to open a file (double click).
@@ -3308,8 +3274,8 @@ v3.2 new features and fixed bugs (from v3.1) :
 6.  Fix the bug of failing to open the files (by using context menu or double click) with some "special" file names.
 7.  Add "open the last session's files" feature (optional).
 8.  Support the project file (save session and load session)
-9.  Change the interface of Styler Configurator.
-10. Fix the bug that open muli-instance of Notepad++ while opening several files at the first launch.
+9.  Change the interface of Style Configurator.
+10. Fix the bug that open multi-instance of Notepad++ while opening several files at the first launch.
 11. The extensions of User Defined Languages can override the ones of supported languages now.
 
 ### 3.1
@@ -3320,11 +3286,11 @@ v3.1 new features and corrected bugs (from v3.0) :
 2.  Add Find In Files feature.
 3.  Set Current Working Directory according the current editing file.
 4.  Make visible the saved macros and user commands on the menu.
-5.  Fix some fonts non displayed in combobox bug.
+5.  Fix some fonts non displayed in combo box bug.
 6.  Add bi-directional text editing feature.
 7.  Add UI RTL (Right To Left) ability.
 8.  Fix the saving problem for the files with hidden attribute.
-9.  Fix CSS pseudoclass keywords bug.
+9.  Fix CSS pseudo-class keywords bug.
 10. Add header and footer for printing.
 11. Fix the bug that view changes while switch back the previous document (as "wrap text" feature is enable)
 12. Multiple extensions for the same User Defined Language is allowed.
@@ -3336,8 +3302,8 @@ v3.1 new features and corrected bugs (from v3.0) :
 v3.0 new features and corrected bugs (from v2.9) :
 
 1.  Add remapping the shortcuts feature.
-2.  Enhance the macro feature (saving ability, mapping with shorcut).
-3.  Enhance the run command feature (saving ability, mapping with shorcut and insert of environment variables).
+2.  Enhance the macro feature (saving ability, mapping with shortcut).
+3.  Enhance the run command feature (saving ability, mapping with shortcut and insert of environment variables).
 4.  Add "Trim Trailing Space" feature.
 5.  Fix the User Defined Language Dialog splash problem during the launch of Notepad++.
 6.  Fix the Regular Expression Search problem for an empty word.
@@ -3388,7 +3354,7 @@ v2.7 new features and corrected bugs (from v2.6) :
 6.  2 Delimiter Groups are added in the User Language Define System.
 7.  2 functionalities are added - to Upper case and to lower case.
 8.  "Go to matching brace" feature is added.
-9.  Marcro Recording and playing features are added.
+9.  Macro Recording and playing features are added.
 10. A "Replace All" bug is fixed, as well the "Replace All" performance are optimized.
 11. Add new menu item "Open All Recent File".
 12. File Auto-detection is configurable now.
@@ -3402,9 +3368,9 @@ v2.6 new features and corrected bugs (from v2.5) :
 
 1.  Add the File Associations Manager.
 2.  A bug of User Define Language panel is fixed : After creating a new language and restarting Notepad++, all font foreground colors change to white.
-3.  Increse the capacity of User Define Language keyword list : from 1024 bytes to 4096 bytes
+3.  Increase the capacity of User Define Language keyword list : from 1024 bytes to 4096 bytes
 4.  Behaviour issue : fixed the problem that the folded document is unfolded while switching back.
-5.  A fixed bug : the position of document is entirely memoried while swiching among the document.
+5.  A fixed bug : the position of document is entirely memorized while switching among the document.
 6.  New feature for User Language Define System : the comment and comment line symbols can be recognized even the followed character is not a white space (optional to user).
 7.  The behaviour of functionality "Fold all" fixed : From now on, not only the folders, bot also all the sub-folders are collapsed when this command is executed.
 8.  Add features : user can collapse/uncollapse the current level (the caret current position).
@@ -3415,7 +3381,7 @@ v2.6 new features and corrected bugs (from v2.5) :
 13. Add a feature that the case sensitive is an option in User Define Language.
 14. Add full screen toggle feature (F11).
 15. A fixed bug : Infinite search when counting (or marking) words backwards.
-16. A fixed bug : Replce all.
+16. A fixed bug : Replace all.
 17. Add the UI limit of language name for User Define Language Panel.
 
 ### 2.4
@@ -3555,28 +3521,28 @@ v1.6 new features and fixed bugs (from v1.5) :
 
 v1.5 new features and fixed bugs (from v1.4) :
 
-1. Brace and Indent guideline Highlight : When the caret stay beside of one of those symbol "{ } [ ] ( )" the symbol beside of caret and its symetric opposite symbole will be highlighted, as well as the indent guideline in order to locate the bloc more easily.
+1. Brace and Indent guideline Highlight : When the caret stay beside of one of those symbol "{ } [ ] ( )" the symbol beside of caret and its symmetric opposite symbol will be highlighted, as well as the indent guideline in order to locate the bloc more easily.
 
 2. A fixed bug : the incorrect display of line number margin by doing the zoom is corrected.
 
 3. The tooltips for the tool bar are added.
 
-4.  Another fixed bug : The position of the document wasn't restored correctly after closing or drag-and-droping a document.
+4.  Another fixed bug : The position of the document wasn't restored correctly after closing or drag-and-dropping a document.
 
 5. fixed bug again : the Find text dialog didn't memorize the searched words.
 
-6. Syntax HighLighting of asp file is added.
+6. Syntax Highlighting of asp file is added.
 
 ### 1.4
 
 v1.4 change log (from v1.3) :
 
 1. Codepage auto-detection is done. Notepad++ works automatically now under Traditional/Simplified Chinese Windows. as well under Korean and Japanese Windows (ie. the native characters will be displayed correctly).
-2. Bookmark feature is added. User can just click on the bookmark margin (located right side of line number margin) or type Ctrl+F2 to toggle a book mark. To reach the bookmark, type just F2 (Next bookmark) or Shift+F2 (Previous bookmark). To clear all bookmarks, clik the Menu "Search->Clear All bookmarks".
-3. An icon of "wrap the text" is added into the tool bar, Thank to our Art Chief Stephane LE GALL for her esthetic design.
+2. Bookmark feature is added. User can just click on the bookmark margin (located right side of line number margin) or type Ctrl+F2 to toggle a book mark. To reach the bookmark, type just F2 (Next bookmark) or Shift+F2 (Previous bookmark). To clear all bookmarks, click the Menu "Search->Clear All bookmarks".
+3. An icon of "wrap the text" is added into the tool bar.
 4. Syntax highlighting of *.ini is added.
-5. Multi-user configuration system is done. From now on the personal GUI configuration and history are saved in the user directory. Also it's no more need to modify the user configuration file manually, Notepad++ memorizes automatically the current GUI configueration for the next session.
-6. An "pseudo" bug of find string is corrected thanks to our Test & Support Manager Oren BAUM who reported this problem. This "pseudo bug" is that if the user try to find a whatever string just after opening a file (without placing the caret), he will find nothing because the caret is at the end of file. The remedy is Notepad++ puts the caret at the begining of the opened document.
+5. Multi-user configuration system is done. From now on the personal GUI configuration and history are saved in the user directory. Also it's no more need to modify the user configuration file manually, Notepad++ memorizes automatically the current GUI configuration for the next session.
+6. An "pseudo" bug of find string is corrected. This "pseudo bug" is that if the user try to find a whatever string just after opening a file (without placing the caret), he will find nothing because the caret is at the end of file. The remedy is Notepad++ puts the caret at the beginning of the opened document.
 
 ### 1.3
 
@@ -3609,7 +3575,7 @@ Notepad++ is a free source editor with the syntax highlighting.
 It gives also the extra functionality to the general user : colourise the user defined words.
 You can print your source code in color (or whatever you want) if you have a color printer(WYSIWYG).
 Furthermore, Notepad++ have the multi-view feature, that allows user to edit the different document
-in the same time, and even to edit the same document synchronizely in 2 different views.
+in the same time, and even to edit the same synchronized document in 2 different views.
 Notepad++ support the fully drag and drop : not only you can drop the file from explorer to open it,
 but also you can drag and drop a document from a view to another.
 With all the functionalities, Notepad++ runs as fast as Notepad provided by MS Windows.
@@ -3624,7 +3590,7 @@ Notepad++ 1.0 beta release note :
 
 Notepad++ is a Scintilla-based source editor written in C++ with the win32 API (without MFC).
 The aim of Notepad++ is to offer the programmer a better GUI and to offer the general user
-a better customisable Notepad.
+a better customizable Notepad.
 
 Installation :
 Just unzip all the files in the same directory.
