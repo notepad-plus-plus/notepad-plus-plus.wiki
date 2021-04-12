@@ -136,7 +136,7 @@ Notepad++ v7.9.2 Enhancements & bug-fixes:
 27. Fix folder icon display issue in "Folder as Workspace" after "Expand/Collapse All". (Fix [#8912](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8912))
 28. Make "Clipboard History" and "Character Panel" togglable. (Fix [#9094](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9094), [#9078](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9078))
 29. Fix Find in found results dialog launch failure after macro execution. (Fix [#8199](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8199))
-30. Disallow Goto dlg offset option from moving to position inside multi-byte char or between CR and LF. (Fix [#9101](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9101), [#9125](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9125))
+30. Disallow Goto dialog offset option from moving to position inside multi-byte char or between CR and LF. (Fix [#9101](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9101), [#9125](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9125))
 31. Fix "Go to..." dialog wrong Offset value in empty files. (Fix [#9145](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9145))
 32. Prevent corruption possibility when using -p command line parameter in a UTF file. (Fix [#9142](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9145))
 33. Improve indent guidelines on non-brace control block languages. (Fix [#9137](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9137))
@@ -257,7 +257,7 @@ Notepad++ v7.8.9 Enhancements & bug-fixes:
 1.  Fix Line operations (join lines, split lines, remove duplicate lines and sort lines) doing one too many lines issue.
 2.  Fix the regression of jump line failure via command line (-n).
 3.  Fix URL Hovered colour disappears after modifying any Clickable Link Settings regression.
-4.  Fix URL is not clickable in certain stuation while wrapped is enabled.
+4.  Fix URL is not clickable in certain situation while wrapped is enabled.
 5.  Fix "Save" not working in Windows dialog.
 6.  Fix Flickering cursor after double clicking a found line in find results.
 7.  Fix Found line may not be centered by double clicking in find results, if word wrap is on.
@@ -973,7 +973,7 @@ Updater (Installer only):
 ### [7.5.1](http://download.notepad-plus-plus.org/repository/7.x/7.5.1/)
 2017-08-29
 
-Notepad++ 7.5.1 new featurs/enhancements & bug-fixes:
+Notepad++ 7.5.1 new features/enhancements & bug-fixes:
 
 1.  Fix some excluded language cannot be remembered bug.
 2.  Fix a localization regression bug.
@@ -1032,7 +1032,7 @@ Updater (Installer only):
 ### [7.4.2](http://download.notepad-plus-plus.org/repository/7.x/7.4.2/)
 2017-06-18
 
-Notepad++ 7.4.2 new featurs/enhancements & bug-fixes:
+Notepad++ 7.4.2 new features/enhancements & bug-fixes:
 
 1.  Add SWIFT language support.
 2.  Fix replace in files regression.
@@ -1111,7 +1111,7 @@ Updater (Installer only):
 ### [7.3.3](http://download.notepad-plus-plus.org/repository/7.x/7.3.3/)
 2017-03-08
 
-Notepad++ 7.3.3 bug-fixs & enhancements:
+Notepad++ 7.3.3 bug-fixes & enhancements:
 
 1.  Fix CIA Hacking Notepad++ issue (https://wikileaks.org/ciav7p1/cms/page_26968090.html).
 2.  Fix mouse wheel to task list scroll crash bug.
@@ -1120,7 +1120,7 @@ Notepad++ 7.3.3 bug-fixs & enhancements:
 5.  Improve multi-line tab: maintaining the selected tab position.
 6.  Fix add char into word char list bug.
 7.  Add Shift+Enter in Find dialog for searching in the opposite direction.
-8.  Fix a regression that delimiter settings is not retained correctely.
+8.  Fix a regression that delimiter settings is not retained correctly.
 9.  Add clear command button in shortcut mapper.
 10. Enhancement: file extension supported in Load/Save Session dialog if a session file extension is set.
 
@@ -1138,14 +1138,14 @@ Updater (Installer only):
 ### [7.3.2](http://download.notepad-plus-plus.org/repository/7.x/7.3.2/)
 2017-02-13
 
-Notepad++ 7.3.2 bug-fixs & enhancements:
+Notepad++ 7.3.2 bug-fixes & enhancements:
 
 1.  Fix crash issue on column mode editor.
 2.  Fix "Use new style save dialog" setting's regression.
 3.  Enhance "Open file" command - open a file from editor zone without selecting its full path.
 4.  Fix word char list settings not applying on next launch issue.
 5.  Fix block uncomment for line comment bug.
-6.  BaanC Language is surpported.
+6.  BaanC Language is supported.
 7.  Add error notification on run dialog.
 8.  Fix the caret position not maintained issue between document move.
 9.  Fix caret goes to wrong position after word completion.
@@ -1169,7 +1169,7 @@ Updater (Installer only):
 
 Notepad++ 7.3.1 bug-fix & enhancement:
 
-1.  Fix geneation of MD5 on Unicode bug.
+1.  Fix generation of MD5 on Unicode bug.
 2.  Enhancement : make "Word characters list" customizable.
 
 Included plugins:
@@ -1211,7 +1211,7 @@ Updater (Installer only):
 Notepad++ 7.2.2 bug-fixes:
 
 1.  Fix auto-updater setting toggles between startups bug.
-2.  Fix "Replace All" button shortcut accelerator in Replce dialog not working regression.
+2.  Fix "Replace All" button shortcut accelerator in Replace dialog not working regression.
 3.  Fix unusual plugin update prompt after upgrade to 7.2.1 version.
 
 Included plugins:
@@ -1344,7 +1344,7 @@ Updater (Installer only):
 
 Notepad++ v6.9.2 new features and bug-fixes:
 
-1.  Add most wanted feature: Log Mornitoring (tail -f).
+1.  Add most wanted feature: Log Monitoring (tail -f).
 2.  Add new feature: Find in Finder.
 3.  Fix status bar display bug in high dpi environment.
 4.  Fix open in explorer problem while path contain unusual characters.
@@ -2096,7 +2096,7 @@ Notepad++ v6.5.3 new features and bug fixes:
 2.  Enhance sort lines feature: if several lines are selected, only the selected lines are sorted.
 3.  Add hex value column in Ascii Insert Panel.
 4.  Enhance performance: prevent switched-in document from being parsed by function list and by document map while these 2 panels are hidden.
-5.  Fix the bug that modified tab interface colour settings cannot be saved in stylers configurator.
+5.  Fix the bug that modified tab interface colour settings cannot be saved in style configurator.
 6.  Fix text crazy flickering while resizing the frame on a specific position.
 7.  Fix the context menu not shown for the all other users (accounts) in the same PC.
 
@@ -2117,7 +2117,7 @@ Notepad++ v6.5.2 new features and bug fixes:
 1.  Add sort lines feature.
 2.  Make 2 external commands as build-in commands: Open containing folder in Explorer/cmd.
 3.  URL hovered highlighting can be customized.
-4.  Fix the bug that Global Styles are not loaded completely in Stylers Configurator.
+4.  Fix the bug that Global Styles are not loaded completely in Style Configurator.
 5.  Improve php and js parsers in functionList.
 6.  Add panel icons for 6 panels: ascii insertion, clipboard history, doc map, doc switcher, function list and project.
 7.  Fix function list class border determination problem (while open/close symbols are in the comment zone).
