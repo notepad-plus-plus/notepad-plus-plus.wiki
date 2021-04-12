@@ -1,7 +1,5 @@
 # The changelog for all versions of Notepad++
 
-All `.log` files available in the [change folder](https://github.com/ArkadiuszMichalski/NPP_tools/tree/main/_change). You can also download the whole files as [change_from_1.0_to_7.9.5.zip](https://github.com/ArkadiuszMichalski/NPP_tools/blob/main/_change/change_from_1.0_to_7.9.5.zip).
-
 Links to particular leading versions:
 - [7.x](#7x)
 - [6.x](#6x)
@@ -11,146 +9,204 @@ Links to particular leading versions:
 - [2.x](#2x)
 - [1.x](#1x)
 
-## 7.x
 
-### 7.9.5
+## [7.x](http://download.notepad-plus-plus.org/repository/7.x/)
+
+
+### [7.9.5](http://download.notepad-plus-plus.org/repository/7.x/7.9.5/)
+2021-03-23
 
 Notepad++ v7.9.5 bug-fixes:
 
-1.  Fix Notepad++ not starting up due to SaveAsAdmin plugin (for installer package).
-2.  Fix UNC path with quotes handling in folder & file Open/Save dialog.
-3.  Fix file doesn't save as extension type on Windows 7.
+1.  Fix Notepad++ not starting up due to SaveAsAdmin plugin (for installer package). (Fix [#9514](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9514))
+2.  Fix UNC path with quotes handling in folder & file Open/Save dialog. (Fix [#9582](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9582))
+3.  Fix file doesn't save as extension type on Windows 7. (Fix [#9657](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9657))
 
-### 7.9.4
+Included plugins:
+
+1.  NppExport v0.2.9
+2.  Converter 4.2.1
+3.  Mime Tool 2.5
+
+Updater (Installer only):
+
+* WinGup (for Notepad++) v5.1.3
+
+### [7.9.4](http://download.notepad-plus-plus.org/repository/7.x/7.9.4/)
+2021-03-15
 
 Notepad++ v7.9.4 Enhancements & bug-fixes:
 
-1.  Upgrade Scintilla from v4.2.0 to v4.4.6.
-2.  Fix DPI scaling broken while dragging Notepad++ into the 2nd monitor regression.
-3.  Add "Find in Projects" feature.
-4.	Fix project workspace changes lost on save cancel issue.
-5.  Fix folder picker not being launched issue because provided directory is invalid.
-6.  Fix network path (UNC path) not working in file dialog.
-7.  Fix shortcut name more than 64 characters makes a menu entry empty name issue.
-8.  Fix extension appending issue in file dialog.
-9.  Fix file not turning to modified state (with Session Manager plugin) bug after its content being changed.
-10. Add an option to mute all sounds in preferences dialog.
-11. Make JSON auto-indent for brace.
+1.  Upgrade Scintilla from v4.2.0 to v4.4.6. (Implement [#9550](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9550))
+2.  Fix DPI scaling broken while dragging Notepad++ into the 2nd monitor regression. (Fix [#9513](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9513), [#9579](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9579))
+3.  Add "Find in Projects" feature. (Implement [#8125](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8125))
+4.	Fix project workspace changes lost on save cancel issue. (Fix [#9605](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9605))
+5.  Fix folder picker not being launched issue because provided directory is invalid. (Fix [#9569](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9569))
+6.  Fix network path (UNC path) not working in file dialog. (Fix [#9527](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9527))
+7.  Fix shortcut name more than 64 characters makes a menu entry empty name issue. (Fix [#9556](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9556))
+8.  Fix extension appending issue in file dialog. (Fix [#9510](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9510))
+9.  Fix file not turning to modified state (with Session Manager plugin) bug after its content being changed. (Fix [#9475](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9475))
+10. Add an option to mute all sounds in preferences dialog. (Fix [#7950](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/7950))
+11. Make JSON auto-indent for brace. (Fix [#9499](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9499))
 
 More fixes & implementations detail:
 https://notepad-plus-plus.org/downloads/v7.9.4/
 
-### 7.9.3
+Included plugins:
+
+1.  NppExport v0.2.9
+2.  Converter 4.2.1
+3.  Mime Tool 2.5
+
+Updater (Installer only):
+
+* WinGup (for Notepad++) v5.1.3
+
+### [7.9.3](http://download.notepad-plus-plus.org/repository/7.x/7.9.3/)
+2021-02-15
 
 Notepad++ v7.9.3 Enhancements & bug-fixes:
 
-1.  Discontinued support for Windows XP due to technical reasons. Notepad++ 7.9.2 is the last version to run on Windows XP.
-2.  Upgrade Notepad++ License: update GPL version from v2 to v3.
-3.  Fix the regression of copying line data from search results.
-4.  Fix "Print Line Number" preference is ignored for printing regression.
-5.  Fix a regression in Chinese Simplified localization.
-6.  Fix dockable panels not being displayed regression due to multi-instance mode activation.
-7.  Make split-lines feature work again with multi-edge rightmost specified edge.
-8.  Enhance modern style file dialog for allowing UNIX style file path.
-9.  Use the modern browse folder dialog to get folder path.
-10. Improve option for setting save dialog filter to All Types.
-11. Add ability to delete entries from combo box history in Find dialog with DELETE key.
-12. Fix lost session issue on Windows reboot/shutdown.
-13. Add "save Folder as Workspace in session" option in save session dialog.
-14. Make value dialog height accurate in any DPI.
-15. Fix issue that Switch-To-Panel keyboard shortcuts cannot be used in context menu.
-16. Fix a memory leak issue.
-17. Fix blurry display problem on an extended monitor.
-18. Fix incompatible plugin not being deleted issue.
+1.  Discontinued support for Windows XP due to [technical reasons](https://github.com/notepad-plus-plus/notepad-plus-plus/pull/9378). Notepad++ 7.9.2 is the last version to run on Windows XP. ([Ref](https://github.com/notepad-plus-plus/notepad-plus-plus/blob/master/SUPPORTED_SYSTEM.md))
+2.  Upgrade Notepad++ License: update GPL version from v2 to v3. (Fix [#9425](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9425))
+3.  Fix the regression of copying line data from search results. (Fix [#9334](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9334))
+4.  Fix "Print Line Number" preference is ignored for printing regression. (Fix [#9379](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9379))
+5.  Fix a regression in Chinese Simplified localization. (Fix [#9329](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9329))
+6.  Fix dockable panels not being displayed regression due to multi-instance mode activation. (Fix [#9341](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9341), [#9363](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9363))
+7.  Make split-lines feature work again with multi-edge rightmost specified edge. (Fix [#8262](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8262))
+8.  Enhance modern style file dialog for allowing UNIX style file path. (Fix [#9374](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9374))
+9.  Use the modern browse folder dialog to get folder path. (Fix [#8513](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8513))
+10. Improve option for setting save dialog filter to All Types. (Fix [#9325](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9325))
+11. Add ability to delete entries from combo box history in Find dialog with DELETE key. (Implement [#9366](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9366))
+12. Fix lost session issue on Windows reboot/shutdown. (Fix [#7839](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/7839))
+13. Add "save Folder as Workspace in session" option in save session dialog. (Implement [#9165](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9165))
+14. Make value dialog height accurate in any DPI. (Fix [#8443](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8443))
+15. Fix issue that Switch-To-Panel keyboard shortcuts cannot be used in context menu. (Fix [#9435](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9435))
+16. Fix a memory leak issue. ([Ref](https://github.com/notepad-plus-plus/notepad-plus-plus/commit/a2ee3e6254c13edc08c4088dc80250079fc16e35))
+17. Fix blurry display problem on an extended monitor. (Fix [#8115](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8115))
+18. Fix incompatible plugin not being deleted issue. (Fix [#9377](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9377))
 19. Synchronize GUP localization file (if available) with Notepad++ in installer.
 20. Enhance “No update” dialog with the download page link in the Notepad++ updater.
-21. Fix NPPM_SETLINENUMBERWIDTHMODE API not working issue.
+21. Fix NPPM_SETLINENUMBERWIDTHMODE API not working issue. (Fix [#9338](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9338))
 
 More fixes & implementations detail:
 https://notepad-plus-plus.org/downloads/v7.9.3/
 
-### 7.9.2
+Included plugins:
+
+1.  NppExport v0.2.9
+2.  Converter 4.2.1
+3.  Mime Tool 2.5
+
+Updater (Installer only):
+
+* WinGup (for Notepad++) v5.1.2
+
+### [7.9.2](http://download.notepad-plus-plus.org/repository/7.x/7.9.2/)
+2021-01-01
 
 Notepad++ v7.9.2 Enhancements & bug-fixes:
 
-1.  Fix regression of auto-Indent.
-2.  Add custom URI schemes ability.
-3.  Improve URL parser: fix apostrophe in an URL issue.
-4.  Add context menu with "Copy link" ability.
-5.  Add color samples on menu items for styling features.
-6.  Add "-settingsDir" argument for overriding default settings path.
-7.  Fix crash while exit command issued by plugin.
-8.  Fix several bugs of PHP parser rule for function list.
-9.  Move "Normal Text" to top in Languages Menu.
-10. Add new API NPPM_GETSETTINGSONCLOUDPATH for plugins.
-11. Add an option for displaying constant line number width.
-12. Fix function list is empty with new user profile in the same PC issue.
-13. Fix single-quoted string being badly recognized as attribute value in XML.
-14. Fix docked panels appear with "-nosession" cmd line parameters.
-15. Improve text selection after Replace All In Selection operation.
-16. Add the number of total documents on windows dialog's title bar.
-17. Fix scroll to last line problem after main window resizing.
-18. Fix Plugin admin display UTF-8 issue in its description.
-19. Fix Search result's text direction (RTL) not always synchronized with main edit zone's one issue.
-20. Fix dockable panels display issue in RTL direction.
-21. Fix Search result line number highlighting inaccurate issue.
-22. Make "Line" preceding each line number on Search Results translatable.
-23. Fix menu check marks not being removed after closing "Clipboard History" and "Character Panel" panels.
-24. Fix command line arguments -p, -n & -c negative value's undefined behaviour.
-25. Add new Margin/Border/Edge sub-page in Preferences.
-26. Fix find in files failure issue due to directory path with leading/trailing spaces.
-27. Fix folder icon display issue in "Folder as Workspace" after "Expand/Collapse All".
-28. Make "Clipboard History" and "Character Panel" togglable.
-29. Fix Find in found results dialog launch failure after macro execution.
-30. Disallow Goto dialog offset option from moving to position inside multi-byte char or between CR and LF.
-31. Fix "Go to..." dialog wrong Offset value in empty files.
-32. Prevent corruption possibility when using -p command line parameter in a UTF file.
-33. Improve indent guidelines on non-brace control block languages.
-34. Prevent names of untitled tabs from duplication.
-35. Add tooltips for Folder as Workspace 3 commands.
-36. Fix "SCI_NEWLINE" inside a macro not working issue.
-37. Fix bug where search-results won't open 'new 1' file.
-38. Fix tab close button remain pushed issue.
-39. Enhance ghost typing command line argument feature - using white space directly instead of %20.
+1.  Fix regression of auto-Indent. (Fix [#9113](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9113))
+2.  Add custom URI schemes ability. (Fix [#9155](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9155))
+3.  Improve URL parser: fix apostrophe in an URL issue. (Fix [#9031](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9031))
+4.  Add context menu with "Copy link" ability. (Implement [#2435](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/2435))
+5.  Add color samples on menu items for styling features. (Fix [#8983](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8983))
+6.  Add "-settingsDir" argument for overriding default settings path. (Implement [#4696](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/4696))
+7.  Fix crash while exit command issued by plugin. (Fix [#9082](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9082))
+8.  Fix several bugs of PHP parser rule for function list. (Fix [#3321](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/3321), [#5045](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/5045), [#4627](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/4627), [#4606](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/4606), [#8855](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8855), [#4208](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/4208), [#981](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/981), [#2522](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/2522), [#1103](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/1103), [#4712](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/4712), [#3560](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/3560), [#5150](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/5150), [#4606](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/4606))
+9.  Move "Normal Text" to top in Languages Menu. (Implement [#7746](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/7746), [#8277](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8277))
+10. Add new API NPPM_GETSETTINGSONCLOUDPATH for plugins. (Implement [#9168](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9168))
+11. Add an option for displaying constant line number width. (Implement [#5670](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/5670))
+12. Fix function list is empty with new user profile in the same PC issue. (Fix [#9134](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9134))
+13. Fix single-quoted string being badly recognized as attribute value in XML. (Fix [#3403](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/3403))
+14. Fix docked panels appear with "-nosession" cmd line parameters. (Fix [#8005](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8005))
+15. Improve text selection after Replace All In Selection operation. (Fix [#9270](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9270))
+16. Add the number of total documents on windows dialog's title bar. (Implement [#8338](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8338))
+17. Fix scroll to last line problem after main window resizing. (Fix [#9123](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9123))
+18. Fix Plugin admin display UTF-8 issue in its description. (Fix [#9266](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9266))
+19. Fix Search result's text direction (RTL) not always synchronized with main edit zone's one issue. (Fix [#9241](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9241))
+20. Fix dockable panels display issue in RTL direction. (Fix [#9241](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9241))
+21. Fix Search result line number highlighting inaccurate issue. (Fix [#9224](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9224))
+22. Make "Line" preceding each line number on Search Results translatable. (Fix [#9224](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9224))
+23. Fix menu check marks not being removed after closing "Clipboard History" and "Character Panel" panels. (Fix [#9216](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9216))
+24. Fix command line arguments -p, -n & -c negative value's undefined behaviour. (Fix [#9146](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9146))
+25. Add new Margin/Border/Edge sub-page in Preferences. (Implement [#8896](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8896))
+26. Fix find in files failure issue due to directory path with leading/trailing spaces. (Fix [#9199](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9199))
+27. Fix folder icon display issue in "Folder as Workspace" after "Expand/Collapse All". (Fix [#8912](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8912))
+28. Make "Clipboard History" and "Character Panel" togglable. (Fix [#9094](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9094), [#9078](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9078))
+29. Fix Find in found results dialog launch failure after macro execution. (Fix [#8199](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8199))
+30. Disallow Goto dlg offset option from moving to position inside multi-byte char or between CR and LF. (Fix [#9101](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9101), [#9125](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9125))
+31. Fix "Go to..." dialog wrong Offset value in empty files. (Fix [#9145](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9145))
+32. Prevent corruption possibility when using -p command line parameter in a UTF file. (Fix [#9142](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9145))
+33. Improve indent guidelines on non-brace control block languages. (Fix [#9137](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9137))
+34. Prevent names of untitled tabs from duplication. (Fix [#9119](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9119))
+35. Add tooltips for Folder as Workspace 3 commands. (Fix [#8325](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8325))
+36. Fix "SCI_NEWLINE" inside a macro not working issue. (Fix [#5571](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/5571))
+37. Fix bug where search-results won't open 'new 1' file. (Fix [#8461](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8461), [#9098](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9098))
+38. Fix tab close button remain pushed issue. (Fix [#7750](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/7750))
+39. Enhance ghost typing command line argument feature - using white space directly instead of %20. ([Commit](https://github.com/notepad-plus-plus/notepad-plus-plus/commit/f617325006e7b7f22340b0a49f60a82e3d0392b4))
 
 More fixes & implementations detail:
 https://notepad-plus-plus.org/downloads/v7.9.2/
 
-### 7.9.1
+Included plugins:
+
+1.  NppExport v0.2.9
+2.  Converter 4.2.1
+3.  Mime Tool 2.5
+
+Updater (Installer only):
+
+* WinGup (for Notepad++) v5.1.1
+
+### [7.9.1](http://download.notepad-plus-plus.org/repository/7.x/7.9.1/)
+2020-11-02
 
 Notepad++ v7.9.1 Enhancements & bug-fixes:
 
-1.  Fix NUL file-corruption bug after Windows shutdown brutally.
-2.  Fix inaccurate URL detection by replacing a new URL parser.
-3.  Fix RegEx look behind operations and \A and and \b and \z.
-4.  Split functionList.xml into multifile in "functionList" Folder.
-5.  Make tray icon work again in administrator mode.
-6.  Fix dialogs & floating dockable panels don't minimize to system tray issue.
-7.  Add alternative icon set for tab bar.
-8.  Add ability to remove any duplicate lines in a document, keeping the first occurrence.
-9.  Fix incorrect icon for monitoring status in Document list panel and in Document switcher.
-10. Add copy marked text & styled text to clipboard commands to menu.
-11. Fix find-all-open-docs not finding all matches in ANSI files.
-12. Display long lines better in Find-result panel by increasing its max length to 2048.
-13. Fix double clicking on find result line not working.
-14. Fix Find-result rclick-Copy incomplete data bug.
-15. Add case insensitive lines sorting.
-16. Add "Open Containing Folder as Workspace" command in main menu and in context menu of tabs.
-17. Enhance Sel info of status bar.
-18. Add new option for save type of normal text files in Save dialog.
-19. Fix file path truncated issue in save confirmation dialog.
-20. Fix auto-Indent not working for PowerShell.
-21. Allow setting of background color for bookmark margin.
-22. Fix smart-highlighting not applying to cloned view.
-23. Fix smart highlight issue related to EOF.
-24. Fix closing file in 2nd view not removed from Doc Switcher.
-25. Add Delete keystroke to remove selected root from Folder as Workspace.
-26. Add TAB keystroke in Function List to switch between search field and list.
-27. Add ESC keystroke in Function List to switch to edit window.
-28. Add ESC keystroke to close Search Results Window.
-29. Fix data-prefixed attributes are not recognized in HTML.
+1.  Fix NUL file-corruption bug after Windows shutdown brutally. (Fix [#6133](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/6133))
+2.  Fix inaccurate URL detection by replacing a new URL parser. (Fix [#3912](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/3912), [#3353](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/3353), [#4643](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/4643), [#5029](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/5029), [#6155](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/6155), [#7791](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/7791), [#8634](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8634))
+3.  Fix RegEx look behind operations and \A and and \b and \z. (Fix [#713](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/713), [#1870](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/1870), [#2216](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/2216), [#2360](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/2360), [#9004](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9004), [#4855](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/4855))
+4.  Split functionList.xml into multifile in "functionList" Folder. (Implement [#4896](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/4896))
+5.  Make tray icon work again in administrator mode. (Fix [#8528](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8528))
+6.  Fix dialogs & floating dockable panels don't minimize to system tray issue. (Fix [#9044](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9044), [#8928](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8928))
+7.  Add alternative icon set for tab bar. (Implement [#8068](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8068))
+8.  Add ability to remove any duplicate lines in a document, keeping the first occurrence. (Fix [#8965](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8965))
+9.  Fix incorrect icon for monitoring status in Document list panel and in Document switcher. (Fix [#8783](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8783))
+10. Add copy marked text & styled text to clipboard commands to menu. (Implement [#8943](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8943), [#6095](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/6095))
+11. Fix find-all-open-docs not finding all matches in ANSI files. (Fix [#8901](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8901))
+12. Display long lines better in Find-result panel by increasing its max length to 2048. (Fix [#7723](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/7723))
+13. Fix double clicking on find result line not working. (Fix [#9009](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9009), [#8525](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8525))
+14. Fix Find-result rclick-Copy incomplete data bug. (Fix [#8801](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8801))
+15. Add case insensitive lines sorting. (Fix [#4479](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/4479))
+16. Add "Open Containing Folder as Workspace" command in main menu and in context menu of tabs. (Implement [#3028](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/3028))
+17. Enhance Sel info of status bar. (Fix [#8524](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8524))
+18. Add new option for save type of normal text files in Save dialog. (Fix [#8866](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8866))
+19. Fix file path truncated issue in save confirmation dialog. (Fix [#8812](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8812))
+20. Fix auto-Indent not working for PowerShell. (Fix [#9049](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9049))
+21. Allow setting of background color for bookmark margin. (Fix [#8833](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8833))
+22. Fix smart-highlighting not applying to cloned view. (Fix [#7910](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/7910))
+23. Fix smart highlight issue related to EOF. (Fix [#8908](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8908))
+24. Fix closing file in 2nd view not removed from Doc Switcher. (Fix [#8800](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8800))
+25. Add Delete keystroke to remove selected root from Folder as Workspace. (Fix [#8960](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8960))
+26. Add TAB keystroke in Function List to switch between search field and list. (Fix [#8665](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8665))
+27. Add ESC keystroke in Function List to switch to edit window. (Fix [#8886](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8886))
+28. Add ESC keystroke to close Search Results Window. (Implement [#2946](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/2946))
+29. Fix data-prefixed attributes are not recognized in HTML. (Fix [#6200](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/6200))
 
-### 7.9
+Included plugins:
+
+1.  NppExport v0.2.9
+2.  Converter 4.2.1
+3.  Mime Tool 2.5
+
+Updater (Installer only):
+
+* WinGup (for Notepad++) v5.1.1
+
+### [7.9](http://download.notepad-plus-plus.org/repository/7.x/7.9/)
+2020-09-28
 
 Notepad++ v7.9 Enhancements & bug-fixes:
 
@@ -159,7 +215,7 @@ Notepad++ v7.9 Enhancements & bug-fixes:
 3.  Fix Monitoring & document auto-update not scrolling to the end of the file with Word wrap enabled issue.
 4.  Fix mouse cursor flicker while hovering URLs.
 5.  Add back hovered blue underlined URLs.
-6.  Enhance C++, Perl, Python parsers and add VHDL in Function List.
+6.  Enhance C++, Perl, Python parsers and add VHDL in Function List. 
 7.  Improve some ambiguous commands naming in Shortcut Mapper.
 8.  Add an option to prevent right click from canceling selection.
 9.  Add ability to sort lines randomly.
@@ -188,25 +244,38 @@ Included plugins:
 2.  Converter 4.2.1
 3.  Mime Tool 2.5
 
+
 Updater (Installer only):
 
 * WinGup (for Notepad++) v5.1.1
 
-### 7.8.9
+### [7.8.9](http://download.notepad-plus-plus.org/repository/7.x/7.8.9/)
+2020-07-16
 
 Notepad++ v7.8.9 Enhancements & bug-fixes:
 
 1.  Fix Line operations (join lines, split lines, remove duplicate lines and sort lines) doing one too many lines issue.
 2.  Fix the regression of jump line failure via command line (-n).
 3.  Fix URL Hovered colour disappears after modifying any Clickable Link Settings regression.
-4.  Fix URL is not clickable in certain situation while wrapped is enabled.
+4.  Fix URL is not clickable in certain stuation while wrapped is enabled.
 5.  Fix "Save" not working in Windows dialog.
 6.  Fix Flickering cursor after double clicking a found line in find results.
 7.  Fix Found line may not be centered by double clicking in find results, if word wrap is on.
 8.  Fix wrong horizontal scroll bar position after restoring Window position.
 9.  Fix Find result window output TAB-width incoherent issue.
 
-### 7.8.8
+Included plugins:
+
+1.  NppExport v0.2.9
+2.  Converter 4.2.1
+3.  Mime Tool 2.5
+
+Updater (Installer only):
+
+* WinGup (for Notepad++) v5.1.1
+
+### [7.8.8](http://download.notepad-plus-plus.org/repository/7.x/7.8.8/)
+2020-06-28
 
 Notepad++ v7.8.8 Enhancements & bug-fixes:
 
@@ -223,7 +292,18 @@ Notepad++ v7.8.8 Enhancements & bug-fixes:
 11. Fix block selection cursor wrong positions after typing TAB.
 12. Add confirmation prompt to "Replace all in all opened documents" command to avoid PBKAC.
 
-### 7.8.7
+Included plugins:
+
+1.  NppExport v0.2.9
+2.  Converter 4.2.1
+3.  Mime Tool 2.5
+
+Updater (Installer only):
+
+* WinGup (for Notepad++) v5.1.1
+
+### [7.8.7](http://download.notepad-plus-plus.org/repository/7.x/7.8.7/)
+2020-06-08
 
 Notepad++ v7.8.7 Enhancements & bug-fixes:
 
@@ -247,7 +327,18 @@ Notepad++ v7.8.7 Enhancements & bug-fixes:
 18. Fix bug of Mark clearing in selection mode.
 19. Fix auto-completion suggest the same word while the word being modified.
 
-### 7.8.6
+Included plugins:
+
+1.  NppExport v0.2.9
+2.  Converter 4.2.1
+3.  Mime Tool 2.5
+
+Updater (Installer only):
+
+* WinGup (for Notepad++) v5.1.1
+
+### [7.8.6](http://download.notepad-plus-plus.org/repository/7.x/7.8.6/)
+2020-04-20
 
 Notepad++ v7.8.6 Enhancement & bug-fixes:
 
@@ -259,7 +350,18 @@ Notepad++ v7.8.6 Enhancement & bug-fixes:
 6.  Add support of smart-indenting for Perl and Rust.
 7.  Make recorded macro (IDC_FINDNEXT & IDC_FINDPREV)retro-compatible up to 7.8.4.
 
-### 7.8.5
+Included plugins:
+
+1.  NppExport v0.2.9
+2.  Converter 4.2.1
+3.  Mime Tool 2.5
+
+Updater (Installer only):
+
+* WinGup (for Notepad++) v5.1.1
+
+### [7.8.5](http://download.notepad-plus-plus.org/repository/7.x/7.8.5/)
+2020-03-06
 
 Notepad++ v7.8.5 Enhancement & bug-fixes:
 
@@ -272,14 +374,36 @@ Notepad++ v7.8.5 Enhancement & bug-fixes:
 7.  Make "View Current File in(browser)" commands macro recordable.
 8.  Add external sound control capability for unsuccessful search (in Find dialog) bell.
 
-### 7.8.4
+Included plugins:
+
+1.  NppExport v0.2.9
+2.  Converter 4.2.1
+3.  Mime Tool 2.5
+
+Updater (Installer only):
+
+* WinGup (for Notepad++) v5.1.1
+
+### [7.8.4](http://download.notepad-plus-plus.org/repository/7.x/7.8.4/)
+2020-01-30
 
 Notepad++ v7.8.4 bug-fixes:
 
 1.  Fix regression of double clicking a found in files result while Word-Wrap is on.
 2.  Fix HashFromDlg title bar localization issue.
 
-### 7.8.3
+Included plugins:
+
+1.  NppExport v0.2.9
+2.  Converter 4.2.1
+3.  Mime Tool 2.5
+
+Updater (Installer only):
+
+* WinGup (for Notepad++) v5.1.1
+
+### [7.8.3](http://download.notepad-plus-plus.org/repository/7.x/7.8.3/)
+2020-01-16
 
 Notepad++ v7.8.3 enhancements and bug-fixes:
 
@@ -298,7 +422,18 @@ Notepad++ v7.8.3 enhancements and bug-fixes:
 13. Fix "Close All Unchanged" not working issue for sub-view.
 14. Eliminate garbage displaying in Find-result fold margin.
 
-### 7.8.2
+Included plugins:
+
+1.  NppExport v0.2.9
+2.  Converter 4.2.1
+3.  Mime Tool 2.5
+
+Updater (Installer only):
+
+* WinGup (for Notepad++) v5.1.1
+
+### [7.8.2](http://download.notepad-plus-plus.org/repository/7.x/7.8.2/)
+2019-12-05
 
 Notepad++ v7.8.2 enhancements and bug-fixes:
 
@@ -314,7 +449,18 @@ Notepad++ v7.8.2 enhancements and bug-fixes:
 10. Make end-of-line conversion operations macroable.
 11. Fix "View Current File In" commands disabled problem in some situations.
 
-### 7.8.1
+Included plugins:
+
+1.  NppExport v0.2.9
+2.  Converter 4.2.1
+3.  Mime Tool 2.5
+
+Updater (Installer only):
+
+* WinGup (for Notepad++) v5.1.1
+
+### [7.8.1](http://download.notepad-plus-plus.org/repository/7.x/7.8.1/)
+2019-10-29
 
 Notepad++ v7.8.1 enhancements and bug-fixes:
 
@@ -323,7 +469,18 @@ Notepad++ v7.8.1 enhancements and bug-fixes:
 3.  Add download progress bar while download plugin(s).
 4.  Fix issue for Alt+Tab doesn't show Notepad++ on Windows 7.
 
-### 7.8
+Included plugins:
+
+1.  NppExport v0.2.9
+2.  Converter 4.2.1
+3.  Mime Tool 2.5
+
+Updater (Installer only):
+
+* WinGup (for Notepad++) v5.1.1
+
+### [7.8](http://download.notepad-plus-plus.org/repository/7.x/7.8/)
+2019-10-11
 
 Notepad++ v7.8 enhancements and bug-fixes:
 
@@ -367,7 +524,8 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.1
 
-### 7.7.1
+### [7.7.1](http://download.notepad-plus-plus.org/repository/7.x/7.7.1/)
+2019-06-20
 
 Notepad++ v7.7.1 enhancements and bug-fixes:
 
@@ -382,7 +540,18 @@ Notepad++ v7.7.1 enhancements and bug-fixes:
 9.  Enable Scintilla Virtual Space Option change from macro.
 10. Add Tcl, CMake and AutoIt keywords; add Python and SQL new syntax highlighting cathegories.
 
-### 7.7
+Included plugins:
+
+1.  NppExport v0.2.8 (32-bit x86 only)
+2.  Converter 4.2.1
+3.  Mime Tool 2.5
+
+Updater (Installer only):
+
+* WinGup (for Notepad++) v5.1
+
+### [7.7](http://download.notepad-plus-plus.org/repository/7.x/7.7/)
+2019-05-19
 
 Notepad++ v7.7 new features and bug-fixes:
 
@@ -407,13 +576,25 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.1
 
-### 7.6.6
+### [7.6.6](http://download.notepad-plus-plus.org/repository/7.x/7.6.6/)
+2019-04-04
 
 Notepad++ v7.6.6 bug-fix:
 
 1. Fix crash issue inserted by adding an enhancement for retaining read only setting state in session.
 
-### 7.6.5
+Included plugins:
+
+1.  NppExport v0.2.8 (32-bit x86 only)
+2.  Converter 4.2.1
+3.  Mime Tool 2.5
+
+Updater (Installer only):
+
+* WinGup (for Notepad++) v5.1
+
+### [7.6.5](http://download.notepad-plus-plus.org/repository/7.x/unstableVersions/7.6.5/)
+2019-03-31
 
 Notepad++ v7.6.5 new features and bug-fixes:
 
@@ -434,7 +615,18 @@ Notepad++ v7.6.5 new features and bug-fixes:
 14. Add an enhancement on "Open..." command to prevent from the eventual crash. (EURO-FOSSA)
 15. Fix stack Buffer Overflow in Command::extractArgs. (EURO-FOSSA)
 
-### 7.6.4
+Included plugins:
+
+1.  NppExport v0.2.8 (32-bit x86 only)
+2.  Converter 4.2.1
+3.  Mime Tool 2.5
+
+Updater (Installer only):
+
+* WinGup (for Notepad++) v5.1
+
+### [7.6.4](http://download.notepad-plus-plus.org/repository/7.x/7.6.4/)
+2019-03-06
 
 Notepad++ v7.6.4 new features and bug-fixes:
 
@@ -457,9 +649,20 @@ Notepad++ v7.6.4 new features and bug-fixes:
 15. Check Updater's authenticity before its each launch to prevent from hijacking. (EURO-FOSSA)
 16. Fix stack buffer overflow in WordStyle dialog. (EURO-FOSSA)
 17. Fix stack buffer overflow issue on User Define Language dialog. (EURO-FOSSA)
-18. Prevent eventual DLL hijacking while loading plugins. (EURO-FOSSA)
+18. Prevent eventual DLL hijacking while loading plugins. (EURO-FOSSA) 
 
-### 7.6.3
+Included plugins:
+
+1.  NppExport v0.2.8 (32-bit x86 only)
+2.  Converter 4.2.1
+3.  Mime Tool 2.5
+
+Updater (Installer only):
+
+* WinGup (for Notepad++) v5.1
+
+### [7.6.3](http://download.notepad-plus-plus.org/repository/7.x/7.6.3/)
+2019-01-27
 
 Notepad++ v7.6.3 new enhancements and bug-fixes:
 
@@ -474,9 +677,21 @@ Notepad++ v7.6.3 new enhancements and bug-fixes:
 9.  Fix crash issue due to heap overflow in clipboard history panel. (EU-FOSSA)
 10. Remove run external exe entries for avoiding to execute eventual hijacked binaries. (EU-FOSSA)
 
-### 7.6.2
+Included plugins:
 
-Notepad++ v7.6.2 Gilet Jaune (Yellow Vest) Edition
+1.  NppExport v0.2.8 (32-bit x86 only)
+2.  Converter 4.2.1
+3.  Mime Tool 2.4
+4.  DSpellCheck 1.4.6
+
+Updater (Installer only):
+
+* WinGup (for Notepad++) v5.1
+
+### [7.6.2](http://download.notepad-plus-plus.org/repository/7.x/7.6.2/)
+2019-01-01
+
+Notepad++ v7.6.2 Gilet Jaune (Yellow Vest) Edition 
 Pourquoi Gilet Jaune? https://notepad-plus-plus.org/fr/news/notepad-7.6.2-released.html
 Why Yellow Vest?  https://notepad-plus-plus.org/news/notepad-7.6.2-released.html
 
@@ -488,7 +703,20 @@ Notepad++ v7.6.2 Gilet Jaune Edition new enhancement and bug-fixes:
 4.  Add new feature: double click splitter resets panes to equal size.
 5.  Fix the plugin crash issue due to the inexistent plugin conf path.
 
-### 7.6.1
+Included plugins:
+
+1.  NppExport v0.2.8 (32-bit x86 only)
+2.  Converter 4.2.1
+3.  Mime Tool 2.2
+4.  DSpellCheck 1.4.6
+
+
+Updater (Installer only):
+
+* WinGup (for Notepad++) v5.1
+
+### [7.6.1](http://download.notepad-plus-plus.org/repository/7.x/7.6.1/)
+2018-12-12
 
 Notepad++ v7.6.1 new enhancement and bug-fixes:
 
@@ -502,7 +730,19 @@ Notepad++ v7.6.1 new enhancement and bug-fixes:
 7.  Make installer more coherent for the option doLocalConf.xml.
 8.  Make text display right in summary panel.
 
-### 7.6
+Included plugins:
+
+1.  NppExport v0.2.8 (32-bit x86 only)
+2.  Converter 4.2.1
+3.  Mime Tool 2.2
+4.  DSpellCheck 1.4.6
+
+Updater (Installer only):
+
+* WinGup (for Notepad++) v5.0.5
+
+### [7.6](http://download.notepad-plus-plus.org/repository/7.x/7.6/)
+2018-11-12
 
 Notepad++ v7.6 new feature and bug-fixes:
 
@@ -531,7 +771,8 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.0.4
 
-### 7.5.9
+### [7.5.9](http://download.notepad-plus-plus.org/repository/7.x/7.5.9/)
+2018-10-14
 
 Notepad++ v7.5.9 bug-fixes & enhancement:
 
@@ -560,7 +801,8 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.0.3
 
-### 7.5.8
+### [7.5.8](http://download.notepad-plus-plus.org/repository/7.x/7.5.8/)
+2018-07-23
 
 Notepad++ v7.5.8 bug-fixes:
 
@@ -570,7 +812,19 @@ Notepad++ v7.5.8 bug-fixes:
 4.  Fixed a crash when trying to launch a secondary instance with command line arguments.
 5.  Fix "Explorer Here" from "Folder as Workspace" problem if folder name contains comma.
 
-### 7.5.7
+Included plugins:
+
+1.  NppExport v0.2.8 (32-bit x86 only)
+2.  Converter 4.2.1
+3.  Mime Tool 2.1
+4.  DSpellCheck 1.3.5
+
+Updater (Installer only):
+
+* WinGup (for Notepad++) v5.0.2
+
+### [7.5.7](http://download.notepad-plus-plus.org/repository/7.x/7.5.7/)
+2018-06-30
 
 Notepad++ v7.5.7 bug-fixes:
 
@@ -584,7 +838,19 @@ Notepad++ v7.5.7 bug-fixes:
 8.  Fix UDL export extension issue.
 9.  Fix Run Macro multiple times dialog display glitch after deleting a Macro.
 
-### 7.5.5
+Included plugins:
+
+1.  NppExport v0.2.8 (32-bit x86 only)
+2.  Converter 4.2.1
+3.  Mime Tool 2.1
+4.  DSpellCheck 1.3.5
+
+Updater (Installer only):
+
+* WinGup (for Notepad++) v5.0.1
+
+### [7.5.6](http://download.notepad-plus-plus.org/repository/7.x/7.5.6/)
+2018-03-18
 
 Notepad++ v7.5.6 enhancements & bug-fixes:
 
@@ -596,7 +862,19 @@ Notepad++ v7.5.6 enhancements & bug-fixes:
     (check the url for the usage of ghost typing on command line: https://notepad-plus-plus.org/features/ghost-typing.html )
 6.  Add a message from outer space.
 
-### 7.5.5
+Included plugins:
+
+1.  NppExport v0.2.8 (32-bit x86 only)
+2.  Converter 4.2.1
+3.  Mime Tool 2.1
+4.  DSpellCheck 1.3.5
+
+Updater (Installer only):
+
+* WinGup v4.2
+
+### [7.5.5](http://download.notepad-plus-plus.org/repository/7.x/7.5.5/)
+2018-02-27
 
 Notepad++ 7.5.5 enhancements & bug-fixes:
 
@@ -613,7 +891,19 @@ Notepad++ 7.5.5 enhancements & bug-fixes:
 11. Fix highlighting of <script> tags in XML files issue.
 12. Fix Unicode file name comparison to match Windows behaviour (as opposed to doing a linguistic filename comparison).
 
-### 7.5.4
+Included plugins:
+
+1.  NppExport v0.2.8 (32-bit x86 only)
+2.  Converter 4.2.1
+3.  Mime Tool 2.1
+4.  DSpellCheck 1.3.5
+
+Updater (Installer only):
+
+* WinGup v4.2
+
+### [7.5.4](http://download.notepad-plus-plus.org/repository/7.x/7.5.4/)
+2017-12-31
 
 Notepad++ 7.5.4 enhancements & bug-fixes:
 
@@ -624,15 +914,39 @@ Notepad++ 7.5.4 enhancements & bug-fixes:
 5.  Add auto-completion for BaanC & CoffeeScript.
 6.  Fix localization copy regression in Installer.
 
-### 7.5.3
+Included plugins:
+
+1.  NppExport v0.2.8 (32-bit x86 only)
+2.  Converter 4.2.1
+3.  Mime Tool 2.1
+4.  DSpellCheck 1.3.5
+
+Updater (Installer only):
+
+* WinGup v4.2
+
+### [7.5.3](http://download.notepad-plus-plus.org/repository/7.x/7.5.3/)
+2017-12-05
 
 Notepad++ 7.5.3 bug-fixes:
 
 1.  Fix shell extension registration failure in installer.
-2.  Fix theme files installation failure in installer.
+2.  Fix theme files installation failure in installer. 
 3.  Fix DSpellCheck incomplete installation in installer.
 
-### 7.5.2
+Included plugins:
+
+1.  NppExport v0.2.8 (32-bit x86 only)
+2.  Converter 4.2.1
+3.  Mime Tool 2.1
+4.  DSpellCheck 1.3.2
+
+Updater (Installer only):
+
+* WinGup v4.2
+
+### [7.5.2](http://download.notepad-plus-plus.org/repository/7.x/7.5.2/)
+2017-11-27
 
 Notepad++ 7.5.2 new features/enhancements & bug-fixes:
 
@@ -645,9 +959,21 @@ Notepad++ 7.5.2 new features/enhancements & bug-fixes:
 7.  Add BaanC function list feature.
 8.  Add batch auto-completion into installer.
 
-### 7.5.1
+Included plugins:
 
-Notepad++ 7.5.1 new features/enhancements & bug-fixes:
+1.  NppExport v0.2.8 (32-bit x86 only)
+2.  Converter 4.2.1
+3.  Mime Tool 2.1
+4.  DSpellCheck 1.3.2
+
+Updater (Installer only):
+
+* WinGup v4.2
+
+### [7.5.1](http://download.notepad-plus-plus.org/repository/7.x/7.5.1/)
+2017-08-29
+
+Notepad++ 7.5.1 new featurs/enhancements & bug-fixes:
 
 1.  Fix some excluded language cannot be remembered bug.
 2.  Fix a localization regression bug.
@@ -661,7 +987,18 @@ Notepad++ 7.5.1 new features/enhancements & bug-fixes:
 10. Fix bug: language menu item is restored back on the wrong zone.
 11. Add a spiritual quote.
 
-### 7.5
+Included plugins:
+
+1.  NppExport v0.2.8 (32-bit x86 only)
+2.  Converter 4.2.1
+3.  Mime Tool 2.1
+
+Updater (Installer only):
+
+* WinGup v4.1
+
+### [7.5](http://download.notepad-plus-plus.org/repository/7.x/7.5/)
+2017-08-15
 
 Notepad++ 7.5 new features/enhancements & bug-fixes:
 
@@ -692,9 +1029,10 @@ Updater (Installer only):
 
 * WinGup v4.1
 
-### 7.4.2
+### [7.4.2](http://download.notepad-plus-plus.org/repository/7.x/7.4.2/)
+2017-06-18
 
-Notepad++ 7.4.2 new features/enhancements & bug-fixes:
+Notepad++ 7.4.2 new featurs/enhancements & bug-fixes:
 
 1.  Add SWIFT language support.
 2.  Fix replace in files regression.
@@ -703,7 +1041,19 @@ Notepad++ 7.4.2 new features/enhancements & bug-fixes:
 5.  Fix repeated notification dialog for modification from outside of Notepad++.
 6.  Fix a visual glitchy during tab drag and drop.
 
-### 7.4.1
+Included plugins:
+
+1.  NppExport v0.2.8 (32-bit x86 only)
+2.  Plugin Manager 1.3.5 (32-bit x86 only)
+3.  Converter 4.2.1
+4.  Mime Tool 2.1
+
+Updater (Installer only):
+
+* WinGup v4.1
+
+### [7.4.1](http://download.notepad-plus-plus.org/repository/7.x/unstableVersions/7.4.1/)
+2017-06-18
 
 Notepad++ v7.4.1 bug-fixes:
 
@@ -711,7 +1061,19 @@ Notepad++ v7.4.1 bug-fixes:
 2.  Fix the opened zero length file not saving bug.
 3.  Improve Document Peeker performance issue for large files.
 
-### 7.4
+Included plugins:
+
+1.  NppExport v0.2.8 (32-bit x86 only)
+2.  Plugin Manager 1.3.5 (32-bit x86 only)
+3.  Converter 4.2.1
+4.  Mime Tool 2.1
+
+Updater (Installer only):
+
+* WinGup v4.1
+
+### [7.4](http://download.notepad-plus-plus.org/repository/7.x/unstableVersions/7.4/)
+2017-05-14
 
 Notepad++ 7.4 new features/enhancements & bug-fixes:
 
@@ -746,9 +1108,10 @@ Updater (Installer only):
 
 * WinGup v4.1
 
-### 7.3.3
+### [7.3.3](http://download.notepad-plus-plus.org/repository/7.x/7.3.3/)
+2017-03-08
 
-Notepad++ 7.3.3 bug-fixes & enhancements:
+Notepad++ 7.3.3 bug-fixs & enhancements:
 
 1.  Fix CIA Hacking Notepad++ issue (https://wikileaks.org/ciav7p1/cms/page_26968090.html).
 2.  Fix mouse wheel to task list scroll crash bug.
@@ -757,20 +1120,32 @@ Notepad++ 7.3.3 bug-fixes & enhancements:
 5.  Improve multi-line tab: maintaining the selected tab position.
 6.  Fix add char into word char list bug.
 7.  Add Shift+Enter in Find dialog for searching in the opposite direction.
-8.  Fix a regression that delimiter settings is not retained correctly.
+8.  Fix a regression that delimiter settings is not retained correctely.
 9.  Add clear command button in shortcut mapper.
 10. Enhancement: file extension supported in Load/Save Session dialog if a session file extension is set.
 
-### 7.3.2
+Included plugins:
 
-Notepad++ 7.3.2 bug-fixes & enhancements:
+1.  NppExport v0.2.8 (32-bit x86 only)
+2.  Plugin Manager 1.3.5 (32-bit x86 only)
+3.  Converter 4.2
+4.  Mime Tool 2.1
+
+Updater (Installer only):
+
+* WinGup v4.1
+
+### [7.3.2](http://download.notepad-plus-plus.org/repository/7.x/7.3.2/)
+2017-02-13
+
+Notepad++ 7.3.2 bug-fixs & enhancements:
 
 1.  Fix crash issue on column mode editor.
 2.  Fix "Use new style save dialog" setting's regression.
 3.  Enhance "Open file" command - open a file from editor zone without selecting its full path.
 4.  Fix word char list settings not applying on next launch issue.
 5.  Fix block uncomment for line comment bug.
-6.  BaanC Language is supported.
+6.  BaanC Language is surpported.
 7.  Add error notification on run dialog.
 8.  Fix the caret position not maintained issue between document move.
 9.  Fix caret goes to wrong position after word completion.
@@ -778,14 +1153,38 @@ Notepad++ 7.3.2 bug-fixes & enhancements:
 11. Add check mark in Language menu.
 12. Fix toolbar not showing issue while launching Notepad++ from system tray in some unknown configuration.
 
-### 7.3.1
+Included plugins:
+
+1.  NppExport v0.2.8 (32-bit x86 only)
+2.  Plugin Manager 1.3.5 (32-bit x86 only)
+3.  Converter 4.2
+4.  Mime Tool 2.1
+
+Updater (Installer only):
+
+* WinGup v4.1
+
+### [7.3.1](http://download.notepad-plus-plus.org/repository/7.x/7.3.1/)
+2017-01-17
 
 Notepad++ 7.3.1 bug-fix & enhancement:
 
-1.  Fix generation of MD5 on Unicode bug.
+1.  Fix geneation of MD5 on Unicode bug.
 2.  Enhancement : make "Word characters list" customizable.
 
-### 7.3
+Included plugins:
+
+1.  NppExport v0.2.8 (32-bit x86 only)
+2.  Plugin Manager 1.3.5 (32-bit x86 only)
+3.  Converter 4.2
+4.  Mime Tool 2.1
+
+Updater (Installer only):
+
+* WinGup v4.1
+
+### [7.3](http://download.notepad-plus-plus.org/repository/7.x/7.3/)
+2017-01-01
 
 Notepad++ 7.3 new feature & bug-fixes:
 
@@ -806,15 +1205,28 @@ Updater (Installer only):
 
 * WinGup v4.1
 
-### 7.2.2
+### [7.2.2](http://download.notepad-plus-plus.org/repository/7.x/7.2.2/)
+2016-11-27
 
 Notepad++ 7.2.2 bug-fixes:
 
 1.  Fix auto-updater setting toggles between startups bug.
-2.  Fix "Replace All" button shortcut accelerator in Replace dialog not working regression.
+2.  Fix "Replace All" button shortcut accelerator in Replce dialog not working regression.
 3.  Fix unusual plugin update prompt after upgrade to 7.2.1 version.
 
-### 7.2.1
+Included plugins:
+
+1.  NppExport v0.2.8 (32-bit x86 only)
+2.  Plugin Manager 1.3.5 (32-bit x86 only)
+3.  Converter 4.2
+4.  Mime Tool 2.1
+
+Updater (Installer only):
+
+* WinGup v4.1
+
+### [7.2.1](http://download.notepad-plus-plus.org/repository/7.x/7.2.1/)
+2016-11-20
 
 Notepad++ 7.2.1 bug-fixes:
 
@@ -822,7 +1234,19 @@ Notepad++ 7.2.1 bug-fixes:
 2.  Fix expanding environment variables regression in backup path.
 3.  Make installer Unicode again.
 
-### 7.2
+Included plugins:
+
+1.  NppExport v0.2.8 (32-bit x86 only)
+2.  Plugin Manager 1.3.5 (32-bit x86 only)
+3.  Converter 4.2
+4.  Mime Tool 2.1
+
+Updater (Installer only):
+
+* WinGup v4.1
+
+### [7.2](http://download.notepad-plus-plus.org/repository/7.x/7.2/)
+2016-11-02
 
 Notepad++ 7.2 enhancements and bug-fixes:
 
@@ -843,7 +1267,8 @@ Updater (Installer only):
 
 * WinGup v4.1
 
-### 7.1
+### [7.1](http://download.notepad-plus-plus.org/repository/7.x/7.1/)
+2016-10-16
 
 Notepad++ 7.1 enhancements and bug-fixes:
 
@@ -874,7 +1299,8 @@ Updater (Installer only):
 
 * WinGup v4.1
 
-### 7.0
+### [7.0](http://download.notepad-plus-plus.org/repository/7.x/7.0/)
+2016-09-21
 
 Notepad++ 7 new features and bug-fixes:
 
@@ -909,19 +1335,30 @@ Updater (Installer only):
 
 * WinGup v4.1
 
-## 6.x
 
-### 6.9.2
+## [6.x](http://download.notepad-plus-plus.org/repository/6.x/)
+
+
+### [6.9.2](http://download.notepad-plus-plus.org/repository/6.x/6.9.2/)
+2016-05-17
 
 Notepad++ v6.9.2 new features and bug-fixes:
 
-1.  Add most wanted feature: Log Monitoring (tail -f).
+1.  Add most wanted feature: Log Mornitoring (tail -f).
 2.  Add new feature: Find in Finder.
 3.  Fix status bar display bug in high dpi environment.
 4.  Fix open in explorer problem while path contain unusual characters.
 5.  Fix smart highlighter issue after zoom or code folding change.
 
-### 6.9.1
+Included plugins:
+
+1.  NppExport v0.2.8
+2.  Plugin Manager 1.3.5
+3.  Converter 3.0
+4.  Mime Tool 1.9
+
+### [6.9.1](http://download.notepad-plus-plus.org/repository/6.x/6.9.1/)
+2016-03-28
 
 Notepad++ v6.9.1 enhancements and bug-fixes:
 
@@ -935,13 +1372,21 @@ Notepad++ v6.9.1 enhancements and bug-fixes:
 8.  FORTRAN 77 is supported.
 9.  Fix html tag auto-completion bug.
 
-### 6.9
+Included plugins:
+
+1.  NppExport v0.2.8
+2.  Plugin Manager 1.3.5
+3.  Converter 3.0
+4.  Mime Tool 1.9
+
+### [6.9](http://download.notepad-plus-plus.org/repository/6.x/6.9/)
+2016-02-22
 
 Notepad++ v6.9 New feature and bug-fixes:
 
 1.  Add "Folder as Workspace" feature.
 2.  Fix Notepad++ hanging issue while user uses touchscreen to activate Notepad++ window.
-3.  HTML auto-close tag enhancement: Prevent <br>, <hr>, <img>, <link> and <meta> from being closed automatically.
+3.  HTML auto-close tag enhancement: Prevent \<br\>, \<hr\>, \<img\>, \<link\> and \<meta\> from being closed automatically.
 4.  Project enhancement: Allows user defined extension to associate workspace file.
 5.  Make behavior of SHIFT+END and SHIFT+HOME more consistent when word wrapping is enabled.
 6.  Add new API NPPM_SAVEFILE (for plugins) to save any file, not only the focused one.
@@ -955,19 +1400,28 @@ Included plugins:
 3.  Converter 3.0
 4.  Mime Tool 1.9
 
-### 6.8.9
+### [6.8.9](http://download.notepad-plus-plus.org/repository/6.x/unstableVersions/6.8.9/)
+2016-01-13
 
 Notepad++ v6.8.9 bug-fixes and enhancements:
 
 1.  Fix Notepad++ hanging issue while user uses touchscreen to activate Notepad++ window.
-2.  HTML auto-close tag enhancement: Prevent <br>, <hr>, <img>, <link> and <meta> from being closed automatically.
-3.  Project enhancement: Allows user defined extension to associate workspace file.
+3.  HTML auto-close tag enhancement: Prevent \<br\>, \<hr\>, \<img\>, \<link\> and \<meta\> from being closed automatically.
+3.  Project enhancement: Allows user defined extension to associate workspace file. 
 4.  Make behavior of SHIFT+END and SHIFT+HOME more consistent when word wrapping is enabled.
 5.  Add new API NPPM_SAVEFILE (for plugins) to save any file, not only the focused one.
 6.  Add file extensions for FreePascal/Lazarus pascal, lex (as C).
 7.  Update keywords for C, C++, JavaScript, Python and YAML.
 
-### 6.8.8
+Included plugins:
+
+1.  NppExport v0.2.8
+2.  Plugin Manager 1.3.5
+3.  Converter 3.0
+4.  Mime Tool 1.9
+
+### [6.8.8](http://download.notepad-plus-plus.org/repository/6.x/6.8.8/)
+2015-12-09
 
 Notepad++ v6.8.8 bug-fixes and enhancements:
 
@@ -980,21 +1434,37 @@ Notepad++ v6.8.8 bug-fixes and enhancements:
 7.  Enhance syntax highlighting of preprocessor comments for several languages.
 8.  Improve close button in tab position.
 
-### 6.8.7
+Included plugins:
+
+1.  NppExport v0.2.8
+2.  Plugin Manager 1.3.5
+3.  Converter 3.0
+4.  Mime Tool 1.9
+
+### [6.8.7](http://download.notepad-plus-plus.org/repository/6.x/6.8.7/)
+2015-11-27
 
 Notepad++ v6.8.7 bug-fixes and enhancements:
 
-1 .  Fix crash while "backups and session snapshots" is activated.
-2 .  Restore file extension feature in save dialog.
-3 .  Fix crash issue while moving Find In Files progress window.
-4 .  Fix tab settings not working in javascript.
-5 .  Fix user customized keywords no effect in Javascript.
-6 .  Enhance language detection on "Save as".
-7 .  Add back-quoted string support for javascript.
-8 .  Move position to center when using "-n" option in command line.
-9 .  Installer enhancement: Allow user to keep DSpellCheck plugin.
+1.  Fix crash while "backups and session snapshots" is activated. 
+2.  Restore file extension feature in save dialog.
+3.  Fix crash issue while moving Find In Files progress window.
+4.  Fix tab settings not working in javascript.
+5.  Fix user customized keywords no effect in Javascript.
+6.  Enhance language detection on "Save as".
+7.  Add back-quoted string support for javascript.
+8.  Move position to center when using "-n" option in command line.
+9.  Installer enhancement: Allow user to keep DSpellCheck plugin.
 
-### 6.8.6
+Included plugins:
+
+1.  NppExport v0.2.8
+2.  Plugin Manager 1.3.5
+3.  Converter 3.0
+4.  Mime Tool 1.9
+
+### [6.8.6](http://download.notepad-plus-plus.org/repository/6.x/6.8.6/)
+2015-10-29
 
 Notepad++ v6.8.6 bug-fixes and enhancements:
 
@@ -1008,18 +1478,34 @@ Notepad++ v6.8.6 bug-fixes and enhancements:
 8.  Fix reload file issue: document marked as unsaved after reloading.
 9.  Enhance the detection of EOL: if a document has no EOL for detecting, use EOL of new document settings.
 
-### 6.8.5
+Included plugins:
+
+1.  NppExport v0.2.8
+2.  Plugin Manager 1.3.5
+3.  Converter 3.0
+4.  Mime Tool 1.9
+
+### [6.8.5](http://download.notepad-plus-plus.org/repository/6.x/6.8.5/)
+2015-10-18
 
 Notepad++ v6.8.5 bug-fixes:
 1.  Fix Javascript autocompletion not working regression.
 
-### 6.8.4
+Included plugins:
+
+1.  NppExport v0.2.8
+2.  Plugin Manager 1.3.5
+3.  Converter 3.0
+4.  Mime Tool 1.9
+
+### [6.8.4](http://download.notepad-plus-plus.org/repository/6.x/6.8.4/)
+2015-10-16
 
 Notepad++ v6.8.4 bug-fixes and enhancements:
 
 1.  Improve document switching performance while folding restoring.
 2.  Enhance Javascript syntax highlighting: 2 groups of keywords more for syntax highlighting customization.
-3.  Improve auto-insert usability: the open symbols (", ', (, [ and { ) triggers the close symbols according to the context.
+3.  Improve auto-insert usability: the open symbols (", ', (, \[ and { ) triggers the close symbols according to the context.
 4.  Apply new added language auto-detection (for php, xml, html and bash) in the case of unknown file extension.
 4.  Add JSON language support.
 5.  Fix macro playback inserting/removing characters randomly.
@@ -1032,7 +1518,15 @@ Notepad++ v6.8.4 bug-fixes and enhancements:
 12. Fix smart highlighting not working in some case.
 13. Enlarge tabbar height.
 
-### 6.8.3
+Included plugins:
+
+1.  NppExport v0.2.8
+2.  Plugin Manager 1.3.5
+3.  Converter 3.0
+4.  Mime Tool 1.9
+
+### [6.8.3](http://download.notepad-plus-plus.org/repository/6.x/6.8.3/)
+2015-09-04
 
 Notepad++ v6.8.3 bug-fixes:
 
@@ -1043,7 +1537,16 @@ Notepad++ v6.8.3 bug-fixes:
 5.  Fix functionList display problem under high DPI.
 6.  Fix Norwegian localization bad display and wrong encoding.
 
-### 6.8.2
+Included plugins:
+
+1.  NppFTP 0.26.3
+2.  NppExport v0.2.8
+3.  Plugin Manager 1.3.5
+4.  Converter 3.0
+5.  Mime Tool 1.9
+
+### [6.8.2](http://download.notepad-plus-plus.org/repository/6.x/6.8.2/)
+2015-08-19
 
 Notepad++ v6.8.2 bug-fixes:
 
@@ -1058,7 +1561,16 @@ Notepad++ v6.8.2 bug-fixes:
 9.  Fixed buffer overrun when opening a recent file.
 10. Make toolbar refresh properly while switching over small/big icons.
 
-### 6.8.1
+Included plugins:
+
+1.  NppFTP 0.26.3
+2.  NppExport v0.2.8
+3.  Plugin Manager 1.3.5
+4.  Converter 3.0
+5.  Mime Tool 1.9
+
+### [6.8.1](http://download.notepad-plus-plus.org/repository/6.x/6.8.1/)
+2015-08-03
 
 Notepad++ v6.8.1 bug-fixes:
 
@@ -1071,7 +1583,8 @@ Notepad++ v6.8.1 bug-fixes:
 7.  Fix inconsistent untitled document name issue (new 0 instead of new 1).
 8.  Fix Macro button on toolbar inconsistent issue at Notepad++ startup.
 
-### 6.8
+### [6.8](http://download.notepad-plus-plus.org/repository/6.x/6.8/)
+2015-07-21
 
 Notepad++ v6.8 new features and bug-fix:
 
@@ -1088,13 +1601,24 @@ Included plugins:
 4.  Converter 3.0
 5.  Mime Tool 1.9
 
-### 6.7.9.2
+### [6.7.9.2](http://download.notepad-plus-plus.org/repository/6.x/6.7.9.2/)
+2015-06-22
 
 Notepad++ v6.7.9.2 bug-fix:
 
 1. Fix JavaScript block not recognized in HTML document.
 
-### 6.7.9.1
+Included plugins:
+
+1.  DSpellCheck v1.2.14.1
+2.  NppFTP 0.26.3
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.3.5
+5.  Converter 3.0
+6.  Mime Tool 1.9
+
+### [6.7.9.1](http://download.notepad-plus-plus.org/repository/6.x/6.7.9.1/)
+2015-06-20
 
 Notepad++ v6.7.9.1 new features and bug-fix:
 
@@ -1102,7 +1626,17 @@ Notepad++ v6.7.9.1 new features and bug-fix:
 2. Fix Hanging on exit of Notepad++ issue (update DSpellCheck for its instability issue).
 3. Add "Google Search" command in the context menu.
 
-### 6.7.9
+Included plugins:
+
+1.  DSpellCheck v1.2.14.1
+2.  NppFTP 0.26.3
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.3.5
+5.  Converter 3.0
+6.  Mime Tool 1.9
+
+### [6.7.9](http://download.notepad-plus-plus.org/repository/6.x/6.7.9/)
+2015-06-12
 
 Notepad++ v6.7.9 new features and bug-fix:
 
@@ -1114,19 +1648,49 @@ Notepad++ v6.7.9 new features and bug-fix:
 6.  Improve copy (to clipboard) in found results panel.
 7.  Improve find in files modal dialog.
 
-### 6.7.8.2
+Included plugins:
+
+1.  DSpellCheck v1.2.14
+2.  NppFTP 0.26.3
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.3.5
+5.  Converter 3.0
+6.  Mime Tool 1.9
+
+### [6.7.8.2](http://download.notepad-plus-plus.org/repository/6.x/6.7.8.2/)
+2015-05-23
 
 Notepad++ v6.7.8.2 bug-fixes:
 
 1.  Disable Notepad++ updater (WinGup) under XP.
 
-### 6.7.8.1
+Included plugins:
+
+1.  DSpellCheck v1.2.14
+2.  NppFTP 0.26.3
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.3.5
+5.  Converter 3.0
+6.  Mime Tool 1.9
+
+### [6.7.8.1](http://download.notepad-plus-plus.org/repository/6.x/6.7.8.1/)
+2015-05-23
 
 Notepad++ v6.7.8.1 bug-fixes:
 
 1.  Fix "Missing msvcr120.dll" message error (of WinGup).
 
-### 6.7.8
+Included plugins:
+
+1.  DSpellCheck v1.2.14
+2.  NppFTP 0.26.3
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.3.5
+5.  Converter 3.0
+6.  Mime Tool 1.9
+
+### [6.7.8](http://download.notepad-plus-plus.org/repository/6.x/6.7.8/)
+2015-05-16
 
 Notepad++ v6.7.8 new features and bug-fixes:
 
@@ -1139,20 +1703,50 @@ Notepad++ v6.7.8 new features and bug-fixes:
 7.  Fix a bug of "Jump to next indicator" command.
 8.  Fix "File Status auto-detection" settings bug.
 
-### 6.7.7
+Included plugins:
+
+1.  DSpellCheck v1.2.14
+2.  NppFTP 0.26.3
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.3.5
+5.  Converter 3.0
+6.  Mime Tool 1.9
+
+### [6.7.7](http://download.notepad-plus-plus.org/repository/6.x/6.7.7/)
+2015-04-16
 
 Notepad++ v6.7.7 bug-fix:
 
 1.  Fix "Restore last closed file" (Ctrl+Shift+T) display bug.
 
-### 6.7.6
+Included plugins:
+
+1.  DSpellCheck v1.2.12
+2.  NppFTP 0.26.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.3.5
+5.  Converter 3.0
+6.  Mime Tool 1.9
+
+### [6.7.6](http://download.notepad-plus-plus.org/repository/6.x/6.7.6/)
+2015-04-13
 
 Notepad++ v6.7.6 new feature and bug-fixes:
 
 1.  Add "Restore last closed file" (Ctrl+Shift+T) feature.
 2.  Fix Setting on Cloud for dropbox and for google drive not working issue.
 
-### 6.7.5
+Included plugins:
+
+1.  DSpellCheck v1.2.12
+2.  NppFTP 0.26.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.3.5
+5.  Converter 3.0
+6.  Mime Tool 1.9
+
+### [6.7.5](http://download.notepad-plus-plus.org/repository/6.x/6.7.5/)
+2015-03-10
 
 Notepad++ v6.7.5 new features and bug-fixes:
 
@@ -1170,18 +1764,48 @@ Notepad++ v6.7.5 new features and bug-fixes:
 12. Fix Auto-indent in new code block not respecting current EOL bug.
 13. Restore focus to editor when a panel is closed.
 
-### 6.7.4
+Included plugins:
+
+1.  DSpellCheck v1.2.12
+2.  NppFTP 0.26.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.3.5
+5.  Converter 3.0
+6.  Mime Tool 1.9
+
+### [6.7.4](http://download.notepad-plus-plus.org/repository/6.x/6.7.4/)
+2015-01-10
 
 Notepad++ v6.7.4 Je suis Charlie edition
 
-### 6.7.3
+Included plugins:
+
+1.  DSpellCheck v1.2.12
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+6.  Mime Tool 1.9
+
+### [6.7.3](http://download.notepad-plus-plus.org/repository/6.x/6.7.3/)
+2015-01-01
 
 Notepad++ v6.7.3 bug fixes:
 
 1.  Fix a crash issue for old processors due to SSE2 instruction.
 2.  Fix the regression for the translation: remap the sub-menu entry for the added command "Mark...".
 
-### 6.7.2
+Included plugins:
+
+1.  DSpellCheck v1.2.12
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+6.  Mime Tool 1.9
+
+### [6.7.2](http://download.notepad-plus-plus.org/repository/6.x/6.7.2/)
+2014-12-27
 
 Notepad++ v6.7.2 enhancements and bug fixes:
 
@@ -1192,7 +1816,17 @@ Notepad++ v6.7.2 enhancements and bug fixes:
 5.  Fix saving theme modified styles not working problem (Copy theme files in %APPDATA% to avoid UAC problem).
 6.  Improve the usability of User Defined Language dialog: reduce dialog's height.
 
-### 6.7.1
+Included plugins:
+
+1.  DSpellCheck v1.2.12
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+6.  Mime Tool 1.9
+
+### [6.7.1](http://download.notepad-plus-plus.org/repository/6.x/6.7.1/)
+2014-12-21
 
 Notepad++ v6.7.1 new feature and bug fixes:
 
@@ -1204,7 +1838,17 @@ Notepad++ v6.7.1 new feature and bug fixes:
 6.  Add "Mark..." menu command.
 7.  Fix a regression (broken with compare plugin) due to a new feature of MRU in v6.7 (the feature is removed).
 
-### 6.7
+Included plugins:
+
+1.  DSpellCheck v1.2.12
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+6.  Mime Tool 1.9
+
+### [6.7](http://download.notepad-plus-plus.org/repository/6.x/6.7/)
+2014-12-07
 
 Notepad++ v6.7 new feature and bug fixes:
 
@@ -1232,7 +1876,8 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### 6.6.9
+### [6.6.9](http://download.notepad-plus-plus.org/repository/6.x/6.6.9/)
+2014-09-07
 
 Notepad++ v6.6.9 new feature and bug fixes:
 
@@ -1242,7 +1887,17 @@ Notepad++ v6.6.9 new feature and bug fixes:
 4.  New feature: Apply new file default settings on created new file (opened via command line).
 5.  Fix colour picker' chooser bug which does not work well.
 
-### 6.6.8
+Included plugins:
+
+1.  DSpellCheck v1.2.12
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+6.  Mime Tool 1.9
+
+### [6.6.8](http://download.notepad-plus-plus.org/repository/6.x/6.6.8/)
+2014-07-28
 
 Notepad++ v6.6.8 new feature and bug fixes:
 
@@ -1255,27 +1910,67 @@ Notepad++ v6.6.8 new feature and bug fixes:
 7.  Add 2 new plugins APIs: NPPM_GETEDITORDEFAULTBACKGROUNDCOLOR & NPPM_GETEDITORDEFAULTFOREGROUNDCOLOR
 8.  Add new notification NPPN_SNAPSHOTDIRTYFILELOADED to notify plugins that a snapshot dirty file is loaded on startup.
 
-### 6.6.7
+Included plugins:
+
+1.  DSpellCheck v1.2.12
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+6.  Mime Tool 1.9
+
+### [6.6.7](http://download.notepad-plus-plus.org/repository/6.x/6.6.7/)
+2014-06-24
 
 Notepad++ v6.6.7 new feature and bug fixes:
 
 1.  Settings on cloud - OneDrive.
 2.  Fix the crash issue on start up for some context.
 
-### 6.6.6
+Included plugins:
+
+1.  DSpellCheck v1.2.12
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+6.  Mime Tool 1.9
+
+### [6.6.6](http://download.notepad-plus-plus.org/repository/6.x/6.6.6/)
+2014-06-13
 
 Notepad++ v6.6.6 bug fixes:
 
 1.  Fix "Settings on cloud - Dropbox" not working problem if the dropbox path has been changed.
 2.  Fix a saving issue in session snapshot and periodic backup feature while backup file is deleted or read-only.
 
-### 6.6.4
+Included plugins:
+
+1.  DSpellCheck v1.2.12
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+6.  Mime Tool 1.9
+
+### [6.6.4](http://download.notepad-plus-plus.org/repository/6.x/6.6.4/)
+2014-06-04
 
 Notepad++ v6.6.4 bug fixes:
 1.  New feature: Settings on cloud - dropbox.
 2.  Add backup path info for session snapshot & periodic backup feature.
 
-### 6.6.3
+Included plugins:
+
+1.  DSpellCheck v1.2.12
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+6.  Mime Tool 1.9
+
+### [6.6.3](http://download.notepad-plus-plus.org/repository/6.x/6.6.3/)
+2014-05-18
 
 Notepad++ v6.6.3 bug fixes:
 1.  Fix SaveAll command hanging issue while session snapshot is enabled.
@@ -1285,18 +1980,48 @@ Notepad++ v6.6.3 bug fixes:
 5.  Fix bug that backup is not performed (in session snapshot mode) while view is switched from one to another.
 6.  Fix a bug in NppShell when trying to open many files.
 
-### 6.6.2
+Included plugins:
+
+1.  DSpellCheck v1.2.12
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+6.  Mime Tool 1.9
+
+### [6.6.2](http://download.notepad-plus-plus.org/repository/6.x/6.6.2/)
+2014-05-08
 
 Notepad++ v6.6.2 bug fixes:
 1.  Fix session snapshot enabled issue even "remember current session" option is disabled.
 
-### 6.6.1
+Included plugins:
+
+1.  DSpellCheck v1.2.12
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+6.  Mime Tool 1.9
+
+### [6.6.1](http://download.notepad-plus-plus.org/repository/6.x/6.6.1/)
+2014-05-04
 
 Notepad++ v6.6.1 bug fixes:
 
 1.  Fix Notepad++ hanging issue while saving a large file if session snapshot feature is on.
 
-### 6.6
+Included plugins:
+
+1.  DSpellCheck v1.2.12
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+6.  Mime Tool 1.9
+
+### [6.6](http://download.notepad-plus-plus.org/repository/6.x/6.6/)
+2014-05-01
 
 Notepad++ v6.6 new features and bug fixes:
 
@@ -1316,7 +2041,8 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### 6.5.5
+### [6.5.5](http://download.notepad-plus-plus.org/repository/6.x/6.5.5/)
+2014-03-07
 
 Notepad++ v6.5.5 new features and bug fixes:
 
@@ -1333,7 +2059,17 @@ Notepad++ v6.5.5 new features and bug fixes:
 11. Fix the no extension column setting for Doc Switcher not initialized properly in preference dialog.
 12. Add "Command line arguments help" menu item command.
 
-### 6.5.4
+Included plugins:
+
+1.  DSpellCheck v1.2.12
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+6.  Mime Tool 1.9
+
+### [6.5.4](http://download.notepad-plus-plus.org/repository/6.x/6.5.4/)
+2014-02-18
 
 Notepad++ v6.5.4 new features and bug fixes:
 
@@ -1342,7 +2078,17 @@ Notepad++ v6.5.4 new features and bug fixes:
 3.  Add 3rd option "function + word completion" in auto-completion feature.
 4.  Fix closing bug in doc switcher via the context menu (right clicking of an unselected item).
 
-### 6.5.3
+Included plugins:
+
+1.  DSpellCheck v1.2.12
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+6.  Mime Tool 1.9
+
+### [6.5.3](http://download.notepad-plus-plus.org/repository/6.x/6.5.3/)
+2013-12-31
 
 Notepad++ v6.5.3 new features and bug fixes:
 
@@ -1350,19 +2096,28 @@ Notepad++ v6.5.3 new features and bug fixes:
 2.  Enhance sort lines feature: if several lines are selected, only the selected lines are sorted.
 3.  Add hex value column in Ascii Insert Panel.
 4.  Enhance performance: prevent switched-in document from being parsed by function list and by document map while these 2 panels are hidden.
-5.  Fix the bug that modified tab interface colour settings cannot be saved in style configurator.
+5.  Fix the bug that modified tab interface colour settings cannot be saved in stylers configurator.
 6.  Fix text crazy flickering while resizing the frame on a specific position.
 7.  Fix the context menu not shown for the all other users (accounts) in the same PC.
 
+Included plugins:
 
-### 6.5.2
+1.  DSpellCheck v1.2.11
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+6.  Mime Tool 1.9
+
+### [6.5.2](http://download.notepad-plus-plus.org/repository/6.x/6.5.2/)
+2013-12-10
 
 Notepad++ v6.5.2 new features and bug fixes:
 
 1.  Add sort lines feature.
 2.  Make 2 external commands as build-in commands: Open containing folder in Explorer/cmd.
 3.  URL hovered highlighting can be customized.
-4.  Fix the bug that Global Styles are not loaded completely in Style Configurator.
+4.  Fix the bug that Global Styles are not loaded completely in Stylers Configurator.
 5.  Improve php and js parsers in functionList.
 6.  Add panel icons for 6 panels: ascii insertion, clipboard history, doc map, doc switcher, function list and project.
 7.  Fix function list class border determination problem (while open/close symbols are in the comment zone).
@@ -1371,7 +2126,16 @@ Notepad++ v6.5.2 new features and bug fixes:
 10. Fix tab close button's color remains hovered while mouse leaves.
 11. Update html auto-completion file.
 
-### 6.5.1
+Included plugins:
+
+1.  DSpellCheck v1.2.10
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+
+### [6.5.1](http://download.notepad-plus-plus.org/repository/6.x/6.5.1/)
+2013-11-03
 
 Notepad++ v6.5.1 new features and bug fixes:
 
@@ -1382,7 +2146,16 @@ Notepad++ v6.5.1 new features and bug fixes:
 5.  Fix EOL type not correctly determined for UTF-16 files bug.
 6.  Fix tab settings bug in Normal text.
 
-### 6.5
+Included plugins:
+
+1.  DSpellCheck v1.2.10
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+
+### [6.5](http://download.notepad-plus-plus.org/repository/6.x/6.5/)
+2013-09-28
 
 Notepad++ v6.5 new features and bug fixes:
 
@@ -1412,11 +2185,20 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-### 6.4.5
+### [6.4.5](http://download.notepad-plus-plus.org/repository/6.x/6.4.5/)
+2013-08-09
 
 Notepad++ v6.4.5 bug fixes:
 
 1.  Fix a regression on recent files history.
+
+Included plugins:
+
+1.  DSpellCheck v1.2.7.0
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
 
 ### 6.4.4
 
@@ -1436,7 +2218,8 @@ Notepad++ v6.4.4 new features and bug fixes:
 12. Fix C++ class (*.h) parsing problem in function list while there is comment on the beginning of document.
 13. Enhance function list's C/C++ parser.
 
-### 6.4.3
+### [6.4.3](http://download.notepad-plus-plus.org/repository/6.x/6.4.3/)
+2013-07-28
 
 Notepad++ v6.4.3 new features and bug fixes:
 
@@ -1449,7 +2232,17 @@ Notepad++ v6.4.3 new features and bug fixes:
 7.  Fix begin/end selection bug after the text modification between the begin and end position.
 8.  Add localization command line option -LlangCode where langCode is browser language code.
 
-### 6.4.2
+
+Included plugins:
+
+1.  DSpellCheck v1.2.7.0
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+
+### [6.4.2](http://download.notepad-plus-plus.org/repository/6.x/6.4.2/)
+2013-07-08
 
 Notepad++ v6.4.2 new features and bug fixes:
 
@@ -1460,7 +2253,16 @@ Notepad++ v6.4.2 new features and bug fixes:
 5. Fix Run dialog doesn't work with spaces in path.
 6. Fix "Find all in current document" asking for creating a new file bug (regression).
 
-### 6.4.1
+Included plugins:
+
+1.  DSpellCheck v1.2.6.1
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+
+### [6.4.1](http://download.notepad-plus-plus.org/repository/6.x/6.4.1/)
+2013-06-30
 
 Notepad++ v6.4 new features and bug fixes:
 
@@ -1489,7 +2291,8 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-### 6.3.3
+### [6.3.3](http://download.notepad-plus-plus.org/repository/6.x/6.3.3/)
+2013-05-05
 
 Notepad++ v6.3.3 new features:
 
@@ -1498,14 +2301,32 @@ Notepad++ v6.3.3 new features:
 3.  Add multi-select feature in Document List Panel and Close/Keep the selected files commands (right click).
 4.  Add new spell checker plugin(DSpellCheck).
 
-### 6.3.2
+Included plugins:
+
+1.  DSpellCheck v1.1.4
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+
+### [6.3.2](http://download.notepad-plus-plus.org/repository/6.x/6.3.2/)
+2013-04-03
 
 Notepad++ v6.3.2 fixed bug and added feature:
 
 1.  Fix a regression (performance issue).
 2.  Recognize wscript and Rakefile respectively as python and ruby file.
 
-### 6.3.1
+Included plugins:
+
+1.  Spell Checker v1.3.3
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+
+### [6.3.1](http://download.notepad-plus-plus.org/repository/6.x/6.3.1/)
+2013-03-17
 
 Notepad++ v6.3.1 fixed bugs and added features:
 
@@ -1516,7 +2337,16 @@ Notepad++ v6.3.1 fixed bugs and added features:
 5.  Fix the problem of Window position not saved/restored properly.
 6.  Add new API NPPM_GETCURRENTVIEW.
 
-### 6.3
+Included plugins:
+
+1.  Spell Checker v1.3.3
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+
+### [6.3](http://download.notepad-plus-plus.org/repository/6.x/6.3/)
+2013-02-03
 
 Notepad++ v6.3 fixed bugs and added features:
 
@@ -1551,7 +2381,27 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-### 6.2.2
+### [6.2.3](http://download.notepad-plus-plus.org/repository/6.x/6.2.3/)
+2012-12-16
+
+Notepad++ v6.2.3 fixed bugs and added features:
+
+1. Fix find "\r\n" bug in RegExpr mode.
+2. Change "Delete file" command to "Move to Recycle Bin".
+3. Add Remove empty lines feature.
+4. Change document default value from ANSI to UTF8 w/o BOM.
+5. Enable Word-completion under CJK environment for unicode document.
+
+Included plugins:
+
+1.  Spell Checker v1.3.3
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+
+### [6.2.2](http://download.notepad-plus-plus.org/repository/6.x/6.2.2/)
+2012-11-18
 
 Notepad++ v6.2.2 fixed bugs and added features:
 
@@ -1559,7 +2409,16 @@ Notepad++ v6.2.2 fixed bugs and added features:
 2.  Add selected line count display on the status bar.
 3.  Add the capacity to treat path like "\test\test.txt".
 
-### 6.2.1
+Included plugins:
+
+1.  Spell Checker v1.3.3
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+
+### [6.2.1](http://download.notepad-plus-plus.org/repository/6.x/6.2.1/)
+2012-11-11
 
 Notepad++ v6.2.1 fixed bugs:
 
@@ -1570,7 +2429,16 @@ Notepad++ v6.2.1 fixed bugs:
 5.  Fixed for the hex number detection bug of UDL2 (for example, 0xfece57 ok, but not 0xfe57ce).
 6.  Fix a crash bug while file path as argument and its length is more than 260 characters.
 
-### 6.2
+Included plugins:
+
+1.  Spell Checker v1.3.3
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+
+### [6.2](http://download.notepad-plus-plus.org/repository/6.x/6.2/)
+2012-10-10
 
 Notepad++ v6.2 includes a new User Defined Language (UDL2) system, the key features of UDL2 are:
 
@@ -1601,13 +2469,23 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-### 6.1.8
+### [6.1.8](http://download.notepad-plus-plus.org/repository/6.x/6.1.8/)
+2012-09-17
 
 Notepad++ v6.1.8 fixed bug (from v6.1.7):
 
 1.  Fix a regression of wrong behaviour while save an empty file.
 
-### 6.1.7
+Included plugins:
+
+1.  Spell Checker v1.3.3
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+
+### [6.1.7](http://download.notepad-plus-plus.org/repository/6.x/6.1.7/)
+2012-09-10
 
 Notepad++ v6.1.7 new features and fixed bugs:
 
@@ -1621,7 +2499,16 @@ Notepad++ v6.1.7 new features and fixed bugs:
 8.  Enhance comment operations: add stream Uncomment command and cross-calling of block feature.
 9.  Enhance TAB to space and space to TAB commands.
 
-### 6.1.6
+Included plugins:
+
+1.  Spell Checker v1.3.3
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+
+### [6.1.6](http://download.notepad-plus-plus.org/repository/6.x/6.1.6/)
+2012-08-16
 
 Notepad++ v6.1.6 new features and fixed bugs:
 
@@ -1635,7 +2522,16 @@ Notepad++ v6.1.6 new features and fixed bugs:
 8.  Fix a issue that "max number of recent files" cannot be set to 0.
 9.  Add font size 5, 6 and 7 in Style Configurator.
 
-### 6.1.5
+Included plugins:
+
+1.  Spell Checker v1.3.3
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+
+### [6.1.5](http://download.notepad-plus-plus.org/repository/6.x/6.1.5/)
+2012-07-07
 
 Notepad++ v6.1.5 fixed bugs:
 
@@ -1648,7 +2544,16 @@ Notepad++ v6.1.5 fixed bugs:
 7.  Fix xml syntax highlighting broken because of php preprocessor instruction inside.
 8.  Fix a GUI bug which shows empty tab row while closing a last tab in a row (in the multi-line tab mode).
 
-### 6.1.4
+Included plugins:
+
+1.  Spell Checker v1.3.3
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+
+### [6.1.4](http://download.notepad-plus-plus.org/repository/6.x/6.1.4/)
+2012-06-25
 
 Notepad++ v6.1.4 fixed bugs:
 
@@ -1657,7 +2562,16 @@ Notepad++ v6.1.4 fixed bugs:
 3.  Fix a regression in clickable link feature.
 4.  Add "reload from disk" command entry in tab context menu.
 
-### 6.1.3
+Included plugins:
+
+1.  Spell Checker v1.3.3
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+
+### [6.1.3](http://download.notepad-plus-plus.org/repository/6.x/6.1.3/)
+2012-05-28
 
 Notepad++ v6.1.3 enhancement and fixed bugs:
 
@@ -1668,13 +2582,31 @@ Notepad++ v6.1.3 enhancement and fixed bugs:
 5.  Fix a bug while command argument contain an empty string ("").
 6.  Fix mouse cursor disappearing bug on right click while a project item is dragging.
 
-### 6.1.2
+Included plugins:
+
+1.  Spell Checker v1.3.3
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+
+### [6.1.2](http://download.notepad-plus-plus.org/repository/6.x/6.1.2/)
+2012-04-26
 
 Notepad++ v6.1.2 fixed bugs:
 
 1.  Fix Notepad++ hanging bug due to the opened file containing a half of UTF-8 double byte sequence at the end of the file.
 
-### 6.1.1
+Included plugins:
+
+1.  Spell Checker v1.3.3
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+
+### [6.1.1](http://download.notepad-plus-plus.org/repository/6.x/6.1.1/)
+2012-04-18
 
 Notepad++ v6.1.1 modification and fixed bugs:
 
@@ -1683,7 +2615,16 @@ Notepad++ v6.1.1 modification and fixed bugs:
 3.  Fix a regression about auto-completion feature.
 4.  Fix focus on document map problem after its launch.
 
-### 6.1
+Included plugins:
+
+1.  Spell Checker v1.3.3
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+
+### [6.1](http://download.notepad-plus-plus.org/repository/6.x/6.1/)
+2012-04-09
 
 Notepad++ v6.1 fixed bugs:
 
@@ -1701,7 +2642,8 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-### 6.0
+### [6.0](http://download.notepad-plus-plus.org/repository/6.x/6.0/)
+2012-03-26
 
 Notepad++ v6 new features and enhancement:
 
@@ -1717,7 +2659,9 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-## 5.x
+
+## [5.x](http://download.notepad-plus-plus.org/repository/5.x/)
+
 
 ### 5.9.8
 
