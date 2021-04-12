@@ -215,7 +215,7 @@ Notepad++ v7.9 Enhancements & bug-fixes:
 3.  Fix Monitoring & document auto-update not scrolling to the end of the file with Word wrap enabled issue.
 4.  Fix mouse cursor flicker while hovering URLs.
 5.  Add back hovered blue underlined URLs.
-6.  Enhance C++, Perl, Python parsers and add VHDL in Function List. 
+6.  Enhance C++, Perl, Python parsers and add VHDL in Function List.
 7.  Improve some ambiguous commands naming in Shortcut Mapper.
 8.  Add an option to prevent right click from canceling selection.
 9.  Add ability to sort lines randomly.
@@ -649,7 +649,7 @@ Notepad++ v7.6.4 new features and bug-fixes:
 15. Check Updater's authenticity before its each launch to prevent from hijacking. (EURO-FOSSA)
 16. Fix stack buffer overflow in WordStyle dialog. (EURO-FOSSA)
 17. Fix stack buffer overflow issue on User Define Language dialog. (EURO-FOSSA)
-18. Prevent eventual DLL hijacking while loading plugins. (EURO-FOSSA) 
+18. Prevent eventual DLL hijacking while loading plugins. (EURO-FOSSA)
 
 Included plugins:
 
@@ -691,7 +691,7 @@ Updater (Installer only):
 ### [7.6.2](http://download.notepad-plus-plus.org/repository/7.x/7.6.2/)
 2019-01-01
 
-Notepad++ v7.6.2 Gilet Jaune (Yellow Vest) Edition 
+Notepad++ v7.6.2 Gilet Jaune (Yellow Vest) Edition
 Pourquoi Gilet Jaune? https://notepad-plus-plus.org/fr/news/notepad-7.6.2-released.html
 Why Yellow Vest?  https://notepad-plus-plus.org/news/notepad-7.6.2-released.html
 
@@ -931,7 +931,7 @@ Updater (Installer only):
 Notepad++ 7.5.3 bug-fixes:
 
 1.  Fix shell extension registration failure in installer.
-2.  Fix theme files installation failure in installer. 
+2.  Fix theme files installation failure in installer.
 3.  Fix DSpellCheck incomplete installation in installer.
 
 Included plugins:
@@ -1407,7 +1407,7 @@ Notepad++ v6.8.9 bug-fixes and enhancements:
 
 1.  Fix Notepad++ hanging issue while user uses touchscreen to activate Notepad++ window.
 3.  HTML auto-close tag enhancement: Prevent \<br\>, \<hr\>, \<img\>, \<link\> and \<meta\> from being closed automatically.
-3.  Project enhancement: Allows user defined extension to associate workspace file. 
+3.  Project enhancement: Allows user defined extension to associate workspace file.
 4.  Make behavior of SHIFT+END and SHIFT+HOME more consistent when word wrapping is enabled.
 5.  Add new API NPPM_SAVEFILE (for plugins) to save any file, not only the focused one.
 6.  Add file extensions for FreePascal/Lazarus pascal, lex (as C).
@@ -1446,7 +1446,7 @@ Included plugins:
 
 Notepad++ v6.8.7 bug-fixes and enhancements:
 
-1.  Fix crash while "backups and session snapshots" is activated. 
+1.  Fix crash while "backups and session snapshots" is activated.
 2.  Restore file extension feature in save dialog.
 3.  Fix crash issue while moving Find In Files progress window.
 4.  Fix tab settings not working in javascript.
@@ -1635,7 +1635,7 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### [6.7.9](http://download.notepad-plus-plus.org/repository/6.x/6.7.9/)
+### [6.7.9](http://download.notepad-plus-plus.org/repository/6.x/6.7.9/removed/)
 2015-06-12
 
 Notepad++ v6.7.9 new features and bug-fix:
@@ -1689,7 +1689,7 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### [6.7.8](http://download.notepad-plus-plus.org/repository/6.x/6.7.8/)
+### [6.7.8](http://download.notepad-plus-plus.org/repository/6.x/6.7.8/removed/)
 2015-05-16
 
 Notepad++ v6.7.8 new features and bug-fixes:
@@ -2663,7 +2663,8 @@ Included plugins:
 ## [5.x](http://download.notepad-plus-plus.org/repository/5.x/)
 
 
-### 5.9.8
+### [5.9.8](http://download.notepad-plus-plus.org/repository/5.x/5.9.8/)
+2012-01-04
 
 Notepad++ v5.9.8 new features and fixed bugs:
 
@@ -2674,28 +2675,104 @@ Notepad++ v5.9.8 new features and fixed bugs:
 5. Fix "Save all" GUI bug.
 6. Make plugins in "%APPDATA%\Notepad++\plugins\" override les plugins in Notepad++ installation directory. (Plugins loading from %APPDATA%\Notepad++\plugins\ is enabled only if "NPP_INSTALLED_DIR\Notepad++\allowAppDataPlugins.xml" is present)
 
-### 5.9.6.2
+Included plugins (Unicode):
+
+1.  Spell Checker v1.3.3
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 1.0.8
+5.  Converter 3.0
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.4.1
+3.  Spell Checker v1.3.1
+4.  NppExport v0.2.8
+5.  Light Explorer v1.6
+6.  Compare Plugin 1.5.6.1
+7.  Plugin Manager 1.0.8
+
+### [5.9.6.2](http://download.notepad-plus-plus.org/repository/5.x/5.9.6.2/)
+2011-11-13
 
 Notepad++ v5.9.6.2 new features and fixed bugs:
 
 1.  Fix a crash issue while right-clicking on the doc switcher's column control ("Name" and "Ext.").
 2.  Reduce the margin of edit zone.
 
-### 5.9.6.1
+Included plugins (Unicode):
+
+1.  Spell Checker v1.3.3
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 0.9.3.1
+5.  Converter 3.0
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.4.1
+3.  Spell Checker v1.3.3
+4.  NppExport v0.2.8
+5.  Light Explorer v1.6
+6.  Compare Plugin 1.5.5
+7.  Plugin Manager 0.9.3.1
+
+### [5.9.6.1](http://download.notepad-plus-plus.org/repository/5.x/5.9.6.1/)
+2011-11-05
 
 Notepad++ v5.9.6.1 new features and fixed bugs:
 
 1.  Fix the crash issue while execute "Add Files from Directory" command (Project Manager).
 2.  Enhance "Add files from Directory" command in Project Manager - sorted result: first all folders, then all files, both of them alphabetically.
 
-### 5.9.6
+Included plugins (Unicode):
+
+1.  Spell Checker v1.3.3
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 0.9.3.1
+5.  Converter 3.0
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.4.1
+3.  Spell Checker v1.3.3
+4.  NppExport v0.2.8
+5.  Light Explorer v1.6
+6.  Compare Plugin 1.5.5
+7.  Plugin Manager 0.9.3.1
+
+### [5.9.6](http://download.notepad-plus-plus.org/repository/5.x/5.9.6/)
+2011-10-31
 
 Notepad++ v5.9.6 new features and fixed bugs:
 
 1.  Add a new feature "Adding files recursively from a folder" in Project Manager.
 2.  Fix a bug in Project Manager regarding open and reload commands.
 
-### 5.9.5
+Included plugins (Unicode):
+
+1.  Spell Checker v1.3.3
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 0.9.3.1
+5.  Converter 3.0
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.4.1
+3.  Spell Checker v1.3.3
+4.  NppExport v0.2.8
+5.  Light Explorer v1.6
+6.  Compare Plugin 1.5.5
+7.  Plugin Manager 0.9.3.1
+
+### [5.9.5](http://download.notepad-plus-plus.org/repository/5.x/5.9.5/)
+2011-10-23
 
 Notepad++ v5.9.5 new features and fixed bugs:
 
@@ -2704,7 +2781,26 @@ Notepad++ v5.9.5 new features and fixed bugs:
 3.  Fix adding/hidding Language Menue item problem in Preference dialog.
 4.  Make Project Panel translatable.
 
-### 5.9.4
+Included plugins (Unicode):
+
+1.  Spell Checker v1.3.3
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 0.9.3.1
+5.  Converter 3.0
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.4.1
+3.  Spell Checker v1.3.3
+4.  NppExport v0.2.8
+5.  Light Explorer v1.6
+6.  Compare Plugin 1.5.5
+7.  Plugin Manager 0.9.3.1
+
+### [5.9.4](http://download.notepad-plus-plus.org/repository/5.x/5.9.4/)
+2011-10-11
 
 Notepad++ v5.9.4 new features and fixed bugs:
 
@@ -2715,7 +2811,26 @@ Notepad++ v5.9.4 new features and fixed bugs:
 5.  Fix ANSI version Clipboard history entries display bug.
 6.  Fix wrong display of tab number setting dialog in Lang Menu/Tab settings of Preferences dialog.
 
-### 5.9.3
+Included plugins (Unicode):
+
+1.  Spell Checker v1.3.3
+2.  NppFTP 0.24.1
+3.  NppExport v0.2.8
+4.  Plugin Manager 0.9.3.1
+5.  Converter 3.0
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.4.1
+3.  Spell Checker v1.3.3
+4.  NppExport v0.2.8
+5.  Light Explorer v1.6
+6.  Compare Plugin 1.5.5
+7.  Plugin Manager 0.9.3.1
+
+### [5.9.3](http://download.notepad-plus-plus.org/repository/5.x/5.9.3/)
+2011-07-24
 
 Notepad++ v5.9.3 new features and fixed bugs:
 
@@ -2728,7 +2843,26 @@ Notepad++ v5.9.3 new features and fixed bugs:
 7.  Fix "Replace all" feature hangs on the Regular Expression '$'.
 8.  Fix wrong result returned by NPPM_GETLANGUAGENAME.
 
-### 5.9.2
+Included plugins (Unicode):
+
+1.  Spell Checker v1.3.3
+2.  NppFTP 0.23
+3.  NppExport v0.2.8
+4.  Plugin Manager 0.9.3.1
+5.  Converter 3.0
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.4.1
+3.  Spell Checker v1.3.3
+4.  NppExport v0.2.8
+5.  Light Explorer v1.6
+6.  Compare Plugin 1.5.5
+7.  Plugin Manager 0.9.3.1
+
+### [5.9.2](http://download.notepad-plus-plus.org/repository/5.x/5.9.2/)
+2011-06-04
 
 Notepad++ v5.9.2 fixed bug (from v5.9.1):
 
@@ -2736,7 +2870,27 @@ Notepad++ v5.9.2 fixed bug (from v5.9.1):
 2. Fix the local directory installation option ignored issue in Installer.
 3. Reduce the recent file history width to 32 characters.
 
-### 5.9.1
+Included plugins (Unicode):
+
+1.  Spell Checker v1.3.3
+2.  NppFTP 0.23
+3.  NppExport v0.2.8
+4.  Compare Plugin 1.5.6.1
+5.  Plugin Manager 0.9.3.1
+6.  Converter 3.0
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.4.1
+3.  Spell Checker v1.3.3
+4.  NppExport v0.2.8
+5.  Light Explorer v1.6
+6.  Compare Plugin 1.5.5
+7.  Plugin Manager 0.9.3.1
+
+### [5.9.1](http://download.notepad-plus-plus.org/repository/5.x/5.9.1/)
+2011-05-31
 
 Notepad++ v5.9.1 new features and fixed bug (from v5.9):
 
@@ -2744,9 +2898,29 @@ Notepad++ v5.9.1 new features and fixed bug (from v5.9):
 2.  Add Clipboard History feature.
 3.  Add find characters in range feature.
 
-### 5.9
+Included plugins (Unicode):
 
-Notepad++ v5.9 new features and fixed bug (from v5.8.7) :
+1.  Spell Checker v1.3.3
+2.  NppFTP 0.23
+3.  NppExport v0.2.8
+4.  Compare Plugin 1.5.6.1
+5.  Plugin Manager 0.9.3.1
+6.  Converter 3.0
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.4.1
+3.  Spell Checker v1.3.3
+4.  NppExport v0.2.8
+5.  Light Explorer v1.6
+6.  Compare Plugin 1.5.5
+7.  Plugin Manager 0.9.3.1
+
+### [5.9](http://download.notepad-plus-plus.org/repository/5.x/5.9/)
+2011-03-31
+
+Notepad++ v5.9 new features and fixed bug (from v5.8.7):
 
 1.  Update Scintilla from 2.21 to 2.25
 2.  New feature: Non-greedy regular expression (Scintilla).
@@ -2777,7 +2951,8 @@ Included plugins (ANSI):
 7.  Compare Plugin 1.5.5
 8.  Plugin Manager 0.9.3.1
 
-### 5.8.7
+### [5.8.7](http://download.notepad-plus-plus.org/repository/5.x/5.8.7/)
+2011-01-28
 
 Notepad++ v5.8.7 new features and fixed bug (from v5.8.6) :
 
@@ -2788,7 +2963,28 @@ Notepad++ v5.8.7 new features and fixed bug (from v5.8.6) :
 5.  Change user manual format from chm to html.
 6.  Make minimalist installation available in installer.
 
-### 5.8.6
+Included plugins (Unicode):
+
+1.  TextFX v0.26
+2.  Spell Checker v1.3.3
+3.  NppFTP 0.23
+4.  NppExport v0.2.8
+5.  Compare Plugin 1.5.6.1
+6.  Plugin Manager 0.9.3.1
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.4.1
+3.  Spell Checker v1.3.3
+4.  MIME Tools v1.6
+5.  NppExport v0.2.8
+6.  Light Explorer v1.6
+7.  Compare Plugin 1.5.5
+8.  Plugin Manager 0.9.3.1
+
+### [5.8.6](http://download.notepad-plus-plus.org/repository/5.x/5.8.6/)
+2010-12-18
 
 Notepad++ v5.8.6 new features and fixed bugs (from v5.8.5) :
 
@@ -2802,7 +2998,28 @@ Notepad++ v5.8.6 new features and fixed bugs (from v5.8.5) :
 8.  Fix the changing theme settings makes switch back to the default theme bug.
 9.  Make english.xml customizable.
 
-### 5.8.5
+Included plugins (Unicode):
+
+1.  TextFX v0.26
+2.  Spell Checker v1.3.3
+3.  NppFTP 0.23
+4.  NppExport v0.2.8
+5.  Compare Plugin 1.5.6.1
+6.  Plugin Manager 0.9.3.1
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.4.1
+3.  Spell Checker v1.3.3
+4.  MIME Tools v1.6
+5.  NppExport v0.2.8
+6.  Light Explorer v1.6
+7.  Compare Plugin 1.5.5
+8.  Plugin Manager 0.9.3.1
+
+### [5.8.5](http://download.notepad-plus-plus.org/repository/5.x/5.8.5/)
+2010-11-23
 
 Notepad++ v5.8.5 new features and fixed bugs (from v5.8.4) :
 
@@ -2816,7 +3033,28 @@ Notepad++ v5.8.5 new features and fixed bugs (from v5.8.4) :
 8.  Modify File Association dialog UI.
 9.  Fix the initial document encoding is not set by "New Document Settings".
 
-### 5.8.4
+Included plugins (Unicode):
+
+1.  TextFX v0.26
+2.  Spell Checker v1.3.3
+3.  NppFTP 0.23
+4.  NppExport v0.2.8
+5.  Compare Plugin 1.5.6.1
+6.  Plugin Manager 0.9.3.1
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.4.1
+3.  Spell Checker v1.3.3
+4.  MIME Tools v1.6
+5.  NppExport v0.2.8
+6.  Light Explorer v1.6
+7.  Compare Plugin 1.5.5
+8.  Plugin Manager 0.9.3.1
+
+### [5.8.4](http://download.notepad-plus-plus.org/repository/5.x/5.8.4/)
+2010-11-14
 
 Notepad++ v5.8.4 new features and fixed bugs (from v5.8.3) :
 
@@ -2829,7 +3067,28 @@ Notepad++ v5.8.4 new features and fixed bugs (from v5.8.3) :
 7.  Add "-alwaysOnTop" command line argument.
 8.  Fix icon display glitch in shell extension context menu.
 
-### 5.8.3
+Included plugins (Unicode):
+
+1.  TextFX v0.26
+2.  Spell Checker v1.3.3
+3.  NppFTP 0.23
+4.  NppExport v0.2.8
+5.  Compare Plugin 1.5.6.1
+6.  Plugin Manager 0.9.3.1
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.4.1
+3.  Spell Checker v1.3.3
+4.  MIME Tools v1.6
+5.  NppExport v0.2.8
+6.  Light Explorer v1.6
+7.  Compare Plugin 1.5.5
+8.  Plugin Manager 0.9.3.1
+
+### [5.8.3](http://download.notepad-plus-plus.org/repository/5.x/5.8.3/)
+2010-11-01
 
 Notepad++ v5.8.3 new features and fixed bugs (from v5.8.2) :
 
@@ -2846,7 +3105,28 @@ Notepad++ v5.8.3 new features and fixed bugs (from v5.8.2) :
 11. Fix a heap corruption of ColourPicker.
 12. Due to UAC issue, doLocalConf.xml is ignored under vista and windows 7, if Notepad++ is installed in "Program files" directory.
 
-### 5.8.2
+Included plugins (Unicode):
+
+1.  TextFX v0.26
+2.  Spell Checker v1.3.3
+3.  NppFTP 0.23
+4.  NppExport v0.2.8
+5.  Compare Plugin 1.5.6.1
+6.  Plugin Manager 0.9.3.1
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.4.1
+3.  Spell Checker v1.3.3
+4.  MIME Tools v1.6
+5.  NppExport v0.2.8
+6.  Light Explorer v1.6
+7.  Compare Plugin 1.5.5
+8.  Plugin Manager 0.9.3.1
+
+### [5.8.2](http://download.notepad-plus-plus.org/repository/5.x/5.8.2/)
+2010-10-10
 
 Notepad++ v5.8.2 fixed bugs (from v5.8.1) :
 
@@ -2855,7 +3135,28 @@ Notepad++ v5.8.2 fixed bugs (from v5.8.1) :
 3.  Fix C# syntax highlighting disabled problem after reloading.
 4.  Fix find performance issue related macro recording.
 
-### 5.8.1
+Included plugins (Unicode):
+
+1.  TextFX v0.26
+2.  Spell Checker v1.3.3
+3.  NppFTP 0.23
+4.  NppExport v0.2.8
+5.  Compare Plugin 1.5.6.1
+6.  Plugin Manager 0.9.3.1
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.4.1
+3.  Spell Checker v1.3.3
+4.  MIME Tools v1.6
+5.  NppExport v0.2.8
+6.  Light Explorer v1.6
+7.  Compare Plugin 1.5.5
+8.  Plugin Manager 0.9.3.1
+
+### [5.8.1](http://download.notepad-plus-plus.org/repository/5.x/5.8.1/)
+2010-09-27
 
 Notepad++ v5.8.1 new features and fixed bugs (from v5.8) :
 
@@ -2865,7 +3166,28 @@ Notepad++ v5.8.1 new features and fixed bugs (from v5.8) :
 4.  Fix macro record bug from ANSI document.
 5.  Fix hidding/showing status bar bug.
 
-### 5.8
+Included plugins (Unicode):
+
+1.  TextFX v0.26
+2.  Spell Checker v1.3.3
+3.  NppFTP 0.23
+4.  NppExport v0.2.8
+5.  Compare Plugin 1.5.6.1
+6.  Plugin Manager 0.9.3.1
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.4.1
+3.  Spell Checker v1.3.3
+4.  MIME Tools v1.6
+5.  NppExport v0.2.8
+6.  Light Explorer v1.6
+7.  Compare Plugin 1.5.5
+8.  Plugin Manager 0.9.3.1
+
+### [5.8](http://download.notepad-plus-plus.org/repository/5.x/5.8/)
+2010-09-19
 
 Notepad++ v5.8 new features and fixed bugs (from v5.7) :
 
@@ -2914,7 +3236,8 @@ Included plugins (ANSI):
 7.  Compare Plugin 1.5.5
 8.  Plugin Manager 0.9.3.1
 
-### 5.7
+### [5.7](http://download.notepad-plus-plus.org/repository/5.x/5.7/)
+2010-07-04
 
 Notepad++ v5.7 new features and fixed bugs (from v5.6.8) :
 
@@ -2954,7 +3277,8 @@ Included plugins (ANSI):
 7.  Compare Plugin 1.5.5
 8.  Plugin Manager 0.9.3.0
 
-### 5.6.8
+### [5.6.8](http://download.notepad-plus-plus.org/repository/5.x/5.6.8/)
+2010-03-04
 
 Notepad++ v5.6.8 new features and fixed bugs (from v5.6.7) :
 
@@ -2962,7 +3286,28 @@ Notepad++ v5.6.8 new features and fixed bugs (from v5.6.7) :
 2.  Fix Find in files results highlighting regression bug.
 3.  Fix regression bug (include the correct SciLexer.dll) about insensible case search mode.
 
-### 5.6.7
+Included plugins (Unicode):
+
+1.  TextFX v0.26
+2.  Spell Checker v1.3.3
+3.  MIME Tools v1.6
+4.  NppExport v0.2.8
+5.  Compare Plugin 1.5.5
+6.  Plugin Manager 0.9.3.0
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.3.2
+3.  Spell Checker v1.3.3
+4.  MIME Tools v1.6
+5.  NppExport v0.2.8
+6.  Light Explorer v1.6
+7.  Compare Plugin 1.5.5
+8.  Plugin Manager 0.9.3.0
+
+### [5.6.7](http://download.notepad-plus-plus.org/repository/5.x/5.6.7/)
+2010-02-21
 
 Notepad++ v5.6.7 new features and fixed bugs (from v5.6.6) :
 
@@ -2972,13 +3317,55 @@ Notepad++ v5.6.7 new features and fixed bugs (from v5.6.6) :
 4.  Enlarge recognition of clickable link from "http://" to any URI.
 5.  Fix the bug while changing the language list in Style Configurator, the "Save and close" button is enabled.
 
-### 5.6.6
+Included plugins (Unicode):
+
+1.  TextFX v0.26
+2.  Spell Checker v1.3.3
+3.  MIME Tools v1.6
+4.  NppExport v0.2.8
+5.  Compare Plugin 1.5.5
+6.  Plugin Manager 0.9.3.0
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.3.2
+3.  Spell Checker v1.3.3
+4.  MIME Tools v1.6
+5.  NppExport v0.2.8
+6.  Light Explorer v1.6
+7.  Compare Plugin 1.5.5
+8.  Plugin Manager 0.9.3.0
+
+### [5.6.6](http://download.notepad-plus-plus.org/repository/5.x/5.6.6/)
+2010-01-25
 
 Notepad++ v5.6.6 new features and fixed bugs (from v5.6.5) :
 
 1.  Fixed Search bug with Chinese/Japanese/Korean characters.
 
-### 5.6.5
+Included plugins (Unicode):
+
+1.  TextFX v0.26
+2.  Spell Checker v1.3.3
+3.  MIME Tools v1.6
+4.  NppExport v0.2.8
+5.  Compare Plugin 1.5.5
+6.  Plugin Manager 0.9.3.0
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.3.2
+3.  Spell Checker v1.3.3
+4.  MIME Tools v1.6
+5.  NppExport v0.2.8
+6.  Light Explorer v1.6
+7.  Compare Plugin 1.5.5
+8.  Plugin Manager 0.9.3.0
+
+### [5.6.5](http://download.notepad-plus-plus.org/repository/5.x/5.6.5/)
+2010-01-24
 
 Notepad++ v5.6.5 new features and fixed bugs (from v5.6.4) :
 
@@ -2992,21 +3379,93 @@ Notepad++ v5.6.5 new features and fixed bugs (from v5.6.4) :
 8.  Fix finding "\0" or "\x00" issue in find extended mode.
 9.  Add "\u" in find extended mode to find Unicode encoding character(ex. "\u00e9" find 'é').
 
-### 5.6.4
+Included plugins (Unicode):
+
+1.  TextFX v0.26
+2.  Spell Checker v1.3.3
+3.  MIME Tools v1.6
+4.  NppExport v0.2.8
+5.  NppNetNote v0.1
+6.  Compare Plugin 1.5.5
+7.  Plugin Manager 0.9.3.0
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.3.2
+3.  Spell Checker v1.3.3
+4.  MIME Tools v1.6
+5.  NppExport v0.2.8
+6.  Light Explorer v1.6
+7.  NppNetNote v0.1
+8.  Compare Plugin 1.5.5
+9.  Plugin Manager 0.9.3.0
+
+### [5.6.4](http://download.notepad-plus-plus.org/repository/5.x/5.6.4/)
+2009-12-27
 
 Notepad++ v5.6.4 new features and fixed bugs (from v5.6.3) :
 
 1.  Add feature of conversion from a localization encoding to UNICODE.
 2.  Fix status bar display bug that xml/html utf8 indicator makes status bar display ANSI instead of ANSI as UTF-8.
 
-### 5.6.3
+Included plugins (Unicode):
+
+1.  TextFX v0.26
+2.  NppExec v0.3.2
+3.  Spell Checker v1.3.3
+4.  MIME Tools v1.6
+5.  NppExport v0.2.8
+6.  NppNetNote v0.1
+7.  Compare Plugin 1.5.5
+8.  Plugin Manager 0.9.3.0
+9.  Light Explorer v2.0
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.3.2
+3.  Spell Checker v1.3.3
+4.  MIME Tools v1.6
+5.  NppExport v0.2.8
+6.  Light Explorer v1.6
+7.  NppNetNote v0.1
+8.  Compare Plugin 1.5.5
+9.  Plugin Manager 0.9.3.0
+
+### [5.6.3](http://download.notepad-plus-plus.org/repository/5.x/5.6.3/)
+2009-12-17
 
 Notepad++ v5.6.3 new features and fixed bugs (from v5.6.2) :
 
 1.  Add restore button in fullscreen and postIt mode.
 2.  Fix auto-updater bug.
 
-### 5.6.2
+Included plugins (Unicode):
+
+1.  TextFX v0.26
+2.  NppExec v0.3.2
+3.  Spell Checker v1.3.3
+4.  MIME Tools v1.6
+5.  NppExport v0.2.8
+6.  NppNetNote v0.1
+7.  Compare Plugin 1.5.5
+8.  Plugin Manager 0.9.3.0
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.3.2
+3.  Spell Checker v1.3.3
+4.  MIME Tools v1.6
+5.  NppExport v0.2.8
+6.  Light Explorer v1.5
+7.  NppNetNote v0.1
+8.  Compare Plugin 1.5.5
+9.  Plugin Manager 0.9.3.0
+
+### [5.6.2](http://download.notepad-plus-plus.org/repository/5.x/5.6.2/)
+2009-12-11
 
 Notepad++ v5.6.2 new features and fixed bugs (from v5.6.1) :
 
@@ -3016,7 +3475,31 @@ Notepad++ v5.6.2 new features and fixed bugs (from v5.6.1) :
 4.  Fix the translated sub menu entries applying on the menu item.
 5.  Display more information while catching of plugins crash.
 
-### 5.6.1
+Included plugins (Unicode):
+
+1.  TextFX v0.26
+2.  NppExec v0.3.2
+3.  Spell Checker v1.3.3
+4.  MIME Tools v1.6
+5.  NppExport v0.2.8
+6.  NppNetNote v0.1
+7.  Compare Plugin 1.5.5
+8.  Plugin Manager 0.9.3.0
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.3.2
+3.  Spell Checker v1.3.3
+4.  MIME Tools v1.6
+5.  NppExport v0.2.8
+6.  Light Explorer v1.5
+7.  NppNetNote v0.1
+8.  Compare Plugin 1.5.5
+9.  Plugin Manager 0.9.3.0
+
+### [5.6.1](http://download.notepad-plus-plus.org/repository/5.x/5.6.1/)
+2009-12-05
 
 Notepad++ v5.6.1 new features and fixed bugs (from v5.6) :
 
@@ -3029,7 +3512,31 @@ Notepad++ v5.6.1 new features and fixed bugs (from v5.6) :
 7.  Add DOS CodePage : CP437, CP737, CP850, CP852, CP855, CP857, CP858, CP860, CP861, CP863, CP865, CP866 and CP869.
 8.  Fix localization combo box unselected in preference dialog bug after startup (when a localization file is in use).
 
-### 5.6
+Included plugins (Unicode):
+
+1.  TextFX v0.26
+2.  NppExec v0.3.2
+3.  Spell Checker v1.3.3
+4.  MIME Tools v1.6
+5.  NppExport v0.2.8
+6.  NppNetNote v0.1
+7.  Compare Plugin 1.5.5
+8.  Plugin Manager 0.9.3.0
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.3.2
+3.  Spell Checker v1.3.3
+4.  MIME Tools v1.6
+5.  NppExport v0.2.8
+6.  Light Explorer v1.5
+7.  NppNetNote v0.1
+8.  Compare Plugin 1.5.5
+9.  Plugin Manager 0.9.3.0
+
+### [5.6](http://download.notepad-plus-plus.org/repository/5.x/5.6/)
+2009-11-30
 
 Notepad++ v5.6 new features and fixed bugs (from v5.5.1) :
 
@@ -3074,7 +3581,8 @@ Included plugins (ANSI):
 8.  Compare Plugin 1.5.5
 9.  Plugin Manager 0.9.3.0
 
-### 5.5.1
+### [5.5.1](http://download.notepad-plus-plus.org/repository/5.x/5.5.1/)
+2009-10-08
 
 Notepad++ v5.5.1 new features and fixed bugs (from v5.5) :
 
@@ -3088,7 +3596,33 @@ Notepad++ v5.5.1 new features and fixed bugs (from v5.5) :
 	- Context menu icon properly rendered
 	- Incorporate dynamic icon for registered filetypes
 
-### 5.5
+Included plugins (Unicode):
+
+1.  TextFX v0.26
+2.  NppExec v0.3.2
+3.  Spell Checker v1.3.3
+4.  MIME Tools v1.6
+5.  NppExport v0.2.8
+6.  Doc Monitor v2.2
+7.  NppNetNote v0.1
+8.  Compare Plugin 1.5.5
+9.  Plugin Manager 0.9.3.0
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.3.2
+3.  Spell Checker v1.3.3
+4.  MIME Tools v1.6
+5.  NppExport v0.2.8
+6.  Light Explorer v1.5
+7.  Doc Monitor v2.2
+8.  NppNetNote v0.1
+9.  Compare Plugin 1.5.5
+10. Plugin Manager 0.9.3.0
+
+### [5.5](http://download.notepad-plus-plus.org/repository/5.x/5.5/)
+2009-09-22
 
 Notepad++ v5.5 new features and fixed bugs (from v5.4.5) :
 
@@ -3141,7 +3675,8 @@ Included plugins (ANSI):
 8.  NppNetNote v0.1
 9.  Compare Plugin 1.5.5
 
-### 5.4.5
+### [5.4.5](http://download.notepad-plus-plus.org/repository/5.x/5.4.5/)
+2009-07-14
 
 Notepad++ v5.4.5 fixed bugs (from v5.4.4) :
 
@@ -3152,7 +3687,35 @@ Notepad++ v5.4.5 fixed bugs (from v5.4.4) :
 5.  Fix Pascal and Scheme syntax highlighting problem (fixes in styles.xml).
 6.  Add SQL folding capacity.
 
-### 5.4.4
+Included plugins (Unicode):
+
+1.  TextFX v0.26
+2.  NppExec v0.3 RC1
+3.  Spell Checker v1.3.2
+4.  MIME Tools v1.5
+5.  FTP_synchronize v0.9.6
+6.  NppExport v0.2.8
+7.  Doc Monitor v2.2
+8.  NppNetNote v0.1
+9.  ChangeMarkers 1.2.1
+10. Compare Plugin 1.5.4
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.3 RC1
+3.  Spell Checker v1.3.1
+4.  MIME Tools v1.5
+5.  FTP_synchronize v0.9.6
+6.  NppExport v0.2.8
+7.  Light Explorer v1.5
+8.  Doc Monitor v2.2
+9.  NppNetNote v0.1
+10. ChangeMarkers 1.2.1
+11. Compare Plugin 1.5.4
+
+### [5.4.4](http://download.notepad-plus-plus.org/repository/5.x/5.4.4/)
+2009-07-05
 
 Notepad++ v5.4.4 fixed bugs (from v5.4.3) :
 
@@ -3170,14 +3733,66 @@ Notepad++ v5.4.4 fixed bugs (from v5.4.3) :
 12. Fix the clickable link issue for some links (add '~' in RegExp).
 13. Fix the bug that Notepad++ does not show on while it is minimized and its file is modified from outside.
 
-### 5.4.3
+Included plugins (Unicode):
+
+1.  TextFX v0.26
+2.  NppExec v0.3 RC1
+3.  Spell Checker v1.3.2
+4.  MIME Tools v1.5
+5.  FTP_synchronize v0.9.6
+6.  NppExport v0.2.8
+7.  Doc Monitor v2.2
+8.  NppNetNote v0.1
+9.  ChangeMarkers 1.2.1
+
+Included plugins (ANSI):
+
+1.   TextFX v0.25
+2.   NppExec v0.3 RC1
+3.   Spell Checker v1.3.1
+4.   MIME Tools v1.5
+5.   FTP_synchronize v0.9.6
+6.   NppExport v0.2.8
+7.   Light Explorer v1.5
+8.   Doc Monitor v2.2
+9.   NppNetNote v0.1
+10.  ChangeMarkers 1.2.1
+
+### [5.4.3](http://download.notepad-plus-plus.org/repository/5.x/5.4.3/)
+2009-06-07
 
 Notepad++ v5.4.3 fixed bugs (from v5.4.2) :
 
 1.  Fix clickable link styling bug.
 2.  Fix document tab click launching a new instance bug.
 
-### 5.4.2
+Included plugins (Unicode):
+
+1.  TextFX v0.26
+2.  NppExec v0.3 RC1
+3.  Spell Checker v1.3.2
+4.  MIME Tools v1.5
+5.  FTP_synchronize v0.9.6
+6.  NppExport v0.2.8
+7.  Doc Monitor v2.2
+8.  NppNetNote v0.1
+9.  ChangeMarkers 1.2.1
+
+Included plugins (ANSI):
+
+1.   TextFX v0.25
+2.   NppExec v0.3 RC1
+3.   Spell Checker v1.3.1
+4.   MIME Tools v1.5
+5.   FTP_synchronize v0.9.6
+6.   NppExport v0.2.8
+7.   Light Explorer v1.5
+8.   Doc Monitor v2.2
+9.   NppNetNote v0.1
+10.  ChangeMarkers 1.2.1
+
+### [5.4.2](http://download.notepad-plus-plus.org/repository/5.x/5.4.2/)
+2009-06-01
 
 Notepad++ v5.4.2 fixed bugs (from v5.4.1) :
 
@@ -3185,7 +3800,33 @@ Notepad++ v5.4.2 fixed bugs (from v5.4.1) :
 2.  Fix only one document "Move to other view" close Notepad++ instance issue.
 3.  Fix plugin menu Boolean check box bug.
 
-### 5.4.1
+Included plugins (Unicode):
+
+1.  TextFX v0.26
+2.  NppExec v0.3 RC1
+3.  Spell Checker v1.3.2
+4.  MIME Tools v1.5
+5.  FTP_synchronize v0.9.6
+6.  NppExport v0.2.8
+7.  Doc Monitor v2.2
+8.  NppNetNote v0.1
+9.  ChangeMarkers 1.2.0
+
+Included plugins (ANSI):
+
+1.   TextFX v0.25
+2.   NppExec v0.3 RC1
+3.   Spell Checker v1.3.1
+4.   MIME Tools v1.5
+5.   FTP_synchronize v0.9.6
+6.   NppExport v0.2.8
+7.   Light Explorer v1.5
+8.   Doc Monitor v2.2
+9.   NppNetNote v0.1
+10.  ChangeMarkers 1.2.0
+
+### [5.4.1](http://download.notepad-plus-plus.org/repository/5.x/5.4.1/)
+2009-05-27
 
 Notepad++ v5.4.1 new features and fixed bugs (from v5.4) :
 
@@ -3196,7 +3837,33 @@ Notepad++ v5.4.1 new features and fixed bugs (from v5.4) :
 5.  Add readonly change status notification for plugin system.
 6.  Fix Style Configurator user extension handler.
 
-### 5.4
+Included plugins (Unicode):
+
+1.  TextFX v0.26
+2.  NppExec v0.3 RC1
+3.  Spell Checker v1.3.2
+4.  MIME Tools v1.5
+5.  FTP_synchronize v0.9.6
+6.  NppExport v0.2.8
+7.  Doc Monitor v2.2
+8.  NppNetNote v0.1
+9.  ChangeMarkers 1.2.0
+
+Included plugins (ANSI):
+
+1.   TextFX v0.25
+2.   NppExec v0.3 RC1
+3.   Spell Checker v1.3.1
+4.   MIME Tools v1.5
+5.   FTP_synchronize v0.9.6
+6.   NppExport v0.2.8
+7.   Light Explorer v1.5
+8.   Doc Monitor v2.2
+9.   NppNetNote v0.1
+10.  ChangeMarkers 1.2.0
+
+### [5.4](http://download.notepad-plus-plus.org/repository/5.x/5.4/)
+2009-05-25
 
 Notepad++ v5.4 new features and fixed bugs (from v5.3.1) :
 
@@ -3252,7 +3919,8 @@ Included plugins (ANSI):
 9.   NppNetNote v0.1
 10.  ChangeMarkers 1.2.0
 
-### 5.3.1
+### [5.3.1](http://download.notepad-plus-plus.org/repository/5.x/5.3.1/)
+2009-03-29
 
 Notepad++ v5.3.1 new features and fixed bugs (from v5.3) :
 
@@ -3261,7 +3929,31 @@ Notepad++ v5.3.1 new features and fixed bugs (from v5.3) :
 3.  Stop the indicator highlighting while the line change marker margin is hidden.
 4.  SConstruct and SConscript are recognized as python file.
 
-### 5.3
+Included plugins (Unicode):
+
+1.  TextFX v0.26
+2.  NppExec v0.3 RC1
+3.  Spell Checker v1.3.2
+4.  MIME Tools v1.5
+5.  FTP_synchronize v0.9.6
+6.  NppExport v0.2.8
+7.  Doc Monitor v2.2
+8.  NppNetNote v0.1
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.3 RC1
+3.  Spell Checker v1.3.1
+4.  MIME Tools v1.5
+5.  FTP_synchronize v0.9.6
+6.  NppExport v0.2.8
+7.  Light Explorer v1.5
+8.  Doc Monitor v2.2
+9.  NppNetNote v0.1
+
+### [5.3](http://download.notepad-plus-plus.org/repository/5.x/5.3/)
+2009-03-20
 
 Notepad++ v5.3 new feature and fixed bugs (from v5.2) :
 
@@ -3304,7 +3996,8 @@ Included plugins (ANSI):
 8.  Doc Monitor v2.2
 9.  NppNetNote v0.1
 
-### 5.2
+### [5.2](http://download.notepad-plus-plus.org/repository/5.x/5.2/)
+2009-02-08
 
 Notepad++ v5.2 new feature and fixed bugs (from v5.1.4) :
 
@@ -3347,7 +4040,8 @@ Included plugins (ANSI):
 9.  Doc Monitor v2.2
 10. NppNetNote v0.1
 
-### 5.1.4
+### [5.1.4](http://download.notepad-plus-plus.org/repository/5.x/5.1.4/)
+2009-01-11
 
 Notepad++ v5.1.4 new feature and fixed bugs (from v5.1.3) :
 
@@ -3360,7 +4054,33 @@ Notepad++ v5.1.4 new feature and fixed bugs (from v5.1.3) :
 7.  Add new plugin notification message NPPN_WORDSTYLESUPDATED.
 8.  Add 2 plugin messages for shortcut feature : NPPN_SHORTCUTREMAPPED notification and NPPM_GETSHORTCUTBYCMDID message.
 
-### 5.1.3
+Included plugins (Unicode):
+
+1.  TextFX v0.25
+2.  NppExec 0.3 beta1
+3.  Spell Checker v1.3.2
+4.  MIME Tools v1.5
+5.  FTP_synchronize v0.9.6
+6.  NppExport v0.2.8
+7.  Doc Monitor v2.2
+8.  NppNetNote v0.1
+9.  Compare plugin v1.5.2
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.25R2
+3.  Spell Checker v1.3.1
+4.  MIME Tools v1.5
+5.  FTP_synchronize v0.9.6
+6.  NppExport v0.2.8
+7.  Compare plugin v1.5.1
+8.  Light Explorer v1.5
+9.  Doc Monitor v2.2
+10. NppNetNote v0.1
+
+### [5.1.3](http://download.notepad-plus-plus.org/repository/5.x/5.1.3/)
+2008-12-29
 
 Notepad++ v5.1.3 new feature and fixed bugs (from v5.1.2) :
 
@@ -3375,7 +4095,33 @@ Notepad++ v5.1.3 new feature and fixed bugs (from v5.1.2) :
 9.  Fix Tidy installation problem for TextFX plugin.
 10. Change the N++ recovery directory from c:\N++RECOV to %temp%\N++RECOV.
 
-### 5.1.2
+Included plugins (Unicode):
+
+1.  TextFX v0.25
+2.  NppExec 0.3 beta1
+3.  Spell Checker v1.3.2
+4.  MIME Tools v1.5
+5.  FTP_synchronize v0.9.6
+6.  NppExport v0.2.8
+7.  Doc Monitor v2.2
+8.  NppNetNote v0.1
+9.  Compare plugin v1.5.2
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.25R2
+3.  Spell Checker v1.3.1
+4.  MIME Tools v1.5
+5.  FTP_synchronize v0.9.6
+6.  NppExport v0.2.8
+7.  Compare plugin v1.5.1
+8.  Light Explorer v1.5
+9.  Doc Monitor v2.2
+10. NppNetNote v0.1
+
+### [5.1.2](http://download.notepad-plus-plus.org/repository/5.x/5.1.2/)
+2008-12-14
 
 Notepad++ v5.1.2 fixed bugs (from v5.1.1) :
 
@@ -3393,7 +4139,33 @@ Notepad++ v5.1.2 fixed bugs (from v5.1.1) :
 12. Fix caret position moving problem after loading a session.
 13. Fix bug when pasting to bookmarked lines in Unicode version.
 
-### 5.1.1
+Included plugins (Unicode):
+
+1.  TextFX v0.25
+2.  NppExec 0.3 beta1
+3.  Spell Checker v1.3.2
+4.  MIME Tools v1.5
+5.  FTP_synchronize v0.9.6
+6.  NppExport v0.2.8
+7.  Compare plugin v1.5.1
+8.  Doc Monitor v2.2
+9.  NppNetNote v0.1
+
+Included plugins (ANSI):
+
+1.  TextFX v0.25
+2.  NppExec v0.25R2
+3.  Spell Checker v1.3.1
+4.  MIME Tools v1.5
+5.  FTP_synchronize v0.9.6
+6.  NppExport v0.2.8
+7.  Compare plugin v1.5.1
+8.  Light Explorer v1.5
+9.  Doc Monitor v2.2
+10. NppNetNote v0.1
+
+### [5.1.1](http://download.notepad-plus-plus.org/repository/5.x/5.1.1/)
+2008-11-11
 
 Notepad++ v5.1.1 fixed bugs (from v5.1) :
 
@@ -3404,7 +4176,33 @@ Notepad++ v5.1.1 fixed bugs (from v5.1) :
 5.  Fix calltip argument with 'L' leader character bug.
 6.  Fix tab control draw bug.
 
-### 5.1
+Included plugins (Unicode):
+
+1.  MIME Tools v1.5
+2.  NppExport v0.2.8
+3.  Doc Monitor v2.2
+4.  NppAutoIndent 1.2
+5.  FTP_synchronize v0.9.6
+6.  NppAutoIndent 1.2
+7.  NppNetNote v0.1
+8.  TexFX v0.24a
+  
+Included plugins (ANSI):
+
+1.  TexFX v0.24a
+2.  NppExec v0.25R2
+3.  Spell Checker v1.3.1
+4.  MIME Tools v1.5
+5.  FTP_synchronize v0.9.6
+6.  NppExport v0.2.8
+7.  Compare plugin v1.5.1
+8.  Light Explorer v1.5
+9.  Doc Monitor v2.2
+10. NppAutoIndent 1.2
+11. NppNetNote v0.1
+
+### [5.1](http://download.notepad-plus-plus.org/repository/5.x/5.1/)
+2008-10-26
 
 Notepad++ v5.1 fixed bugs and added features (from v5.0.3) :
 
@@ -3462,7 +4260,8 @@ Included plugins (ANSI):
 10. NppAutoIndent 1.2
 11. NppDocShare v0.1
 
-### 5.0.3
+### [5.0.3](http://download.notepad-plus-plus.org/repository/5.x/5.0.3/)
+2008-08-03
 
 Notepad++ v5.0.3 fixed bugs and added features (from v5.0.2) :
 
@@ -3470,7 +4269,20 @@ Notepad++ v5.0.3 fixed bugs and added features (from v5.0.2) :
 2. Fix the display problem in found results dialog while processing find in all opened files/find in files in a file contains a very long line.
 3. Fix not remembering the history file setting "Don't check at launch time" option bug.
 
-### 5.0.2
+Included plugins :
+
+1. TexFX v0.24a
+2. NppExec v0.2 RC3.2
+3. Spell Checker v1.3.1
+4. MIME Tools v1.4
+5. FTP_synchronize v0.9.6
+6. NppExport v0.2.7.3
+7. Compare plugin v1.5.1
+8. Light Explorer v1.5
+9. Doc Monitor v2.1
+
+### [5.0.2](http://download.notepad-plus-plus.org/repository/5.x/5.0.2/)
+2008-07-21
 
 Notepad++ v5.0.2 fixed bugs and added features (from v5.0.1) :
 
@@ -3481,7 +4293,7 @@ Notepad++ v5.0.2 fixed bugs and added features (from v5.0.1) :
 5. Improve opening file performance.
 6. Fix bug when closing file using close button.
 
-### 5.0.1 (missing .txt)
+### 5.0.1
 
 Notepad++ v5.0.1 fixed bugs and added features (from v5) :
 
@@ -3495,7 +4307,8 @@ Notepad++ v5.0.1 fixed bugs and added features (from v5) :
 8.  Re-enable gcc compiler environment (minGW).
 9.  Fix bug : Syntax highlighting is not applied after "Save as".
 
-### 5.0
+### [5.0](http://download.notepad-plus-plus.org/repository/5.x/5.0/)
+2008-07-06
 
 Notepad++ v5 fixed bugs and added features (from v4.9.2) :
 
@@ -3536,9 +4349,12 @@ Included plugins :
 8. Light Explorer v1.5
 9. Doc Monitor v2.1
 
-## 4.x
 
-### 4.9.2
+## [4.x](http://download.notepad-plus-plus.org/repository/4.x/)
+
+
+### [4.9.2](http://download.notepad-plus-plus.org/repository/4.x/4.9.2/)
+2008-05-11
 
 Notepad++ v4.9.2 fixed bugs and added features (from v4.8.5) :
 
@@ -3574,7 +4390,8 @@ Included plugins :
 8. Light Explorer v1.5
 9. Doc Monitor v2.1
 
-### 4.9.1
+### [4.9.1](http://download.notepad-plus-plus.org/repository/4.x/4.9.1/)
+2008-05-04
 
 Notepad++ v4.9.1 fixed bugs and added features (from v4.8.5) :
 
@@ -3608,7 +4425,8 @@ Included plugins :
 8. Light Explorer v1.5
 9. Doc Monitor v2.1
 
-### 4.9
+### [4.9](http://download.notepad-plus-plus.org/repository/4.x/4.9/)
+2008-05-01
 
 Notepad++ v4.9 fixed bugs and added features (from v4.8.5) :
 
@@ -3640,7 +4458,8 @@ Included plugins :
 8. Light Explorer v1.4
 9. Doc Monitor v2.1
 
-### 4.8.5
+### [4.8.5](http://download.notepad-plus-plus.org/repository/4.x/4.8.5/)
+2008-04-11
 
 Notepad++ v4.8.5 fixed bugs and added features (from v4.8.2) :
 
@@ -3664,7 +4483,8 @@ Included plugins :
 8. Light Explorer v1.4
 9. Doc Monitor v2.0
 
-### 4.8.2
+### [4.8.2](http://download.notepad-plus-plus.org/repository/4.x/4.8.2/)
+2008-03-09
 
 Notepad++ v4.8.2 fixed bugs and added features (from v4.8.1) :
 
@@ -3674,31 +4494,6 @@ Notepad++ v4.8.2 fixed bugs and added features (from v4.8.1) :
 4.  Fix the hot key problem : make Alt+f+s work again.
 5.  Fix the hardware problem : make keyboard commands (such as "e-mail", "calculator",
 "sound", ...) works again.
-
-Notepad++ v4.8.1 fixed bugs and added features (from v4.7.5) :
-
-1.  Enhance Shortcut Mapper - all the commands (including plugins commands) can be assigned to a shortcut, even for the unmapped ones.
-2.  Upgrade Scintilla from v1.73 to v1.75
-3.  Add multi-line and vertical capacity for tab bar.
-4.  Add launch "as notepad" style feature (detection of asNotepad.xml, then launch notepad++ with -multiInst -nosession -notabbar options).
-5.  Add detection mouse wheel on the different view feature : User can scroll edit view when mouse on it, it's not necessary to set edit view as current view to scroll it.
-6.  Add clicking middle mouse button click to set current view feature : make clicked edit view be focused, but the cursor position does not change.
-7.  Add mouse wheel horizontal scroll feature (vista only).
-8.  Add mouse browsing (forward/back for switching to next/previous document) feature.
-9.  Make orange indicator on the top of tab lighter when the view loss the focus.
-10. Add new look and feel of Docking container.
-11. Fix word-completion crash bug while the word to complete exceeds 256 characters.
-12. Fix full screen mode bug : can not switch applications by using Alt+TAB in full screen mode.
-13. Fix Preference crash bug.
-14. Add the utf8->ansi / ansi->utf8 conversion feature.
-15. Add Go to offset feature (in Go To Line dialog).
-16. Fix folding bugs while deleting the begin/end folding keywords.
-17. Fix position restored bug : Wrap position is restored correctly while switching back document.
-18. Fix locking current directory behaviour : Restore Notepad++ directory as working directory with no open files.
-19. Fix the multi-line tab height display problem while adding/removing the document.
-20. Enhance the auto-completion feature : user can define the number of characters to trigger auto-completion popup window.
-21. Change the horizontal scroll behaviour from dynamic one to static one.
-22. Fix the bug that cannot save file(s) if application closed while minimized.
 
 Included plugins :
 
@@ -3711,7 +4506,8 @@ Included plugins :
 7. Compare plugin v1.5.1
 8. Light Explorer v1.4
 
-### 4.8.1
+### [4.8.1](http://download.notepad-plus-plus.org/repository/4.x/4.8.1/)
+2008-03-02
 
 Notepad++ v4.8.1 fixed bugs and added features (from v4.7.5) :
 
@@ -3750,7 +4546,8 @@ Included plugins :
 8. Compare plugin v1.5.1
 9. Light Explorer v1.4
 
-### 4.7.5
+### [4.7.5](http://download.notepad-plus-plus.org/repository/4.x/4.7.5/)
+2008-01-14
 
 Notepad++ v4.7.5 fixed bugs and added features (from v4.7.3) :
 
@@ -3774,7 +4571,8 @@ Included plugins :
 8. FTP_synchronize v0.9.6
 9. NppExport v0.2.5.0
 
-### 4.7.3
+### [4.7.3](http://download.notepad-plus-plus.org/repository/4.x/4.7.3/)
+2008-01-06
 
 Notepad++ v4.7.3 fixed bugs and added features (from v4.6) :
 
@@ -3808,7 +4606,8 @@ Included plugins :
 8. FTP_synchronize v0.9.6
 9. NppExport v0.2.5.0
 
-### 4.7.2
+### [4.7.2](http://download.notepad-plus-plus.org/repository/4.x/4.7.2/)
+2008-01-03
 
 Notepad++ v4.7.2 fixed bugs and added features (from v4.6) :
 
@@ -3842,7 +4641,8 @@ Included plugins :
 8. FTP_synchronize v0.9.5.1
 9. NppExport v0.2.5.0
 
-### 4.7.1
+### [4.7.1](http://download.notepad-plus-plus.org/repository/4.x/4.7.1/)
+2008-01-02
 
 Notepad++ v4.7.1 fixed bugs and added features (from v4.6) :
 
@@ -3875,7 +4675,8 @@ Included plugins :
 8. FTP_synchronize v0.9.5.1
 9. NppExport v0.2.5.0
 
-### 4.6
+### [4.6](http://download.notepad-plus-plus.org/repository/4.x/4.6/)
+2007-11-21
 
 Notepad++ v4.6 fixed bugs and added features (from v4.5) :
 
@@ -3901,7 +4702,8 @@ Included plugins :
 8. Hex editor v0.84
 9. Base64 ecoder/decoder v1.2
 
-### 4.5
+### [4.5](http://download.notepad-plus-plus.org/repository/4.x/4.5/)
+2007-10-25
 
 Notepad++ v4.5 fixed bugs and added features (from v4.4) :
 
@@ -3924,7 +4726,8 @@ Included plugins :
 7. Light Explorer v1.4
 8. Hex editor v0.84
 
-### 4.4
+### [4.4](http://download.notepad-plus-plus.org/repository/4.x/4.4/)
+2007-10-14
 
 Notepad++ v4.4 fixed bugs and added features (from v4.3) :
 
@@ -3946,7 +4749,8 @@ Included plugins :
 7. Light Explorer v1.4
 8. Hex editor v0.84
 
-### 4.3
+### [4.3](http://download.notepad-plus-plus.org/repository/4.x/4.3/)
+2007-09-23
 
 Notepad++ v4.3 fixed bugs and added features (from v4.2.2) :
 
@@ -3974,7 +4778,8 @@ Included plugins :
 7. Light Explorer v1.4
 8. Hex editor v0.84
 
-### 4.2.2
+### [4.2.2](http://download.notepad-plus-plus.org/repository/4.x/4.2.2/)
+2007-08-16
 
 v4.2.2 fixed bugs and added features (from v4.1.2) :
 
@@ -4002,7 +4807,8 @@ Plugins included in v4.2.2 :
 7. Light Explorer v1.4
 8. Hex editor v0.84
 
-### 4.1.2
+### [4.1.2](http://download.notepad-plus-plus.org/repository/4.x/4.1.2/)
+2007-05-20
 
 v4.1.2 fixed bugs and added features (from v4.1.1) :
 
@@ -4014,7 +4820,8 @@ v4.1.2 fixed bugs and added features (from v4.1.1) :
 6.  Fix the bug of user defined keywords field in Style configurator.
 7.  Add URL "Notepad++ Home", "Notepad++ Project Page", "Online help" and "Forum" into menu.
 
-### 4.1.1
+### [4.1.1](http://download.notepad-plus-plus.org/repository/4.x/4.1.1/)
+2007-05-13
 
 v4.1.1 fixed bugs and added features (from v4.1) :
 
@@ -4026,7 +4833,8 @@ v4.1.1 fixed bugs and added features (from v4.1) :
 6.  Fix Close button misplaced problem in Find dialog.
 7.  Change the plugin behaviour : different users can have different sets of plugins, besides the basic set. Notepad++ will load the plugins from %APPDATA%\Notepad++\plugins\ directory, in the case of absence of "doLocalConf.xml".
 
-### 4.1
+### [4.1](http://download.notepad-plus-plus.org/repository/4.x/4.1/)
+2007-05-01
 
 v4.1 fixed bugs and added features (from v4.0.2) :
 
@@ -4046,7 +4854,8 @@ v4.1 fixed bugs and added features (from v4.0.2) :
 9.  Enhance the backup feature : in verbose mode, the file will be backed up in .\nppBackup directory.
 10. Update Scintilla component to v1.73
 
-### 4.0.2
+### [4.0.2](http://download.notepad-plus-plus.org/repository/4.x/4.0.2/)
+2007-02-12
 
 v4.0.2 fixed bugs (from v4.0.1) :
 
@@ -4055,7 +4864,8 @@ v4.0.2 fixed bugs (from v4.0.1) :
 3.  Fix the crash issue while pressing close button in Windows dialog (menu "Window->windows...").
 4.  Fix the bug that the docked dialog can not be resized by dragging splitter under w98.
 
-### 4.0.1
+### [4.0.1](http://download.notepad-plus-plus.org/repository/4.x/4.0.1/)
+2007-02-04
 
 v4.0.1 fixed bugs (from v4.0) :
 
@@ -4065,7 +4875,6 @@ v4.0.1 fixed bugs (from v4.0) :
 4.  Fix ASP syntax highlighting problem.
 5.  Fix 2 context menu items issue after the installation by installer.
 6.  Enhance the NSIS language support.
-
 
 FunctionList Plugin 1.1 :
 1.  Fix the bug of wrong toolbar stat while closing Function List dialog by X button.
@@ -4080,8 +4889,8 @@ Explorer Plugin 1.01 :
 HexEditor Plugin 0.6 :
 - Fix display problems and the extension recognition bug.
 
-
-### 4.0
+### [4.0](http://download.notepad-plus-plus.org/repository/4.x/4.0/)
+2007-01-27
 
 v4.0 new features and fixed bugs (from v3.9) :
 
@@ -4100,9 +4909,12 @@ v4.0 new features and fixed bugs (from v3.9) :
 13. Fix bug : quite (close or restart Windows) without prompt to save.
 14. All the shortcuts of plugins commands are customizable via the shortcut mapper.
 
-## 3.x
 
-### 3.9
+## [3.x](http://download.notepad-plus-plus.org/repository/3.x/)
+
+
+### [3.9](http://download.notepad-plus-plus.org/repository/3.x/3.9/)
+2006-10-03
 
 02:32 25/09/2006
 
@@ -4121,7 +4933,8 @@ v3.9 new features and fixed bugs (from v3.8) :
 11. Add Ada, Caml, AutoIt, KixTart, Matlab, Verilog language support.
 12. Add TeX folding support.
 
-### 3.8
+### [3.8](http://download.notepad-plus-plus.org/repository/3.x/3.8/)
+2006-07-23
 
 14:18 23/07/2006
 
@@ -4138,7 +4951,8 @@ v3.8 new features and fixed bugs (from v3.7) :
 9.  Add Block comment/uncomment and Stream comment feature for User define language.
 10. Fix Macro recording bug : paste command is recorded 2 times.
 
-### 3.7
+### [3.7](http://download.notepad-plus-plus.org/repository/3.x/3.7/)
+2006-06-17
 
 v3.7 new features and fixed bugs (from v3.6) :
 
@@ -4151,8 +4965,8 @@ v3.7 new features and fixed bugs (from v3.6) :
 7.  Add CURRENT_WORD and NPP_DIRECTORY in environment variables.
 8.  Fix the bug for New document setting.
 
-
-### 3.6
+### [3.6](http://download.notepad-plus-plus.org/repository/3.x/3.6/)
+2006-05-13
 
 v3.6 new features and fixed bugs (from v3.5) :
 
@@ -4164,7 +4978,8 @@ v3.6 new features and fixed bugs (from v3.5) :
 6.  Make printing parameters customizable : colour, marges, headers and footers.
 7.  Fix the search with match case bug for non latin-1.
 
-### 3.5
+### [3.5](http://download.notepad-plus-plus.org/repository/3.x/3.5/)
+2006-03-02
 
 v3.5 new features and fixed bugs (from v3.4) :
 
@@ -4176,8 +4991,8 @@ v3.5 new features and fixed bugs (from v3.4) :
 6.  Add the "incremental search" feature.
 7.  New toolbar feel & look (For the standard icons).
 
-
-### 3.4
+### [3.4](http://download.notepad-plus-plus.org/repository/3.x/3.4/)
+2005-12-29
 
 v3.4 new features and fixed bugs (from v3.3) :
 
@@ -4190,8 +5005,8 @@ v3.4 new features and fixed bugs (from v3.3) :
 7.  Enhance HOME/END key in Wrap text mode.
 8.  Add Always on top feature.
 
-
-### 3.3
+### [3.3](http://download.notepad-plus-plus.org/repository/3.x/3.3/)
+2005-11-14
 
 v3.3 new features and fixed bugs (from v3.2) :
 
@@ -4206,7 +5021,8 @@ v3.3 new features and fixed bugs (from v3.2) :
 9.  Add customizable styles for line number margin and fold margin.
 10. The shortcut (hot key) assignment for plugin command is supported.
 
-### 3.2
+### [3.2](http://download.notepad-plus-plus.org/repository/3.x/3.2/)
+2005-09-03
 
 v3.2 new features and fixed bugs (from v3.1) :
 
@@ -4222,7 +5038,8 @@ v3.2 new features and fixed bugs (from v3.1) :
 10. Fix the bug that open multi-instance of Notepad++ while opening several files at the first launch.
 11. The extensions of User Defined Languages can override the ones of supported languages now.
 
-### 3.1
+### [3.1](http://download.notepad-plus-plus.org/repository/3.x/3.1/)
+2005-07-17
 
 v3.1 new features and corrected bugs (from v3.0) :
 
@@ -4241,7 +5058,8 @@ v3.1 new features and corrected bugs (from v3.0) :
 13. Fix the bug that notepad++ open a file twice because of sensitive case distinction for the file path.
 14. Fix the bug for "Find in all opened document" crash problem under some systems.
 
-### 3.0
+### [3.0](http://download.notepad-plus-plus.org/repository/3.x/3.0/)
+2005-06-02
 
 v3.0 new features and corrected bugs (from v2.9) :
 
@@ -4260,9 +5078,12 @@ v3.0 new features and corrected bugs (from v2.9) :
 13. Fix the sql string highlighting problem.
 14. Add shortcuts Alt+0 and Alt+Shift+0 for respectively "Fold all" and "Unfold all".
 
-## 2.x
 
-### 2.9
+## [2.x](http://download.notepad-plus-plus.org/repository/2.x/)
+
+
+### [2.9](http://download.notepad-plus-plus.org/repository/2.x/2.9/)
+2005-04-02
 
 v2.9 new features and corrected bugs (from v2.8) :
 
@@ -4277,7 +5098,8 @@ v2.9 new features and corrected bugs (from v2.8) :
 9.  fix a minor bug of restoring window position and size from previous session.
 10. Add a "clear" button to clear all marks in Find Dialog.
 
-### 2.8
+### [2.8](http://download.notepad-plus-plus.org/repository/2.x/2.8/)
+2005-02-26
 
 v2.8 new features and corrected bugs (from v2.7) :
 
@@ -4286,7 +5108,8 @@ v2.8 new features and corrected bugs (from v2.7) :
 3.  The feature to minimize to system tray is added.
 4.  Block Comment features are added
 
-### 2.7
+### [2.7](http://download.notepad-plus-plus.org/repository/2.x/2.7/)
+2005-01-26
 
 v2.7 new features and corrected bugs (from v2.6) :
 
@@ -4306,7 +5129,8 @@ v2.7 new features and corrected bugs (from v2.6) :
 14. Checking of Recent file list at launch time is able to disable now.
 15. The crash because of column mode selection is corrected.
 
-### 2.6
+### [2.6](http://download.notepad-plus-plus.org/repository/2.x/2.6/)
+2004-11-29
 
 v2.6 new features and corrected bugs (from v2.5) :
 
@@ -4328,7 +5152,28 @@ v2.6 new features and corrected bugs (from v2.5) :
 16. A fixed bug : Replace all.
 17. Add the UI limit of language name for User Define Language Panel.
 
-### 2.4
+### 2.5
+2004-11-02
+
+1.  Add the capacity that user can add his/her extension for each supported language.
+2.  Add the capacity that user can add his/her keywords for each supported language.
+3.  Add the new menu entries/features: Insert/Remove TAB, Duplicate or transpose current line, split/join lines and Move Up/Down current line.
+4.  Add the support of languages TEX, NSIS, FLASH actionscript, Unix/Linux SHELL script and FORTRAN.
+5.  Add the new font style Underline.
+6.  Add the Multi-instance functionality: Pass the parameter -multiInst (case-sensitive) on the command line to activate it.
+7.  Add the feature to open file by resigning the syntax highlighting, that user can pass the parameter -l (case-sensitive) to specify the set language.
+8.  Enhance Notepad replacement of View source under IExplorer: The syntax highlighting will be set automatically as HTML (optional in Installer).
+9.  Add the selected characters number display on the status bar.
+10. Add the total characters number display on the status bar.
+11. Correct a bug of the limit number of open file via the open file dialog.
+12. Correct a bug (symbol ^ as operator) for User Language Define System.
+13. Add the shortcut CTRL-R to Launch the Run Dialog.
+14. Enhance the Run Dialog: The ability to interpreter the environment variables.
+15. Add the Display as UTF-8 menu entry.
+16. Correct an UTF-8 document display bug under Chinese/Korean/Japanese Windows.
+
+### [2.4](http://download.notepad-plus-plus.org/repository/2.x/2.4/)
+2004-09-26
 
 v2.4 new features and corrected bugs (from v2.3) :
 
@@ -4342,8 +5187,8 @@ v2.4 new features and corrected bugs (from v2.3) :
 8.  Add the feature to change the toolbar icons.
 9.  Add the Unicode encoding feature.
 
-
-### 2.3
+### [2.3](http://download.notepad-plus-plus.org/repository/2.x/2.3/)
+2004-08-02
 
 v2.3 new features and corrected bugs (from v2.2) :
 
@@ -4359,8 +5204,8 @@ v2.3 new features and corrected bugs (from v2.2) :
 10.Add the ability to replace "the default source viewer"  for the iexplorer (optional in the installer)
 11. An auto-completion bug is corrected.
 
-
-### 2.2
+### [2.2](http://download.notepad-plus-plus.org/repository/2.x/2.2/)
+2004-07-08
 
 v2.2 new features and corrected bugs (from v2.1) :
 
@@ -4375,7 +5220,8 @@ v2.2 new features and corrected bugs (from v2.1) :
 9.  Correct a minor bug for the Splitter window (no more context menu for the fix splitter).
 10. Add css.api file and some CSS keywords (Thanks to Caroline Guénette).
 
-### 2.1
+### [2.1](http://download.notepad-plus-plus.org/repository/2.x/2.1/)
+2004-05-10
 
 v2.1 new features and corrected bugs (from v2.0) :
 
@@ -4386,7 +5232,8 @@ v2.1 new features and corrected bugs (from v2.0) :
 5.  Add Toggle fold all feature.
 6.  Fix the current line highlighting toggle display bug
 
-### 2.0
+### [2.0](http://download.notepad-plus-plus.org/repository/2.x/2.0/)
+2004-04-22
 
 v2.0 new features and corrected bugs (from v1.9) :
 
@@ -4402,82 +5249,66 @@ v2.0 new features and corrected bugs (from v1.9) :
 10. The focus is always on edit control when Find Dialog appears..
 
 
-## 1.x
+## [1.x](http://download.notepad-plus-plus.org/repository/1.x/)
 
-### 1.9
+### [1.9](http://download.notepad-plus-plus.org/repository/1.x/1.9/)
+2004-04-07
 
 v1.9 new features and corrected bugs (from v1.8) :
 
 1. Buffer over run on Find and Replace Dialog is corrected - The limit of character number to search is set to 256.
-
 2. Add "Set Max Number of Opened Files" menu entry (Setting->Set Max Number of History Files), that allows user to set max opened files history. Note that the maximum number is 30. Enter for accepting the nb max file value and Esc for cancel the action.
-
 3. Tab size and replacing tab by space are configurable now (Setting->Tab Setting). Enter for accepting the tab size value and Esc for cancel the action.
-
 4. Support now Unix and Mac format (before v 1.9 Notepad++ supported only read mode). The user can also convert his doc to the 2 other formats (Unix -> Mac / Dos, Dos -> Unix / Mac and Mac -> Dos / Unix).
-
 5. Launch problem under NT 4 is corrected
 
-### 1.8
+### [1.8](http://download.notepad-plus-plus.org/repository/1.x/1.8/)
+2004-03-27
 
 v1.8 new features (from v1.7) :
 
-
 1. VB & VBS is supported.
-
 2. SQL is supported.
-
 3. Objective-C is supported.
-
 4. Installer is added
 
-### 1.7
+### [1.7](http://download.notepad-plus-plus.org/repository/1.x/1.7/)
+2004-03-07
 
 v1.7 new features and fixed bugs (from v1.6) :
 
-
 1. Syntax folding for MS ini file is added
-
 2. Improve the asp language support
-
 3. Style Configurator is added. From now on Notepad++ is configurable completely!!!
 
-### 1.6
+### [1.6](http://download.notepad-plus-plus.org/repository/1.x/1.6/)
+2004-02-11
 
 v1.6 new features and fixed bugs (from v1.5) :
 
-
 1. Support now the hot key Ctrl+Tab / Ctrl+Shift+Tab to switch to the next / previous document.
-
 2. Current Line Highlighting is added (to enable/disable : Menu View -> Current Line Highlighting).
-
 3. Recent File History is now enhanced (eliminate non-available file path before loading Recent File History).
-
 4. go to line # Dialog Box is added (access to it by Ctrl+G or Menu Search->Go to line...)
-
 5. Status Bar is enhanced :
     a. display the current position Ln & Col of caret - double click on this zone will launch "go to line # Dialog Box"
     b. display the insertion mode INS|OVR -  simple click on this zone will switch the alternative insertion mode (The same effect of key stroke Insert)
-
 6. Fixed bug : The focus wasn't restored after switching back to Notepad++.
 
-### 1.5
+### [1.5](http://download.notepad-plus-plus.org/repository/1.x/1.5/)
+2004-01-18
 
 v1.5 new features and fixed bugs (from v1.4) :
 
 1. Brace and Indent guideline Highlight : When the caret stay beside of one of those symbol "{ } [ ] ( )" the symbol beside of caret and its symmetric opposite symbol will be highlighted, as well as the indent guideline in order to locate the bloc more easily.
-
 2. A fixed bug : the incorrect display of line number margin by doing the zoom is corrected.
-
 3. The tooltips for the tool bar are added.
-
 4.  Another fixed bug : The position of the document wasn't restored correctly after closing or drag-and-dropping a document.
-
 5. fixed bug again : the Find text dialog didn't memorize the searched words.
-
 6. Syntax Highlighting of asp file is added.
 
-### 1.4
+### [1.4](http://download.notepad-plus-plus.org/repository/1.x/1.4/)
+2004-01-11
 
 v1.4 change log (from v1.3) :
 
@@ -4488,7 +5319,8 @@ v1.4 change log (from v1.3) :
 5. Multi-user configuration system is done. From now on the personal GUI configuration and history are saved in the user directory. Also it's no more need to modify the user configuration file manually, Notepad++ memorizes automatically the current GUI configuration for the next session.
 6. An "pseudo" bug of find string is corrected. This "pseudo bug" is that if the user try to find a whatever string just after opening a file (without placing the caret), he will find nothing because the caret is at the end of file. The remedy is Notepad++ puts the caret at the beginning of the opened document.
 
-### 1.3
+### [1.3](http://download.notepad-plus-plus.org/repository/1.x/1.3/)
+2004-01-03
 
 Notepad++ v1.3
 
@@ -4499,7 +5331,8 @@ from v1.2 :
 3. add doxygen syntax highlighting.
 4. add the new functionality of History (the list of the opened document)
 
-### 1.2
+### [1.2](http://download.notepad-plus-plus.org/repository/1.x/1.2/)
+2003-12-27
 
 corrected bugs & new feature :
 
@@ -4511,32 +5344,33 @@ corrected bugs & new feature :
 6. Add new menu entry to support traditional Chinese codepage,
    so from now on N++ works under the Chinese windows system.
 
-### 1.1
+### [1.1](http://download.notepad-plus-plus.org/repository/1.x/1.1/)
+2003-12-16
 
-Notepad++ release Note :
+Notepad++ v1.1 enhancements and bug-fixes (from v1.0 Bis) :
 
-Notepad++ is a free source editor with the syntax highlighting.
-It gives also the extra functionality to the general user : colourise the user defined words.
-You can print your source code in color (or whatever you want) if you have a color printer(WYSIWYG).
-Furthermore, Notepad++ have the multi-view feature, that allows user to edit the different document
-in the same time, and even to edit the same synchronized document in 2 different views.
-Notepad++ support the fully drag and drop : not only you can drop the file from explorer to open it,
-but also you can drag and drop a document from a view to another.
-With all the functionalities, Notepad++ runs as fast as Notepad provided by MS Windows.
+1. Add 1 menu entry for shell execution, to launch the program from n++.
 
-How to install :
+### 1.0 Bis
+2003-12-12
+ 
+Notepad++ v1.0 Bis enhancements and bug-fixes (from v1.0) :
 
-Just unzip all the files in the same directory, et voila!
+1. A miniature bug for tool-bar display is corrected.
+2. Add 2 menu entries for the existing functions go to another view and clone to another view, and remove one invalid menu entry.
 
-### 1.0
+### [1.0](http://download.notepad-plus-plus.org/repository/1.x/1.0/)
+2003-12-10
 
-Notepad++ 1.0 beta release note :
+Notepad++ v1.0 enhancements and bug-fixes (from v1.0 Beta) :
 
-Notepad++ is a Scintilla-based source editor written in C++ with the win32 API (without MFC).
-The aim of Notepad++ is to offer the programmer a better GUI and to offer the general user
-a better customizable Notepad.
+1. A makefile, working for MinGW 3.0., is available.
+2. An enhancement on the filter of the File Open dialog.
+3. When user launches find & Replace dialog (with CTRL+F or CTRL+H), NPP checks if there's selected text.
+     If yes, the selected text will be inserted into the list box of the Find & Replace Dialog.
 
-Installation :
-Just unzip all the files in the same directory.
+### 1.0 Beta
+2003-11-25
 
-Please contact me  (click on Menu "About...") if you have any suggestion or find any bug.
+1. Notepad++ is a Scintilla-based source editor written in C++ with the win32 API (without MFC).
+2. The aim of Notepad++ is to offer the programmer a better GUI and to offer the general user a better customizable Notepad.
