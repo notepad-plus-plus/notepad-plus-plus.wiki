@@ -38,4 +38,4 @@ Notepad ++ is created only for systems from the MS Windows family ([list of curr
 
 Keep in mind that the above solutions introduce an additional layer, which may reduce program performance, also not everything may work properly.
 
-References: [9816](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9816), [332](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/332), [6151](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/6151), [7548](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/7548), [5162](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/5162).
+References: [9816](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9816), [7548](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/7548), [6151](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/6151), [5162](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/5162), [332](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/332),  [108](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/108).
