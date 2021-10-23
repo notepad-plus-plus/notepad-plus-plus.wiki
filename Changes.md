@@ -46,7 +46,7 @@ Due to a critical regression found in 8.1.8 release, please download v8.1.9 in w
 
 Notepad++ v8.1.8 bug-fixes:
 
-1.  Fix config files (XML) saving performance regression. (Fix [#10678](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/10678)), [#10674](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/10674))
+1.  Fix config files (XML) saving performance regression. (Fix [#10678](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/10678), [#10674](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/10674))
 2.  Workaround Microsoft dark mode API bug of Windows 11. (Fix [#10510](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/10510))
 
 
