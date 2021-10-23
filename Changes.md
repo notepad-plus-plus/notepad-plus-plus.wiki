@@ -1,4 +1,4 @@
-# The changelog for all versions of Notepad++
+# The changelog for Notepad++ versions 7.x and 8.x
 
 Links to particular leading versions:
 - [8.x](#8x)
