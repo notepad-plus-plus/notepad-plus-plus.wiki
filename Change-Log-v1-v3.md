@@ -3,9 +3,9 @@
 Links to particular leading versions:
 - [8.x](Changes#8x)
 - [7.x](Changes#7x)
-- [6.x](Changes#6x)
-- [5.x](Changes#5x)
-- [4.x](Changes#4x)
+- [6.x](Change-Log-v4-v6#6x)
+- [5.x](Change-Log-v4-v6#5x)
+- [4.x](Change-Log-v4-v6#4x)
 - [3.x](#3x)
 - [2.x](#2x)
 - [1.x](#1x)
