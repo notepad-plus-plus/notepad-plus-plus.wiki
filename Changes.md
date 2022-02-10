@@ -13,6 +13,31 @@ Links to particular leading versions:
 
 ## [8.x](http://download.notepad-plus-plus.org/repository/8.x/)
 
+### [8.3](http://download.notepad-plus-plus.org/repository/8.x/8.3/)
+2022-02-03
+
+Notepad++ v8.3 new features and bug-fixes:
+
+1.  Remove 2GB file open restriction for x64 binary.
+2.  Improve large files (200MB) loading speed and editing/browsing performance.
+3.  Fix Find in Files crash issue.
+
+Note that during v8.3 installation, HexEditor, Compare, DSPellCheck, QucikColorPicker and SpeechPlugin are removed due to their incompatibility with v8.3. HexEditor, Compare, DSPellCheck can be reinstalled the fixed version right after installation via PluginAdmin. There are more plugins found to have stability issue with this version. Here is the [info](https://community.notepad-plus-plus.org/topic/22471/recompile-your-x64-plugins-with-new-header) to the plugin authors for fixing this issue.
+
+More fixes & implementations detail:
+https://notepad-plus-plus.org/downloads/v8.3/
+
+Included plugins:
+
+1.  NppExport v0.3
+2.  Converter v4.4
+3.  Mime Tool v2.7
+
+Updater (Installer only):
+
+* WinGup (for Notepad++) v5.2.2
+
+
 
 ### [8.2.1](http://download.notepad-plus-plus.org/repository/8.x/8.2.1/)
 2022-01-24
