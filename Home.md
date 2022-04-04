@@ -6,12 +6,12 @@ Based on the powerful editing component [Scintilla][2], Notepad++ is written in 
  
 ![Sreenshot][3]
 
-You're encouraged to [translate Notepad++][4] into your native language if there's not already a translation present in the [Binary Translations page][5].
+You're encouraged to [translate Notepad++][4] into your native language if there's not already a translation present in the [nativeLang folder][5].
 
 I hope you enjoy Notepad++ as much as I enjoy coding it.
 
   [1]: http://www.gnu.org/copyleft/gpl.html
   [2]: http://www.scintilla.org/
   [3]: https://notepad-plus-plus.org/assets/images/notepad4ever.gif
-  [4]: https://notepad-plus-plus.org/contribute/binary-translation-howto.html
-  [5]: https://notepad-plus-plus.org/contribute/binary-translations.html
+  [4]: https://npp-user-manual.org/docs/binary-translation/
+  [5]: https://github.com/notepad-plus-plus/notepad-plus-plus/tree/master/PowerEditor/installer/nativeLang
