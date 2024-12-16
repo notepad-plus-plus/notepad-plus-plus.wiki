@@ -2,13 +2,13 @@
 
 Links to particular leading versions:
 - [8.x](Changes#8x)
-- [7.x](Changes#7x)
-- [6.x](Changes#6x)
-- [5.x](#5x)
-- [4.x](#4x)
-- [3.x](Change-Log-v1-v3#3x)
-- [2.x](Change-Log-v1-v3#2x)
-- [1.x](Change-Log-v1-v3#1x)
+- [7.x](Changes-v7#7x)
+- [6.x](Changes-v4-v6#6x)
+- [5.x](Changes-v4-v6#5x)
+- [4.x](Changes-v4-v6#4x)
+- [3.x](Changes-v1-v3#3x)
+- [2.x](Changes-v1-v3#2x)
+- [1.x](Changes-v1-v3#1x)
 
 ## [6.x](http://download.notepad-plus-plus.org/repository/6.x/)
 
