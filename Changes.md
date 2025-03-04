@@ -13,6 +13,68 @@ Links to particular leading versions:
 
 ## [8.x](http://download.notepad-plus-plus.org/repository/8.x/)
 
+### [8.7.7](http://download.notepad-plus-plus.org/repository/8.x/8.7.7/)
+2025-02-07
+
+Notepad++ v8.7.7 regression-fix from v8.7.6:
+
+1. Add new API NPPM_ADDSCNMODIFIEDFLAGS to fix eventual regression regarding SCN_MODIFIED for some plugins. (Fix [#16121](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16121))
+
+
+Get more info on
+https://notepad-plus-plus.org/downloads/v8.7.7/
+
+
+Included plugins:
+
+1.  NppExport v0.4
+2.  Converter v4.6
+3.  Mime Tool v3.1
+
+
+Updater (Installer only):
+
+* WinGUp (for Notepad++) v5.3.1
+
+
+### [8.7.6](http://download.notepad-plus-plus.org/repository/8.x/8.7.6/)
+2025-01-27
+
+
+Notepad++ v8.7.6 regression-fixes, bug-fixes & enhancements:
+
+1. Update to scintilla 5.5.3 & Lexilla 5.4.1. (Fix [#10528](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/10528), [#15801](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15801), [#15817](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15817), implement [#15982](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15982))
+2. Enhance performance of syntax highlighting for large files. (Fix [#15952](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15952))
+3. Make "Show close/pin button on each inactive tab" optional. (Fix [#15912](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15912), [#16035](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16035)) 
+4. Add ShortcutMapper Multilingual ability, allowing the use of specific keys for non-en-US keyboards.  (Fix [#14395](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/14395), [#15966](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15966), [#16071](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16071))
+5. Fix vertical tab crashes when enabling/disabling the pin tab feature. (Fix [#16033](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16033))
+6. Fix crash when passing an invalid buffer with NPPM_SETUNTITLEDNAME. (Fix [#15970](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15970))
+7. Fix floating panels position resetting regression in multi-monitor configurations. (Fix [#15498](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15498), [#16077](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16077))
+8. Fix incorrect "Replace all" behavior during the second replace in selection. (Fix [#14897](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/14897), [#14624](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/14624), [#15992](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15992))
+9. Fix backup file renaming bug for untitled tabs. (Fix [#16043](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16043))
+10. Enhance UX in "Find in file" action when the Directory field is empty. (Fix [#16051](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16051))
+11. Make the current line/position copyable in the Go to Line dialog. (Fix [#15950](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15950))
+12. GUI enhancement: hide right menu shortcuts on the fly. (Implement [#16065](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16065))
+13. Minor enhancements for JavaScript, CSS & HTML. (Fix [#15821](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15821), [#15825](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15825), [#16036](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16036))
+
+Get more info on
+https://notepad-plus-plus.org/downloads/v8.7.6/
+
+
+Included plugins:
+
+1.  NppExport v0.4
+2.  Converter v4.6
+3.  Mime Tool v3.1
+
+
+Updater (Installer only):
+
+* WinGUp (for Notepad++) v5.3.1
+
+
+
+
 ### [8.7.5](http://download.notepad-plus-plus.org/repository/8.x/8.7.5/)
 2024-12-24
 
