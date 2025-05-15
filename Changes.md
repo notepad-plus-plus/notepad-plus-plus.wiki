@@ -14,9 +14,9 @@ Links to particular leading versions:
 ## [8.x](http://download.notepad-plus-plus.org/repository/8.x/)
 
 ### [8.8.1](http://download.notepad-plus-plus.org/repository/8.x/8.8.1/)
+2025-05-04
 
 **Notepad++ v8.8.1 regression-fixes, bug-fixes & new features:**
-2025-05-04
 
  1. Fix ShortcutMapper regression (from v8.7.6) of displaying wrong shortcut while editing. (Fix [#16491](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16491))
  2. Fix Find in files progress bar visual regression (from v8.8). (Fix [#16504](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16504))
