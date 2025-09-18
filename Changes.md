@@ -13,6 +13,31 @@ Links to particular leading versions:
 
 ## [8.x](http://download.notepad-plus-plus.org/repository/8.x/)
 
+### [8.8.5](http://download.notepad-plus-plus.org/repository/8.x/8.8.5/)
+2025-08-13
+
+**Notepad++ release 8.8.5 virus scanner issue? Please check the following link:**
+https://notepad-plus-plus.org/news/v883-self-signed-certificate/
+
+**Notepad++ v8.8.5 regression-fix:**
+
+1. Fix "Edit with Notepad++" context menu not being installed correctly regression. (Fix [#16913](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16913))
+
+
+Get more info on
+https://notepad-plus-plus.org/downloads/v8.8.5/
+
+
+Included plugins:
+
+1.  NppExport v0.4
+2.  Converter v4.6
+3.  Mime Tool v3.1
+
+
+Updater (Installer only):
+
+* WinGUp (for Notepad++) v5.3.3
 
 ### [8.8.4](http://download.notepad-plus-plus.org/repository/8.x/8.8.4/)
 2025-08-12
