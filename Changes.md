@@ -13,6 +13,73 @@ Links to particular leading versions:
 
 ## [8.x](http://download.notepad-plus-plus.org/repository/8.x/)
 
+### [8.8.7](http://download.notepad-plus-plus.org/repository/8.x/8.8.7/)
+
+**Notepad++ v8.8.7 new enhancement & bug-fixes:**
+
+ 1. Sign Notepad++ binaries with GlobalSign certificate to fix false-positive alerts. (Fix [#16971](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16971), [#16809](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16809), [#16812](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16812), [#16770](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16770), [#16773](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16773), [#16779](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16779), [#16785](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16785), [#17062](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17062))
+ 2. Fix Monitoring in one view affects selections and position in second view. (Fix [#17046](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17046))
+ 3. Fix Shortcut Mapper memory leak issue. (Fix [#17069](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17069))
+ 4. Enhance Perl FunctionList for class. (Fix [#17043](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17043))
+ 5. Fix pressing Alt or Tab causes controls redrawing problem in UDL dialog. (Fix [#17061](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17061))
+
+Get more info on
+https://notepad-plus-plus.org/downloads/v8.8.7/
+
+Included plugins:
+
+ 1.  NppExport v0.4
+ 2.  Converter v4.7
+ 3.  Mime Tool v3.1
+
+Updater (Installer only):
+
+* WinGUp (for Notepad++) v5.3.5
+
+
+### [8.8.6](http://download.notepad-plus-plus.org/repository/8.x/8.8.6/)
+2025-10-07
+
+**Notepad++ release 8.8.6 virus scanner issue? Please check the following link:**
+https://notepad-plus-plus.org/news/v883-self-signed-certificate/ 
+
+**Notepad++ v8.8.6 new features & bug-fixes:**
+
+ 1. Add capacity of pasting multiline into Find/Replace fields. (Fix [#16952](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16952))	
+ 2. Improve UAC in Notepad++ for seamless elevated operations. (Fix [#886](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/886), [#8655](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8655), [#9561](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9561), [#10302](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/10302), [#14990](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/14990), [#15008](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15008), [#15137](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15137), [#15323](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15323))
+ 3. Fix Pin Tab operation being too long with many opened documents. (Fix [#16117](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16117))
+ 4. Add 2 new full-readonly modes via command line argument (-fullReadOnly & -fullReadOnlySavingForbidden). (Fix [#15993](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15993), [#16532](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16532))
+ 5. Add apply/remove read-only for all documents commands. (Fix [#15993](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15993), [#16532](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16532))
+ 6. Column Editor enhancement: GUI input fields now support radix to match the output format. (Fix [#16912](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16912))
+ 7. Add Window dialog "File Modified Time" sorting capacity. (Fix [#16953](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16953))
+ 8. Fix NPPN_CMDLINEPLUGINMSG not working issue & define the pluginMessage usage protocol. (Fix [#17024](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17024), [#17022](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17022))
+ 9. Fix pasting from column mode to multi-selection issue due to different EOL. (Fix [#16889](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16889))
+10. Add NPPM_GETNPPSETTINGSDIRPATH message to get Notepad++ settings directory path. (Fix [#16944](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16944))
+11. Enhance SQL function list parser. (Fix [#16605](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16605))
+12. Fix C# function list not working with comments. (Fix [issue](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/3643#issuecomment-1455254475))
+13. Add function list ability for CSS. (Implement [#17006](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17006))
+14. Allow user to customize max selected chars to auto-fill "Find what" field. (Fix [#16955](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16955))
+15. Restore undo/redo behaviour in Find/Replace fields after Copy/Paste or Ctrl-F. (Fix [issue 1](https://github.com/notepad-plus-plus/notepad-plus-plus/pull/16976#issuecomment-3265850195), [issue 2](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16952#issuecomment-3263821316))
+16. Fix text corruption issue caused by selection within multibyte characters. (Fix [#16879](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16879))
+17. Fix DOCTYPE styling in xml and html. (Fix [#17012](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17012))
+18. Fix double clicking on edit zone's border creates a new tab issue. (Fix [issue](https://github.com/notepad-plus-plus/notepad-plus-plus/pull/16561#issuecomment-2938756492))
+19. Update cURL in WinGUp (Notepad++ updater) for fixing CVE-2025-5399. (Fix [security issue](https://github.com/notepad-plus-plus/wingup/commit/696508ebe25bb78a07119e80644ac3a1f4341ea4))
+
+Get more info on
+https://notepad-plus-plus.org/downloads/v8.8.6/
+
+
+Included plugins:
+
+ 1.  NppExport v0.4
+ 2.  Converter v4.7
+ 3.  Mime Tool v3.1
+
+Updater (Installer only):
+
+* WinGUp (for Notepad++) v5.3.4
+
+
 ### [8.8.5](http://download.notepad-plus-plus.org/repository/8.x/8.8.5/)
 2025-08-13
 
