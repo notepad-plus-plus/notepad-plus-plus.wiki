@@ -13,7 +13,42 @@ Links to particular leading versions:
 
 ## [8.x](http://download.notepad-plus-plus.org/repository/8.x/)
 
+### [8.8.8](http://download.notepad-plus-plus.org/repository/8.x/8.8.8/)
+
+2025-11-08
+
+**Notepad++ v8.8.8 new features, regression fixes & bug-fixes:**
+
+ 1. Add Notepad++ MSI (x64) for enterprise IT deployment. (Fix [#2326](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/2326), [#2368](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/2368), [#16767](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16767))
+ 2. Security enhancement: prevent Notepad++ Updater from being hijacked. (Implement [#17116](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17116), [commit](https://github.com/notepad-plus-plus/notepad-plus-plus/commit/3daa59326d32f75b53cdc737fa7f8e841330daf5))
+ 3. Fix multi-selection crash (regression) when smart highlighting is enabled. (Fix [#17086](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17086), [#17126](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17126))
+ 4. Add tab label length limitation option to have reasonable tab width. (Fix [#3332](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/3332), [#5563](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/5563), [#12563](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/12563), [#16417](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16417))
+ 5. Improve the performance of saving session on exit. (Implement [#17079](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17079))
+ 6. Fix Distraction free mode disabling tab bar hiding regression. (Fix [#17102](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17102), [#16831](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16831))
+ 7. Add text scale support. (Fix [#16427](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16427), [#17167](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17167), [#17129](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17129))
+ 8. Fix switching among some encoding not working issue. (Fix [#17033](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17033))
+ 9. Fix Notepad++ not handle system default code page UTF-8 well. (Fix [#17057](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17057))
+10. Improve Rust handling: keywords and autoCompletion. (Fix [#16904](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16904))
+
+
+Get more info on
+https://notepad-plus-plus.org/downloads/v8.8.8/
+
+
+Included plugins:
+
+ 1.  NppExport v0.4
+ 2.  Converter v4.7
+ 3.  Mime Tool v3.1
+
+Updater (Installer only):
+
+* WinGUp (for Notepad++) v5.3.7
+
+
 ### [8.8.7](http://download.notepad-plus-plus.org/repository/8.x/8.8.7/)
+
+2025-10-20
 
 **Notepad++ v8.8.7 new enhancement & bug-fixes:**
 
