@@ -13,6 +13,77 @@ Links to particular leading versions:
 
 ## [8.x](http://download.notepad-plus-plus.org/repository/8.x/)
 
+### [8.9](http://download.notepad-plus-plus.org/repository/8.x/8.9/)
+
+2025-12-27
+
+**Notepad++ v8.9 new security enhancement, features, regression fixes & bug-fixes:**
+
+0. Remove Notepad++ self-signed certificate signature, use only the certificate issued by GlobalSign. (Fix [#16806](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16806))
+1. Security enhancement: Log security errors automatically in "%LOCALAPPDATA%\Notepad++\log\securityError.log" (Implement [#17305](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17305), [#WinGUp](https://github.com/notepad-plus-plus/wingup/commit/e84ada2e32763b3ef0ccc6826e5caaab71a92d66))
+2. Fix jarring color regression in dark mode (introduced in v8.8.9). (Fix [#17289](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17289))
+3. Fix "/noUpdater" installer option not working if updater was previously installed. (Fix [#17287](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17287))
+4. Fix column mode edit undo regression (introduced in v8.8.9). (Fix [#17295](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17295), [#17272](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17272), [#16784](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16784))
+5. Fix issue where an empty file opened without encoding under a UTF-8 system codepage. (Fix [#17258](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17258))
+6. Add makefile function list parser. (Fix [#17293](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17293))
+7. Improve performance & add missing file ext. from langs.model.xml to langs.xml.(Fix [#17290](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17290), implement [#17314](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17314), implement [#17306](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17306))
+8. Improve "Open containing folder in Explorer" command to avoid creating Explorer process. (Fix [#17060](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17060))
+9. Allow updating mouse scroll amount according to OS settings changes. (Implement [#17300](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17300))
+
+Get more info on
+https://notepad-plus-plus.org/downloads/v8.9/
+
+
+Included plugins:
+
+ 1.  NppExport v0.4
+ 2.  Converter v4.7
+ 3.  Mime Tool v3.1
+
+
+Updater (Installer only):
+
+* WinGUp (for Notepad++) v5.3.9
+
+### [8.8.9](http://download.notepad-plus-plus.org/repository/8.x/8.8.9/)
+
+2025-12-09
+
+**Notepad++ v8.8.9 new security enhancement, new features, regression fixes & bug-fixes:**
+
+ 1. Vulnerability-fix: verify certificate & signature on downloaded update installer. (Implement [Notepad++ commit](https://github.com/notepad-plus-plus/notepad-plus-plus/commit/bcf2aa68ef414338d717e20e059459570ed6c5ab), [WinGUp commit](https://github.com/notepad-plus-plus/wingup/commit/ce0037549995ed0396cc363544d14b3425614fdb))
+ 2. Fix corrupted file loading on Windows system using the full UTF-8 code page. (Fix [#17234](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17234))
+ 3. Fix crashing when hashing SHA-256 for large files. (Fix [#17243](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17243))
+ 4. Fix "Select & Find Next" command not working regression. (Fix [#17200](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17200))
+ 5. MSI improvement: Add NOUPDATER option & suppress REBOOT. (Fix [#ref1](https://community.notepad-plus-plus.org/topic/27250/notepad-8-8-8-release/12), [#ref2](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/2326#issuecomment-3578029731))
+ 6. Fix Perl Function List causes Notepad++ to freeze on tab switch regression. (Fix [#17152](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17152))
+ 7. Fix context menu truncated regression on localization change. (Fix [#17249](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17249))
+ 8. Add ability to update users' langs.xml & stylers.xml from model XML files. (Fix [#17128](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17128))
+ 9. Update to Scintilla 5.5.8 & Lexilla 5.4.6. (Update [#17191](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17191))
+10. Add feature to sort lines in a document by length. (Fix [#15615](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15615), [#17186](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17186))
+11. Undo & redo enhancement: restore vertical scroll position after undo & redo. (Fix [#17194](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17194))
+12. Fix mouse wheel horizontal scrolling amount not respecting Windows setting. (Fix [#9480](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9480))
+13. Fix document map regression with keyboard input. (Fix [#17224](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17224))
+14. Fix wrong system font scaling on Windows 7. (Fix [#17066](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17066))
+15. Update to nlohman json 3.12.0. (Update [#17242](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17242))
+
+
+Get more info on
+https://notepad-plus-plus.org/downloads/v8.8.9/
+
+
+Included plugins:
+
+ 1.  NppExport v0.4
+ 2.  Converter v4.7
+ 3.  Mime Tool v3.1
+
+
+Updater (Installer only):
+
+* WinGUp (for Notepad++) v5.3.8
+
+
 ### [8.8.8](http://download.notepad-plus-plus.org/repository/8.x/8.8.8/)
 
 2025-11-08
@@ -76,11 +147,11 @@ Updater (Installer only):
 2025-10-07
 
 **Notepad++ release 8.8.6 virus scanner issue? Please check the following link:**
-https://notepad-plus-plus.org/news/v883-self-signed-certificate/ 
+https://notepad-plus-plus.org/news/v883-self-signed-certificate/
 
 **Notepad++ v8.8.6 new features & bug-fixes:**
 
- 1. Add capacity of pasting multiline into Find/Replace fields. (Fix [#16952](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16952))	
+ 1. Add capacity of pasting multiline into Find/Replace fields. (Fix [#16952](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16952))
  2. Improve UAC in Notepad++ for seamless elevated operations. (Fix [#886](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/886), [#8655](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8655), [#9561](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9561), [#10302](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/10302), [#14990](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/14990), [#15008](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15008), [#15137](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15137), [#15323](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15323))
  3. Fix Pin Tab operation being too long with many opened documents. (Fix [#16117](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16117))
  4. Add 2 new full-readonly modes via command line argument (-fullReadOnly & -fullReadOnlySavingForbidden). (Fix [#15993](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15993), [#16532](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16532))
@@ -145,7 +216,7 @@ Updater (Installer only):
 2025-08-12
 
 **Notepad++ release 8.8.4 virus scanner issue? Please check the following link:**
-https://notepad-plus-plus.org/news/v883-self-signed-certificate/ 
+https://notepad-plus-plus.org/news/v883-self-signed-certificate/
 
 **Notepad++ v8.8.4 regression-fixes, bug-fixes & new features:**
  1. Fix -notabbar & asNotepad.xml stop hiding tabbar regression (from v8.7.9). (Fix [#16794](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16794))
@@ -157,7 +228,7 @@ https://notepad-plus-plus.org/news/v883-self-signed-certificate/
  7. Fix external lexers showing several time in Indent settings issue. (Fix [#16462](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16462))
  8. Add button to insert variables in the run dialog. (implement [#16820](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16820))
  9. Enhance "Go to settings": guide users to the related setting explicitly. (Fix [#16846](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16846))
-10. Add a clear button for filter field in Shortcut Mapper. (Fix [#15742](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15742))	
+10. Add a clear button for filter field in Shortcut Mapper. (Fix [#15742](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15742))
 11. Make NFO font overridable by adding font name in Lexer "nfo" of stylers.xml. (Fix [#16839](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16839))
 
 
@@ -216,24 +287,24 @@ Updater (Installer only):
  1. Fix regression of folding state not being remembered through sessions. (Fix [#16597](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16597), [#16670](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16670))
  2. Fix "Go To Settings" links in Style Configurator regression (from v8.8). (Fix [#16592](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16592))
  3. Fix small regression of tab background (hovered) highlighting issue after drag&drop. (Fix [#16559](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16559))
- 4. Fix an unresponsive (hang) issue due to hide lines. (Fix [#16316](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16316))	
+ 4. Fix an unresponsive (hang) issue due to hide lines. (Fix [#16316](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16316))
  5. Fix installer security issue by using the absolute path instead of an unspecified path (CVE-2025-49144). ([commit](https://github.com/notepad-plus-plus/notepad-plus-plus/commit/f2346ea00d5b4d907ed39d8726b38d77c8198f30), fix [report on GitHub](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-g5rj-m8mm-cgw6), fix [#16744](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16744))
  6. Installer component "WinGUp": update cURL to 8.13.0 for fixing cURL's security issue CVE-2025-0167. (Fix [#16531](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16531), [#16515](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16515))
  7. Update to scintilla 5.5.7 & Lexilla 5.4.5. (Implement [#16649](https://github.com/notepad-plus-plus/notepad-plus-plus/pull/16649))
- 8. Add feature to update Notepad++ on exit. (Fix [#16601](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16601), [#13749](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/13749), [#10317](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/10317), [#8495](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8495), [#8457](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8457), [#3755](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/3755))    
+ 8. Add feature to update Notepad++ on exit. (Fix [#16601](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16601), [#13749](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/13749), [#10317](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/10317), [#8495](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8495), [#8457](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/8457), [#3755](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/3755))
  9. Add "/relaunchNppAfterSilentInstall" command argument for installer. (Fix [#issue](https://github.com/notepad-plus-plus/notepad-plus-plus/pull/15280#issuecomment-2246816010))
 10. Add feature to set read-only attribute on file so user can toggle (set/remove) read-only attribute of a file. (Fix [#326](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/326), [#4594](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/4594), [#6216](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/6216), [#7841](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/7841), [#12520](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/12520), [#15571](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15571), [#16603](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16603))
 11. Add new plugin API: NPPM_GETTOOLBARICONSETMODE & NPPN_TOOLBARICONSETCHANGED to get toolbar icon set choice. (Fix [#16547](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16547), [#16646](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16646))
 12. Deprecate 3 APIs: Deprecate NPPM_GETOPENFILENAMES, NPPM_GETOPENFILENAMESPRIMARY & NPPM_GETOPENFILENAMESSECOND. (Fix [#15997](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15997))
 13. Add new feature of using first line of untitled document for its tab name. (Fix [#3994](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/3994), [#16584](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16584))
 14. Enhance NPPM_DARKMODESUBCLASSANDTHEME: Enable darkmode progress bar for plugins. (Fix [#16675](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16675))
-15. Various dark mode enhancements. (Fix [#16668](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16668), [#16674](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16674), [#16560](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16560), [#16537](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16537), [#issue](https://github.com/notepad-plus-plus/notepad-plus-plus/pull/16548#issuecomment-2884419833))    
+15. Various dark mode enhancements. (Fix [#16668](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16668), [#16674](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16674), [#16560](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16560), [#16537](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16537), [#issue](https://github.com/notepad-plus-plus/notepad-plus-plus/pull/16548#issuecomment-2884419833))
 16. Fix right click on caption bar unhidding main menu. (Fix [#16652](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16652))
 17. Fix rename tab error message when tab name is unchanged. (Fix [#16661](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16661))
 18. Fix Python FunctionList absorbing next function issue if space after colon. (Fix [#16636](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16636))
 19. Remove .log from errorlist lexer's default extensions. (Fix [#16627](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16627))
 20. Make raw string syntax highlighting work for Golang. (Fix [#16609](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16609))
-21. Fix Notepad++ tray icon lost after Windows Taskbar crashing & being relaunched. (Fix [#16588](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16588))     
+21. Fix Notepad++ tray icon lost after Windows Taskbar crashing & being relaunched. (Fix [#16588](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16588))
 22. Fix changing toolbar icon set not updating to matching panel icon set. (Fix [#16595](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16595))
 23. Fix Windows dialog file list not react with keystroke (character match). (Fix [#2239](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/2239))
 24. Add "*" mark on modified file entries in "Windows" dropdown menu. (Fix [#16542](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16542))
@@ -445,7 +516,7 @@ Notepad++ v8.7.6 regression-fixes, bug-fixes & enhancements:
 
 1. Update to scintilla 5.5.3 & Lexilla 5.4.1. (Fix [#10528](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/10528), [#15801](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15801), [#15817](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15817), implement [#15982](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15982))
 2. Enhance performance of syntax highlighting for large files. (Fix [#15952](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15952))
-3. Make "Show close/pin button on each inactive tab" optional. (Fix [#15912](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15912), [#16035](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16035)) 
+3. Make "Show close/pin button on each inactive tab" optional. (Fix [#15912](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15912), [#16035](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16035))
 4. Add ShortcutMapper Multilingual ability, allowing the use of specific keys for non-en-US keyboards.  (Fix [#14395](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/14395), [#15966](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15966), [#16071](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16071))
 5. Fix vertical tab crashes when enabling/disabling the pin tab feature. (Fix [#16033](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16033))
 6. Fix crash when passing an invalid buffer with NPPM_SETUNTITLEDNAME. (Fix [#15970](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15970))
@@ -485,7 +556,7 @@ Notepad++ v8.7.5 regression-fixes, bug-fixes & enhancements:
  2. Fix network file wrong modification detection (regression from v8.7.1). (Fix [#15819](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15819))
  3. Fix regression "Open Selected PathName(s)" command not working while all selected. (Fix [#15960](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15960))
  4. Fix unusuability after deleting files in split view. (Fix [#15922](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15922))
- 5. Fix unsaved documents lost on next launch if portable Notepad++ change path. (Fix [#1587](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/1587), [#15886](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15886))  
+ 5. Fix unsaved documents lost on next launch if portable Notepad++ change path. (Fix [#1587](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/1587), [#15886](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15886))
  6. Refactoring for the better performance & smaller binary size. (Fix [#15898](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15898))
  7. Improve "Copy Selected Lines" command. (Fix [#15803](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15803))
  8. Add Visual Basic function list. (Fix [#3239](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/3239))
