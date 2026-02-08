@@ -13,6 +13,44 @@ Links to particular leading versions:
 
 ## [8.x](http://download.notepad-plus-plus.org/repository/8.x/)
 
+### [8.9.1](http://download.notepad-plus-plus.org/repository/8.x/8.9.1/)
+
+2026-01-26
+
+**Notepad++ v8.9.1 regression fixes, bug-fixes & new improvements:**
+
+ 1. Fix EOL duplication regression when playing back old recorded macros. (Fix [issue](https://community.notepad-plus-plus.org/topic/27339/enter-key-duplicated-in-macros))
+ 2. Remedy search failure for pasted text containing trailing invisible EOL character. (Fix [#17124](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17124), [#17187](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17187))
+ 3. Fix customized context menu regression where separator (id="0") escapes FolderName submenu. (Fix [#17342](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17342))
+ 4. Fix issue where a single undo reverted multiple changes after macro execution. (Fix [#9426](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9426))
+ 5. Fix visual glitch when dragging dockable dialogs on a 2nd monitor. (Fix [#16805](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16805), [#16155](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16155), [#16077](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16077))
+ 6. Fix inconsistent automatic search mode switching (RegEx to Extended) in Find dialog. (Fix [#17227](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17227))
+ 7. Fix incorrect URL parsing caused by Unicode special spaces. (Fix [#16856](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16856))
+ 8. Update to Boost 1.90.0. (Implement [#17326](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17326))
+ 9. Improve update themes feature: fix JavaScript.js edge case. (Fix [issue](https://github.com/notepad-plus-plus/notepad-plus-plus/pull/17347#issuecomment-3753234119))
+10. Update javascript.js to better match javascript (embedded) in all themes. (Fix [issue](https://community.notepad-plus-plus.org/post/104325), [report](https://github.com/notepad-plus-plus/notepad-plus-plus/pull/17299#issuecomment-3695060206))
+11. Function List: enhance for Perl & PHP; add for Nim. (Fix [#17382](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17382), [#17327](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17327), implement [#17377](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17377))
+12. Fix comments and highlighting in TCL. (Fix [#17315](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17315))
+13. Update perl syntax highliging keywords and autocomplete for 5.42. (Fix [#17332](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17332))
+14. Improvement: display Find dialog status message with invisible characters warning. (Fix [#17345](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17345))
+
+
+Get more info on
+https://notepad-plus-plus.org/downloads/v8.9.1/
+
+
+Included plugins:
+
+ 1.  NppExport v0.4
+ 2.  Converter v4.7
+ 3.  Mime Tool v3.1
+
+
+Updater (Installer only):
+
+* WinGUp (for Notepad++) v5.3.9
+
+
 ### [8.9](http://download.notepad-plus-plus.org/repository/8.x/8.9/)
 
 2025-12-27
