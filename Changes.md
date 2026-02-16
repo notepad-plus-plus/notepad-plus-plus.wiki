@@ -13,6 +13,35 @@ Links to particular leading versions:
 
 ## [8.x](http://download.notepad-plus-plus.org/repository/8.x/)
 
+### [8.9.2](http://download.notepad-plus-plus.org/repository/8.x/8.9.2/)
+
+2026-02-16
+
+**Notepad++ v8.9.2 regression fixes, bug-fixes & new improvements:**
+
+1. Security enhancement: Make updater check interity & authenticity of server-returned XML (XMLDsig). (Implement [#17441](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17441))
+2. Security enhancement: Fix untrusted search path vulnerability by launching explorer.exe (Fix [CVE-2026-25926](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-rjvm-fcxw-2jxq))
+3. Security enhancement: Make auto-updater (WinGUp) even more secured. ([Remove unsecured options](https://github.com/notepad-plus-plus/wingup/commit/14b6a1a5444ad68c78db009128c6f759f1871ed3), [remove dll dependency](https://github.com/notepad-plus-plus/wingup/commit/c172e6874551d02814e1474cc6662fd4c9bd8eb2), [launch only signed program for plugin management](https://github.com/notepad-plus-plus/wingup/commit/8894320b18f31ea551ce06406466ac4915683d6c))
+4. Fix a plugin installation crash due to incorrect processing catch. (Fix [#issue](https://github.com/notepad-plus-plus/nppPluginList/issues/873))
+5. Add redact selection feature - Default: █ , Modifier (Shift + Click): ●. (Fix [#17363](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17363))
+6. Fix context menu shortcut localization not aligning to the right regression. (Fix [#17467](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17467))
+
+Get more info on
+https://notepad-plus-plus.org/downloads/v8.9.1/
+
+
+Included plugins:
+
+ 1.  NppExport v0.4
+ 2.  Converter v4.7
+ 3.  Mime Tool v3.1
+
+
+Updater (Installer only):
+
+* WinGUp (for Notepad++) v5.3.9
+
+
 ### [8.9.1](http://download.notepad-plus-plus.org/repository/8.x/8.9.1/)
 
 2026-01-26
