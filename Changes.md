@@ -13,6 +13,50 @@ Links to particular leading versions:
 
 ## [8.x](http://download.notepad-plus-plus.org/repository/8.x/)
 
+### [8.9.3](http://download.notepad-plus-plus.org/repository/8.x/8.9.3/)
+
+2026-03-24
+
+**Notepad++ v8.9.3 regression fixes, bug-fixes & new improvements:**
+ 
+ 1. Regression fix: a crash in User Defined Language. (Fix [#17520](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17520))
+ 2. Regression fix: installing (or removing) plugin re-opens Notepad++ with permanent admin privilege (Fix [#17540](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17540))
+ 3. Regression-fix: wrongly added parenthesis for some multi-bytes characters. (Fix [#17521](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17521), [#17802](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17802))
+ 4. Regression-fix: incorrect function list text display for non-UTF8 documents. (Fix [#17847](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17847))
+ 5. Regression-fix: ProjectPanel Workspace text localization issue. (Fix [community report](https://community.notepad-plus-plus.org/topic/27437/localization-problem))
+ 6. Regression-fix: Change History margin not enabled by default. (Fix [comment repport](https://github.com/notepad-plus-plus/notepad-plus-plus/commit/dc6a1168da8cb7aa021a8ff2f1fcc762ab10626b#commitcomment-177846109))
+ 7. Regression-fix: Notepad++ update & plugin download fail behind corporate MITM proxies. (Fix [community report](https://community.notepad-plus-plus.org/topic/27427/plugins-admin-gets-curl-error))
+ 8. Security enhancement: Update cURL to v8.19.0 in auto-updater (WinGUp) to fix cURL security issue (CVE-2025-14819). (Fix [#17869](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17869))
+ 9. Improve performance by migrating the XML parser from TinyXML to pugixml. (Fix [#16175](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16175))
+10. Update Scintilla to 5.6.0 & Lexilla to 5.4.7. (Implement [#17562](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17562))
+11. Fix the issue where printing caused Notepad++ to crash. (Fix [#6126](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/6126), [#12645](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/12645), [community report #1](https://community.notepad-plus-plus.org/topic/16133/notepad-7-5-8-64bit-is-crashing-while-printing-initiates), [community report #2](https://community.notepad-plus-plus.org/topic/16202/printing-issue), [community report #3](https://community.notepad-plus-plus.org/topic/13241/printer-preferences-crash-with-64-bits-version-of-npp-7-3-1-while-32-bits-version-is-ok?_=1773673896806))
+12. Fix Find in Files failing to search file content on disk. (Fix [#16177](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16177), [#17070](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17070))
+13. Add disableNppAutoUpdate.xml to disable auto-update when WinGUp (GUP.exe) is present. (Implement [#17836](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17836))
+14. Fix a memory leak on exit. (Fix [#17817](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17817))
+15. Fix installed auto-completion files not overwritten after update. (Fix [#14749](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/14749))
+16. Add model capacity of shortcuts.xml & contexMenu.xml for administration. (Fix [#17872](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17872))
+17. Add an option to disable selected text drag-and-drop. (Fix [#2571](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/2571), [#11335](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/11335))
+18. Fix wrong theme-writing path for non-ProgramFiles installations. (Fix [comment repport](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/12252#issuecomment-3948209565))
+19. Enhancement: prevent XML config files from being overwritten when updating portable package (copy/paste). (Fix [#9755](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9755), [#14279](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/14279), [#15120](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15120))
+20. Fix incomplete Find dialg tab translation when 1st opêned from Project Panels. (Fix [community report](https://community.notepad-plus-plus.org/topic/27437/localization-problem))
+21. Fix Notepad++ spawning a new Windows Explorer process in Task Manager. (Fix [comment repport](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17524#issuecomment-3919405684))
+22. Add Function List & Autocompletion for D language. (Fix [#17349](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17349))
+
+Get more info on
+https://notepad-plus-plus.org/downloads/v8.9.3/
+
+Included plugins:
+
+ 1.  NppExport v0.4
+ 2.  Converter v4.7
+ 3.  Mime Tool v3.1
+
+
+Updater (Installer only):
+
+* WinGUp (for Notepad++) v5.4.1
+
+
 ### [8.9.2](http://download.notepad-plus-plus.org/repository/8.x/8.9.2/)
 
 2026-02-16
