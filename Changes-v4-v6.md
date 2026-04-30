@@ -10,10 +10,10 @@ Links to particular leading versions:
 - [2.x](Changes-v1-v3#2x)
 - [1.x](Changes-v1-v3#1x)
 
-## [6.x](http://download.notepad-plus-plus.org/repository/6.x/)
+## [6.x](https://github.com/notepad-plus-plus/old-releases/releases)
 
 
-### [6.9.2](http://download.notepad-plus-plus.org/repository/6.x/6.9.2/)
+### [6.9.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-7)
 2016-05-17
 
 Notepad++ v6.9.2 new features and bug-fixes:
@@ -31,7 +31,7 @@ Included plugins:
 3.  Converter 3.0
 4.  Mime Tool 1.9
 
-### [6.9.1](http://download.notepad-plus-plus.org/repository/6.x/6.9.1/)
+### [6.9.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-7)
 2016-03-28
 
 Notepad++ v6.9.1 enhancements and bug-fixes:
@@ -53,7 +53,7 @@ Included plugins:
 3.  Converter 3.0
 4.  Mime Tool 1.9
 
-### [6.9](http://download.notepad-plus-plus.org/repository/6.x/6.9/)
+### [6.9](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-7)
 2016-02-22
 
 Notepad++ v6.9 New feature and bug-fixes:
@@ -94,7 +94,7 @@ Included plugins:
 3.  Converter 3.0
 4.  Mime Tool 1.9
 
-### [6.8.8](http://download.notepad-plus-plus.org/repository/6.x/6.8.8/)
+### [6.8.8](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-7)
 2015-12-09
 
 Notepad++ v6.8.8 bug-fixes and enhancements:
@@ -115,7 +115,7 @@ Included plugins:
 3.  Converter 3.0
 4.  Mime Tool 1.9
 
-### [6.8.7](http://download.notepad-plus-plus.org/repository/6.x/6.8.7/)
+### [6.8.7](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-7)
 2015-11-27
 
 Notepad++ v6.8.7 bug-fixes and enhancements:
@@ -137,7 +137,7 @@ Included plugins:
 3.  Converter 3.0
 4.  Mime Tool 1.9
 
-### [6.8.6](http://download.notepad-plus-plus.org/repository/6.x/6.8.6/)
+### [6.8.6](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-7)
 2015-10-29
 
 Notepad++ v6.8.6 bug-fixes and enhancements:
@@ -159,7 +159,7 @@ Included plugins:
 3.  Converter 3.0
 4.  Mime Tool 1.9
 
-### [6.8.5](http://download.notepad-plus-plus.org/repository/6.x/6.8.5/)
+### [6.8.5](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-7)
 2015-10-18
 
 Notepad++ v6.8.5 bug-fixes:
@@ -172,7 +172,7 @@ Included plugins:
 3.  Converter 3.0
 4.  Mime Tool 1.9
 
-### [6.8.4](http://download.notepad-plus-plus.org/repository/6.x/6.8.4/)
+### [6.8.4](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-7)
 2015-10-16
 
 Notepad++ v6.8.4 bug-fixes and enhancements:
@@ -199,7 +199,7 @@ Included plugins:
 3.  Converter 3.0
 4.  Mime Tool 1.9
 
-### [6.8.3](http://download.notepad-plus-plus.org/repository/6.x/6.8.3/)
+### [6.8.3](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-7)
 2015-09-04
 
 Notepad++ v6.8.3 bug-fixes:
@@ -219,7 +219,7 @@ Included plugins:
 4.  Converter 3.0
 5.  Mime Tool 1.9
 
-### [6.8.2](http://download.notepad-plus-plus.org/repository/6.x/6.8.2/)
+### [6.8.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-7)
 2015-08-19
 
 Notepad++ v6.8.2 bug-fixes:
@@ -243,7 +243,7 @@ Included plugins:
 4.  Converter 3.0
 5.  Mime Tool 1.9
 
-### [6.8.1](http://download.notepad-plus-plus.org/repository/6.x/6.8.1/)
+### [6.8.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-7)
 2015-08-03
 
 Notepad++ v6.8.1 bug-fixes:
@@ -257,7 +257,7 @@ Notepad++ v6.8.1 bug-fixes:
 7.  Fix inconsistent untitled document name issue (new 0 instead of new 1).
 8.  Fix Macro button on toolbar inconsistent issue at Notepad++ startup.
 
-### [6.8](http://download.notepad-plus-plus.org/repository/6.x/6.8/)
+### [6.8](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-7)
 2015-07-21
 
 Notepad++ v6.8 new features and bug-fix:
@@ -275,7 +275,7 @@ Included plugins:
 4.  Converter 3.0
 5.  Mime Tool 1.9
 
-### [6.7.9.2](http://download.notepad-plus-plus.org/repository/6.x/6.7.9.2/)
+### [6.7.9.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-6)
 2015-06-22
 
 Notepad++ v6.7.9.2 bug-fix:
@@ -291,7 +291,7 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### [6.7.9.1](http://download.notepad-plus-plus.org/repository/6.x/6.7.9.1/)
+### [6.7.9.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-6)
 2015-06-20
 
 Notepad++ v6.7.9.1 new features and bug-fix:
@@ -309,7 +309,7 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### [6.7.9](http://download.notepad-plus-plus.org/repository/6.x/6.7.9/removed/)
+### [6.7.9](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-6removed/)
 2015-06-12
 
 Notepad++ v6.7.9 new features and bug-fix:
@@ -331,7 +331,7 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### [6.7.8.2](http://download.notepad-plus-plus.org/repository/6.x/6.7.8.2/)
+### [6.7.8.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-6)
 2015-05-23
 
 Notepad++ v6.7.8.2 bug-fixes:
@@ -347,7 +347,7 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### [6.7.8.1](http://download.notepad-plus-plus.org/repository/6.x/6.7.8.1/)
+### [6.7.8.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-6)
 2015-05-23
 
 Notepad++ v6.7.8.1 bug-fixes:
@@ -363,7 +363,7 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### [6.7.8](http://download.notepad-plus-plus.org/repository/6.x/6.7.8/removed/)
+### [6.7.8](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-6removed/)
 2015-05-16
 
 Notepad++ v6.7.8 new features and bug-fixes:
@@ -386,7 +386,7 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### [6.7.7](http://download.notepad-plus-plus.org/repository/6.x/6.7.7/)
+### [6.7.7](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-6)
 2015-04-16
 
 Notepad++ v6.7.7 bug-fix:
@@ -402,7 +402,7 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### [6.7.6](http://download.notepad-plus-plus.org/repository/6.x/6.7.6/)
+### [6.7.6](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-6)
 2015-04-13
 
 Notepad++ v6.7.6 new feature and bug-fixes:
@@ -419,7 +419,7 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### [6.7.5](http://download.notepad-plus-plus.org/repository/6.x/6.7.5/)
+### [6.7.5](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-6)
 2015-03-10
 
 Notepad++ v6.7.5 new features and bug-fixes:
@@ -447,7 +447,7 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### [6.7.4](http://download.notepad-plus-plus.org/repository/6.x/6.7.4/)
+### [6.7.4](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-6)
 2015-01-10
 
 Notepad++ v6.7.4 Je suis Charlie edition
@@ -461,7 +461,7 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### [6.7.3](http://download.notepad-plus-plus.org/repository/6.x/6.7.3/)
+### [6.7.3](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-6)
 2015-01-01
 
 Notepad++ v6.7.3 bug fixes:
@@ -478,7 +478,7 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### [6.7.2](http://download.notepad-plus-plus.org/repository/6.x/6.7.2/)
+### [6.7.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-6)
 2014-12-27
 
 Notepad++ v6.7.2 enhancements and bug fixes:
@@ -499,7 +499,7 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### [6.7.1](http://download.notepad-plus-plus.org/repository/6.x/6.7.1/)
+### [6.7.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-6)
 2014-12-21
 
 Notepad++ v6.7.1 new feature and bug fixes:
@@ -521,7 +521,7 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### [6.7](http://download.notepad-plus-plus.org/repository/6.x/6.7/)
+### [6.7](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-6)
 2014-12-07
 
 Notepad++ v6.7 new feature and bug fixes:
@@ -550,7 +550,7 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### [6.6.9](http://download.notepad-plus-plus.org/repository/6.x/6.6.9/)
+### [6.6.9](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-5)
 2014-09-07
 
 Notepad++ v6.6.9 new feature and bug fixes:
@@ -570,7 +570,7 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### [6.6.8](http://download.notepad-plus-plus.org/repository/6.x/6.6.8/)
+### [6.6.8](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-5)
 2014-07-28
 
 Notepad++ v6.6.8 new feature and bug fixes:
@@ -593,7 +593,7 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### [6.6.7](http://download.notepad-plus-plus.org/repository/6.x/6.6.7/)
+### [6.6.7](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-5)
 2014-06-24
 
 Notepad++ v6.6.7 new feature and bug fixes:
@@ -610,7 +610,7 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### [6.6.6](http://download.notepad-plus-plus.org/repository/6.x/6.6.6/)
+### [6.6.6](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-5)
 2014-06-13
 
 Notepad++ v6.6.6 bug fixes:
@@ -627,7 +627,7 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### [6.6.4](http://download.notepad-plus-plus.org/repository/6.x/6.6.4/)
+### [6.6.4](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-5)
 2014-06-04
 
 Notepad++ v6.6.4 bug fixes:
@@ -643,7 +643,7 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### [6.6.3](http://download.notepad-plus-plus.org/repository/6.x/6.6.3/)
+### [6.6.3](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-5)
 2014-05-18
 
 Notepad++ v6.6.3 bug fixes:
@@ -663,7 +663,7 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### [6.6.2](http://download.notepad-plus-plus.org/repository/6.x/6.6.2/)
+### [6.6.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-5)
 2014-05-08
 
 Notepad++ v6.6.2 bug fixes:
@@ -678,7 +678,7 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### [6.6.1](http://download.notepad-plus-plus.org/repository/6.x/6.6.1/)
+### [6.6.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-5)
 2014-05-04
 
 Notepad++ v6.6.1 bug fixes:
@@ -694,7 +694,7 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### [6.6](http://download.notepad-plus-plus.org/repository/6.x/6.6/)
+### [6.6](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-5)
 2014-05-01
 
 Notepad++ v6.6 new features and bug fixes:
@@ -715,7 +715,7 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### [6.5.5](http://download.notepad-plus-plus.org/repository/6.x/6.5.5/)
+### [6.5.5](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-4)
 2014-03-07
 
 Notepad++ v6.5.5 new features and bug fixes:
@@ -742,7 +742,7 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### [6.5.4](http://download.notepad-plus-plus.org/repository/6.x/6.5.4/)
+### [6.5.4](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-4)
 2014-02-18
 
 Notepad++ v6.5.4 new features and bug fixes:
@@ -761,7 +761,7 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### [6.5.3](http://download.notepad-plus-plus.org/repository/6.x/6.5.3/)
+### [6.5.3](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-4)
 2013-12-31
 
 Notepad++ v6.5.3 new features and bug fixes:
@@ -783,7 +783,7 @@ Included plugins:
 5.  Converter 3.0
 6.  Mime Tool 1.9
 
-### [6.5.2](http://download.notepad-plus-plus.org/repository/6.x/6.5.2/)
+### [6.5.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-4)
 2013-12-10
 
 Notepad++ v6.5.2 new features and bug fixes:
@@ -808,7 +808,7 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-### [6.5.1](http://download.notepad-plus-plus.org/repository/6.x/6.5.1/)
+### [6.5.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-4)
 2013-11-03
 
 Notepad++ v6.5.1 new features and bug fixes:
@@ -828,7 +828,7 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-### [6.5](http://download.notepad-plus-plus.org/repository/6.x/6.5/)
+### [6.5](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-4)
 2013-09-28
 
 Notepad++ v6.5 new features and bug fixes:
@@ -859,7 +859,7 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-### [6.4.5](http://download.notepad-plus-plus.org/repository/6.x/6.4.5/)
+### [6.4.5](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-3)
 2013-08-09
 
 Notepad++ v6.4.5 bug fixes:
@@ -892,7 +892,7 @@ Notepad++ v6.4.4 new features and bug fixes:
 12. Fix C++ class (*.h) parsing problem in function list while there is comment on the beginning of document.
 13. Enhance function list's C/C++ parser.
 
-### [6.4.3](http://download.notepad-plus-plus.org/repository/6.x/6.4.3/)
+### [6.4.3](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-3)
 2013-07-28
 
 Notepad++ v6.4.3 new features and bug fixes:
@@ -915,7 +915,7 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-### [6.4.2](http://download.notepad-plus-plus.org/repository/6.x/6.4.2/)
+### [6.4.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-3)
 2013-07-08
 
 Notepad++ v6.4.2 new features and bug fixes:
@@ -935,7 +935,7 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-### [6.4.1](http://download.notepad-plus-plus.org/repository/6.x/6.4.1/)
+### [6.4.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-3)
 2013-06-30
 
 Notepad++ v6.4 new features and bug fixes:
@@ -965,7 +965,7 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-### [6.3.3](http://download.notepad-plus-plus.org/repository/6.x/6.3.3/)
+### [6.3.3](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-3)
 2013-05-05
 
 Notepad++ v6.3.3 new features:
@@ -983,7 +983,7 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-### [6.3.2](http://download.notepad-plus-plus.org/repository/6.x/6.3.2/)
+### [6.3.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-3)
 2013-04-03
 
 Notepad++ v6.3.2 fixed bug and added feature:
@@ -999,7 +999,7 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-### [6.3.1](http://download.notepad-plus-plus.org/repository/6.x/6.3.1/)
+### [6.3.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-3)
 2013-03-17
 
 Notepad++ v6.3.1 fixed bugs and added features:
@@ -1019,7 +1019,7 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-### [6.3](http://download.notepad-plus-plus.org/repository/6.x/6.3/)
+### [6.3](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-3)
 2013-02-03
 
 Notepad++ v6.3 fixed bugs and added features:
@@ -1055,7 +1055,7 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-### [6.2.3](http://download.notepad-plus-plus.org/repository/6.x/6.2.3/)
+### [6.2.3](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-3)
 2012-12-16
 
 Notepad++ v6.2.3 fixed bugs and added features:
@@ -1074,7 +1074,7 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-### [6.2.2](http://download.notepad-plus-plus.org/repository/6.x/6.2.2/)
+### [6.2.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-3)
 2012-11-18
 
 Notepad++ v6.2.2 fixed bugs and added features:
@@ -1091,7 +1091,7 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-### [6.2.1](http://download.notepad-plus-plus.org/repository/6.x/6.2.1/)
+### [6.2.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-3)
 2012-11-11
 
 Notepad++ v6.2.1 fixed bugs:
@@ -1111,7 +1111,7 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-### [6.2](http://download.notepad-plus-plus.org/repository/6.x/6.2/)
+### [6.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-3)
 2012-10-10
 
 Notepad++ v6.2 includes a new User Defined Language (UDL2) system, the key features of UDL2 are:
@@ -1143,7 +1143,7 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-### [6.1.8](http://download.notepad-plus-plus.org/repository/6.x/6.1.8/)
+### [6.1.8](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-2)
 2012-09-17
 
 Notepad++ v6.1.8 fixed bug (from v6.1.7):
@@ -1158,7 +1158,7 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-### [6.1.7](http://download.notepad-plus-plus.org/repository/6.x/6.1.7/)
+### [6.1.7](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-2)
 2012-09-10
 
 Notepad++ v6.1.7 new features and fixed bugs:
@@ -1181,7 +1181,7 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-### [6.1.6](http://download.notepad-plus-plus.org/repository/6.x/6.1.6/)
+### [6.1.6](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-2)
 2012-08-16
 
 Notepad++ v6.1.6 new features and fixed bugs:
@@ -1204,7 +1204,7 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-### [6.1.5](http://download.notepad-plus-plus.org/repository/6.x/6.1.5/)
+### [6.1.5](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-1)
 2012-07-07
 
 Notepad++ v6.1.5 fixed bugs:
@@ -1226,7 +1226,7 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-### [6.1.4](http://download.notepad-plus-plus.org/repository/6.x/6.1.4/)
+### [6.1.4](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-1)
 2012-06-25
 
 Notepad++ v6.1.4 fixed bugs:
@@ -1244,7 +1244,7 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-### [6.1.3](http://download.notepad-plus-plus.org/repository/6.x/6.1.3/)
+### [6.1.3](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-1)
 2012-05-28
 
 Notepad++ v6.1.3 enhancement and fixed bugs:
@@ -1264,7 +1264,7 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-### [6.1.2](http://download.notepad-plus-plus.org/repository/6.x/6.1.2/)
+### [6.1.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-1)
 2012-04-26
 
 Notepad++ v6.1.2 fixed bugs:
@@ -1279,7 +1279,7 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-### [6.1.1](http://download.notepad-plus-plus.org/repository/6.x/6.1.1/)
+### [6.1.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-1)
 2012-04-18
 
 Notepad++ v6.1.1 modification and fixed bugs:
@@ -1297,7 +1297,7 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-### [6.1](http://download.notepad-plus-plus.org/repository/6.x/6.1/)
+### [6.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-1)
 2012-04-09
 
 Notepad++ v6.1 fixed bugs:
@@ -1316,7 +1316,7 @@ Included plugins:
 4.  Plugin Manager 1.0.8
 5.  Converter 3.0
 
-### [6.0](http://download.notepad-plus-plus.org/repository/6.x/6.0/)
+### [6.0](https://github.com/notepad-plus-plus/old-releases/releases/tag/v6x-1)
 2012-03-26
 
 Notepad++ v6 new features and enhancement:
@@ -1334,10 +1334,10 @@ Included plugins:
 5.  Converter 3.0
 
 
-## [5.x](http://download.notepad-plus-plus.org/repository/5.x/)
+## [5.x](https://github.com/notepad-plus-plus/old-releases/releases)
 
 
-### [5.9.8](http://download.notepad-plus-plus.org/repository/5.x/5.9.8/)
+### [5.9.8](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-5)
 2012-01-04
 
 Notepad++ v5.9.8 new features and fixed bugs:
@@ -1367,7 +1367,7 @@ Included plugins (ANSI):
 6.  Compare Plugin 1.5.6.1
 7.  Plugin Manager 1.0.8
 
-### [5.9.6.2](http://download.notepad-plus-plus.org/repository/5.x/5.9.6.2/)
+### [5.9.6.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-5)
 2011-11-13
 
 Notepad++ v5.9.6.2 new features and fixed bugs:
@@ -1393,7 +1393,7 @@ Included plugins (ANSI):
 6.  Compare Plugin 1.5.5
 7.  Plugin Manager 0.9.3.1
 
-### [5.9.6.1](http://download.notepad-plus-plus.org/repository/5.x/5.9.6.1/)
+### [5.9.6.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-5)
 2011-11-05
 
 Notepad++ v5.9.6.1 new features and fixed bugs:
@@ -1419,7 +1419,7 @@ Included plugins (ANSI):
 6.  Compare Plugin 1.5.5
 7.  Plugin Manager 0.9.3.1
 
-### [5.9.6](http://download.notepad-plus-plus.org/repository/5.x/5.9.6/)
+### [5.9.6](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-5)
 2011-10-31
 
 Notepad++ v5.9.6 new features and fixed bugs:
@@ -1445,7 +1445,7 @@ Included plugins (ANSI):
 6.  Compare Plugin 1.5.5
 7.  Plugin Manager 0.9.3.1
 
-### [5.9.5](http://download.notepad-plus-plus.org/repository/5.x/5.9.5/)
+### [5.9.5](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-5)
 2011-10-23
 
 Notepad++ v5.9.5 new features and fixed bugs:
@@ -1473,7 +1473,7 @@ Included plugins (ANSI):
 6.  Compare Plugin 1.5.5
 7.  Plugin Manager 0.9.3.1
 
-### [5.9.4](http://download.notepad-plus-plus.org/repository/5.x/5.9.4/)
+### [5.9.4](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-5)
 2011-10-11
 
 Notepad++ v5.9.4 new features and fixed bugs:
@@ -1503,7 +1503,7 @@ Included plugins (ANSI):
 6.  Compare Plugin 1.5.5
 7.  Plugin Manager 0.9.3.1
 
-### [5.9.3](http://download.notepad-plus-plus.org/repository/5.x/5.9.3/)
+### [5.9.3](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-5)
 2011-07-24
 
 Notepad++ v5.9.3 new features and fixed bugs:
@@ -1535,7 +1535,7 @@ Included plugins (ANSI):
 6.  Compare Plugin 1.5.5
 7.  Plugin Manager 0.9.3.1
 
-### [5.9.2](http://download.notepad-plus-plus.org/repository/5.x/5.9.2/)
+### [5.9.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-5)
 2011-06-04
 
 Notepad++ v5.9.2 fixed bug (from v5.9.1):
@@ -1563,7 +1563,7 @@ Included plugins (ANSI):
 6.  Compare Plugin 1.5.5
 7.  Plugin Manager 0.9.3.1
 
-### [5.9.1](http://download.notepad-plus-plus.org/repository/5.x/5.9.1/)
+### [5.9.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-5)
 2011-05-31
 
 Notepad++ v5.9.1 new features and fixed bug (from v5.9):
@@ -1591,7 +1591,7 @@ Included plugins (ANSI):
 6.  Compare Plugin 1.5.5
 7.  Plugin Manager 0.9.3.1
 
-### [5.9](http://download.notepad-plus-plus.org/repository/5.x/5.9/)
+### [5.9](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-5)
 2011-03-31
 
 Notepad++ v5.9 new features and fixed bug (from v5.8.7):
@@ -1625,7 +1625,7 @@ Included plugins (ANSI):
 7.  Compare Plugin 1.5.5
 8.  Plugin Manager 0.9.3.1
 
-### [5.8.7](http://download.notepad-plus-plus.org/repository/5.x/5.8.7/)
+### [5.8.7](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-4)
 2011-01-28
 
 Notepad++ v5.8.7 new features and fixed bug (from v5.8.6) :
@@ -1657,7 +1657,7 @@ Included plugins (ANSI):
 7.  Compare Plugin 1.5.5
 8.  Plugin Manager 0.9.3.1
 
-### [5.8.6](http://download.notepad-plus-plus.org/repository/5.x/5.8.6/)
+### [5.8.6](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-4)
 2010-12-18
 
 Notepad++ v5.8.6 new features and fixed bugs (from v5.8.5) :
@@ -1692,7 +1692,7 @@ Included plugins (ANSI):
 7.  Compare Plugin 1.5.5
 8.  Plugin Manager 0.9.3.1
 
-### [5.8.5](http://download.notepad-plus-plus.org/repository/5.x/5.8.5/)
+### [5.8.5](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-4)
 2010-11-23
 
 Notepad++ v5.8.5 new features and fixed bugs (from v5.8.4) :
@@ -1727,7 +1727,7 @@ Included plugins (ANSI):
 7.  Compare Plugin 1.5.5
 8.  Plugin Manager 0.9.3.1
 
-### [5.8.4](http://download.notepad-plus-plus.org/repository/5.x/5.8.4/)
+### [5.8.4](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-4)
 2010-11-14
 
 Notepad++ v5.8.4 new features and fixed bugs (from v5.8.3) :
@@ -1761,7 +1761,7 @@ Included plugins (ANSI):
 7.  Compare Plugin 1.5.5
 8.  Plugin Manager 0.9.3.1
 
-### [5.8.3](http://download.notepad-plus-plus.org/repository/5.x/5.8.3/)
+### [5.8.3](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-4)
 2010-11-01
 
 Notepad++ v5.8.3 new features and fixed bugs (from v5.8.2) :
@@ -1799,7 +1799,7 @@ Included plugins (ANSI):
 7.  Compare Plugin 1.5.5
 8.  Plugin Manager 0.9.3.1
 
-### [5.8.2](http://download.notepad-plus-plus.org/repository/5.x/5.8.2/)
+### [5.8.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-4)
 2010-10-10
 
 Notepad++ v5.8.2 fixed bugs (from v5.8.1) :
@@ -1829,7 +1829,7 @@ Included plugins (ANSI):
 7.  Compare Plugin 1.5.5
 8.  Plugin Manager 0.9.3.1
 
-### [5.8.1](http://download.notepad-plus-plus.org/repository/5.x/5.8.1/)
+### [5.8.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-4)
 2010-09-27
 
 Notepad++ v5.8.1 new features and fixed bugs (from v5.8) :
@@ -1860,7 +1860,7 @@ Included plugins (ANSI):
 7.  Compare Plugin 1.5.5
 8.  Plugin Manager 0.9.3.1
 
-### [5.8](http://download.notepad-plus-plus.org/repository/5.x/5.8/)
+### [5.8](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-4)
 2010-09-19
 
 Notepad++ v5.8 new features and fixed bugs (from v5.7) :
@@ -1910,7 +1910,7 @@ Included plugins (ANSI):
 7.  Compare Plugin 1.5.5
 8.  Plugin Manager 0.9.3.1
 
-### [5.7](http://download.notepad-plus-plus.org/repository/5.x/5.7/)
+### [5.7](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-4)
 2010-07-04
 
 Notepad++ v5.7 new features and fixed bugs (from v5.6.8) :
@@ -1951,7 +1951,7 @@ Included plugins (ANSI):
 7.  Compare Plugin 1.5.5
 8.  Plugin Manager 0.9.3.0
 
-### [5.6.8](http://download.notepad-plus-plus.org/repository/5.x/5.6.8/)
+### [5.6.8](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-3)
 2010-03-04
 
 Notepad++ v5.6.8 new features and fixed bugs (from v5.6.7) :
@@ -1980,7 +1980,7 @@ Included plugins (ANSI):
 7.  Compare Plugin 1.5.5
 8.  Plugin Manager 0.9.3.0
 
-### [5.6.7](http://download.notepad-plus-plus.org/repository/5.x/5.6.7/)
+### [5.6.7](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-3)
 2010-02-21
 
 Notepad++ v5.6.7 new features and fixed bugs (from v5.6.6) :
@@ -2011,7 +2011,7 @@ Included plugins (ANSI):
 7.  Compare Plugin 1.5.5
 8.  Plugin Manager 0.9.3.0
 
-### [5.6.6](http://download.notepad-plus-plus.org/repository/5.x/5.6.6/)
+### [5.6.6](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-3)
 2010-01-25
 
 Notepad++ v5.6.6 new features and fixed bugs (from v5.6.5) :
@@ -2038,7 +2038,7 @@ Included plugins (ANSI):
 7.  Compare Plugin 1.5.5
 8.  Plugin Manager 0.9.3.0
 
-### [5.6.5](http://download.notepad-plus-plus.org/repository/5.x/5.6.5/)
+### [5.6.5](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-3)
 2010-01-24
 
 Notepad++ v5.6.5 new features and fixed bugs (from v5.6.4) :
@@ -2075,7 +2075,7 @@ Included plugins (ANSI):
 8.  Compare Plugin 1.5.5
 9.  Plugin Manager 0.9.3.0
 
-### [5.6.4](http://download.notepad-plus-plus.org/repository/5.x/5.6.4/)
+### [5.6.4](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-3)
 2009-12-27
 
 Notepad++ v5.6.4 new features and fixed bugs (from v5.6.3) :
@@ -2107,7 +2107,7 @@ Included plugins (ANSI):
 8.  Compare Plugin 1.5.5
 9.  Plugin Manager 0.9.3.0
 
-### [5.6.3](http://download.notepad-plus-plus.org/repository/5.x/5.6.3/)
+### [5.6.3](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-3)
 2009-12-17
 
 Notepad++ v5.6.3 new features and fixed bugs (from v5.6.2) :
@@ -2138,7 +2138,7 @@ Included plugins (ANSI):
 8.  Compare Plugin 1.5.5
 9.  Plugin Manager 0.9.3.0
 
-### [5.6.2](http://download.notepad-plus-plus.org/repository/5.x/5.6.2/)
+### [5.6.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-3)
 2009-12-11
 
 Notepad++ v5.6.2 new features and fixed bugs (from v5.6.1) :
@@ -2172,7 +2172,7 @@ Included plugins (ANSI):
 8.  Compare Plugin 1.5.5
 9.  Plugin Manager 0.9.3.0
 
-### [5.6.1](http://download.notepad-plus-plus.org/repository/5.x/5.6.1/)
+### [5.6.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-3)
 2009-12-05
 
 Notepad++ v5.6.1 new features and fixed bugs (from v5.6) :
@@ -2209,7 +2209,7 @@ Included plugins (ANSI):
 8.  Compare Plugin 1.5.5
 9.  Plugin Manager 0.9.3.0
 
-### [5.6](http://download.notepad-plus-plus.org/repository/5.x/5.6/)
+### [5.6](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-3)
 2009-11-30
 
 Notepad++ v5.6 new features and fixed bugs (from v5.5.1) :
@@ -2255,7 +2255,7 @@ Included plugins (ANSI):
 8.  Compare Plugin 1.5.5
 9.  Plugin Manager 0.9.3.0
 
-### [5.5.1](http://download.notepad-plus-plus.org/repository/5.x/5.5.1/)
+### [5.5.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-2)
 2009-10-08
 
 Notepad++ v5.5.1 new features and fixed bugs (from v5.5) :
@@ -2295,7 +2295,7 @@ Included plugins (ANSI):
 9.  Compare Plugin 1.5.5
 10. Plugin Manager 0.9.3.0
 
-### [5.5](http://download.notepad-plus-plus.org/repository/5.x/5.5/)
+### [5.5](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-2)
 2009-09-22
 
 Notepad++ v5.5 new features and fixed bugs (from v5.4.5) :
@@ -2349,7 +2349,7 @@ Included plugins (ANSI):
 8.  NppNetNote v0.1
 9.  Compare Plugin 1.5.5
 
-### [5.4.5](http://download.notepad-plus-plus.org/repository/5.x/5.4.5/)
+### [5.4.5](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-2)
 2009-07-14
 
 Notepad++ v5.4.5 fixed bugs (from v5.4.4) :
@@ -2388,7 +2388,7 @@ Included plugins (ANSI):
 10. ChangeMarkers 1.2.1
 11. Compare Plugin 1.5.4
 
-### [5.4.4](http://download.notepad-plus-plus.org/repository/5.x/5.4.4/)
+### [5.4.4](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-2)
 2009-07-05
 
 Notepad++ v5.4.4 fixed bugs (from v5.4.3) :
@@ -2432,7 +2432,7 @@ Included plugins (ANSI):
 9.   NppNetNote v0.1
 10.  ChangeMarkers 1.2.1
 
-### [5.4.3](http://download.notepad-plus-plus.org/repository/5.x/5.4.3/)
+### [5.4.3](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-2)
 2009-06-07
 
 Notepad++ v5.4.3 fixed bugs (from v5.4.2) :
@@ -2465,7 +2465,7 @@ Included plugins (ANSI):
 9.   NppNetNote v0.1
 10.  ChangeMarkers 1.2.1
 
-### [5.4.2](http://download.notepad-plus-plus.org/repository/5.x/5.4.2/)
+### [5.4.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-2)
 2009-06-01
 
 Notepad++ v5.4.2 fixed bugs (from v5.4.1) :
@@ -2499,7 +2499,7 @@ Included plugins (ANSI):
 9.   NppNetNote v0.1
 10.  ChangeMarkers 1.2.0
 
-### [5.4.1](http://download.notepad-plus-plus.org/repository/5.x/5.4.1/)
+### [5.4.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-2)
 2009-05-27
 
 Notepad++ v5.4.1 new features and fixed bugs (from v5.4) :
@@ -2536,7 +2536,7 @@ Included plugins (ANSI):
 9.   NppNetNote v0.1
 10.  ChangeMarkers 1.2.0
 
-### [5.4](http://download.notepad-plus-plus.org/repository/5.x/5.4/)
+### [5.4](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-2)
 2009-05-25
 
 Notepad++ v5.4 new features and fixed bugs (from v5.3.1) :
@@ -2593,7 +2593,7 @@ Included plugins (ANSI):
 9.   NppNetNote v0.1
 10.  ChangeMarkers 1.2.0
 
-### [5.3.1](http://download.notepad-plus-plus.org/repository/5.x/5.3.1/)
+### [5.3.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x-2)
 2009-03-29
 
 Notepad++ v5.3.1 new features and fixed bugs (from v5.3) :
@@ -2626,7 +2626,7 @@ Included plugins (ANSI):
 8.  Doc Monitor v2.2
 9.  NppNetNote v0.1
 
-### [5.3](http://download.notepad-plus-plus.org/repository/5.x/5.3/)
+### [5.3](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x)
 2009-03-20
 
 Notepad++ v5.3 new feature and fixed bugs (from v5.2) :
@@ -2670,7 +2670,7 @@ Included plugins (ANSI):
 8.  Doc Monitor v2.2
 9.  NppNetNote v0.1
 
-### [5.2](http://download.notepad-plus-plus.org/repository/5.x/5.2/)
+### [5.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x)
 2009-02-08
 
 Notepad++ v5.2 new feature and fixed bugs (from v5.1.4) :
@@ -2714,7 +2714,7 @@ Included plugins (ANSI):
 9.  Doc Monitor v2.2
 10. NppNetNote v0.1
 
-### [5.1.4](http://download.notepad-plus-plus.org/repository/5.x/5.1.4/)
+### [5.1.4](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x)
 2009-01-11
 
 Notepad++ v5.1.4 new feature and fixed bugs (from v5.1.3) :
@@ -2753,7 +2753,7 @@ Included plugins (ANSI):
 9.  Doc Monitor v2.2
 10. NppNetNote v0.1
 
-### [5.1.3](http://download.notepad-plus-plus.org/repository/5.x/5.1.3/)
+### [5.1.3](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x)
 2008-12-29
 
 Notepad++ v5.1.3 new feature and fixed bugs (from v5.1.2) :
@@ -2794,7 +2794,7 @@ Included plugins (ANSI):
 9.  Doc Monitor v2.2
 10. NppNetNote v0.1
 
-### [5.1.2](http://download.notepad-plus-plus.org/repository/5.x/5.1.2/)
+### [5.1.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x)
 2008-12-14
 
 Notepad++ v5.1.2 fixed bugs (from v5.1.1) :
@@ -2838,7 +2838,7 @@ Included plugins (ANSI):
 9.  Doc Monitor v2.2
 10. NppNetNote v0.1
 
-### [5.1.1](http://download.notepad-plus-plus.org/repository/5.x/5.1.1/)
+### [5.1.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x)
 2008-11-11
 
 Notepad++ v5.1.1 fixed bugs (from v5.1) :
@@ -2875,7 +2875,7 @@ Included plugins (ANSI):
 10. NppAutoIndent 1.2
 11. NppNetNote v0.1
 
-### [5.1](http://download.notepad-plus-plus.org/repository/5.x/5.1/)
+### [5.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x)
 2008-10-26
 
 Notepad++ v5.1 fixed bugs and added features (from v5.0.3) :
@@ -2934,7 +2934,7 @@ Included plugins (ANSI):
 10. NppAutoIndent 1.2
 11. NppDocShare v0.1
 
-### [5.0.3](http://download.notepad-plus-plus.org/repository/5.x/5.0.3/)
+### [5.0.3](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x)
 2008-08-03
 
 Notepad++ v5.0.3 fixed bugs and added features (from v5.0.2) :
@@ -2955,7 +2955,7 @@ Included plugins :
 8. Light Explorer v1.5
 9. Doc Monitor v2.1
 
-### [5.0.2](http://download.notepad-plus-plus.org/repository/5.x/5.0.2/)
+### [5.0.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x)
 2008-07-21
 
 Notepad++ v5.0.2 fixed bugs and added features (from v5.0.1) :
@@ -2981,7 +2981,7 @@ Notepad++ v5.0.1 fixed bugs and added features (from v5) :
 8.  Re-enable gcc compiler environment (minGW).
 9.  Fix bug : Syntax highlighting is not applied after "Save as".
 
-### [5.0](http://download.notepad-plus-plus.org/repository/5.x/5.0/)
+### [5.0](https://github.com/notepad-plus-plus/old-releases/releases/tag/v5.x)
 2008-07-06
 
 Notepad++ v5 fixed bugs and added features (from v4.9.2) :
@@ -3024,10 +3024,10 @@ Included plugins :
 9. Doc Monitor v2.1
 
 
-## [4.x](http://download.notepad-plus-plus.org/repository/4.x/)
+## [4.x](https://github.com/notepad-plus-plus/old-releases/releases)
 
 
-### [4.9.2](http://download.notepad-plus-plus.org/repository/4.x/4.9.2/)
+### [4.9.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v4.y)
 2008-05-11
 
 Notepad++ v4.9.2 fixed bugs and added features (from v4.8.5) :
@@ -3064,7 +3064,7 @@ Included plugins :
 8. Light Explorer v1.5
 9. Doc Monitor v2.1
 
-### [4.9.1](http://download.notepad-plus-plus.org/repository/4.x/4.9.1/)
+### [4.9.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v4.y)
 2008-05-04
 
 Notepad++ v4.9.1 fixed bugs and added features (from v4.8.5) :
@@ -3099,7 +3099,7 @@ Included plugins :
 8. Light Explorer v1.5
 9. Doc Monitor v2.1
 
-### [4.9](http://download.notepad-plus-plus.org/repository/4.x/4.9/)
+### [4.9](https://github.com/notepad-plus-plus/old-releases/releases/tag/v4.y)
 2008-05-01
 
 Notepad++ v4.9 fixed bugs and added features (from v4.8.5) :
@@ -3132,7 +3132,7 @@ Included plugins :
 8. Light Explorer v1.4
 9. Doc Monitor v2.1
 
-### [4.8.5](http://download.notepad-plus-plus.org/repository/4.x/4.8.5/)
+### [4.8.5](https://github.com/notepad-plus-plus/old-releases/releases/tag/v4.y)
 2008-04-11
 
 Notepad++ v4.8.5 fixed bugs and added features (from v4.8.2) :
@@ -3157,7 +3157,7 @@ Included plugins :
 8. Light Explorer v1.4
 9. Doc Monitor v2.0
 
-### [4.8.2](http://download.notepad-plus-plus.org/repository/4.x/4.8.2/)
+### [4.8.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v4.y)
 2008-03-09
 
 Notepad++ v4.8.2 fixed bugs and added features (from v4.8.1) :
@@ -3180,7 +3180,7 @@ Included plugins :
 7. Compare plugin v1.5.1
 8. Light Explorer v1.4
 
-### [4.8.1](http://download.notepad-plus-plus.org/repository/4.x/4.8.1/)
+### [4.8.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v4.y)
 2008-03-02
 
 Notepad++ v4.8.1 fixed bugs and added features (from v4.7.5) :
@@ -3220,7 +3220,7 @@ Included plugins :
 8. Compare plugin v1.5.1
 9. Light Explorer v1.4
 
-### [4.7.5](http://download.notepad-plus-plus.org/repository/4.x/4.7.5/)
+### [4.7.5](https://github.com/notepad-plus-plus/old-releases/releases/tag/v4.y)
 2008-01-14
 
 Notepad++ v4.7.5 fixed bugs and added features (from v4.7.3) :
@@ -3245,7 +3245,7 @@ Included plugins :
 8. FTP_synchronize v0.9.6
 9. NppExport v0.2.5.0
 
-### [4.7.3](http://download.notepad-plus-plus.org/repository/4.x/4.7.3/)
+### [4.7.3](https://github.com/notepad-plus-plus/old-releases/releases/tag/v4.y)
 2008-01-06
 
 Notepad++ v4.7.3 fixed bugs and added features (from v4.6) :
@@ -3280,7 +3280,7 @@ Included plugins :
 8. FTP_synchronize v0.9.6
 9. NppExport v0.2.5.0
 
-### [4.7.2](http://download.notepad-plus-plus.org/repository/4.x/4.7.2/)
+### [4.7.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v4.y)
 2008-01-03
 
 Notepad++ v4.7.2 fixed bugs and added features (from v4.6) :
@@ -3315,7 +3315,7 @@ Included plugins :
 8. FTP_synchronize v0.9.5.1
 9. NppExport v0.2.5.0
 
-### [4.7.1](http://download.notepad-plus-plus.org/repository/4.x/4.7.1/)
+### [4.7.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v4.y)
 2008-01-02
 
 Notepad++ v4.7.1 fixed bugs and added features (from v4.6) :
@@ -3349,7 +3349,7 @@ Included plugins :
 8. FTP_synchronize v0.9.5.1
 9. NppExport v0.2.5.0
 
-### [4.6](http://download.notepad-plus-plus.org/repository/4.x/4.6/)
+### [4.6](https://github.com/notepad-plus-plus/old-releases/releases/tag/v4.y)
 2007-11-21
 
 Notepad++ v4.6 fixed bugs and added features (from v4.5) :
@@ -3376,7 +3376,7 @@ Included plugins :
 8. Hex editor v0.84
 9. Base64 ecoder/decoder v1.2
 
-### [4.5](http://download.notepad-plus-plus.org/repository/4.x/4.5/)
+### [4.5](https://github.com/notepad-plus-plus/old-releases/releases/tag/v4.x)
 2007-10-25
 
 Notepad++ v4.5 fixed bugs and added features (from v4.4) :
@@ -3400,7 +3400,7 @@ Included plugins :
 7. Light Explorer v1.4
 8. Hex editor v0.84
 
-### [4.4](http://download.notepad-plus-plus.org/repository/4.x/4.4/)
+### [4.4](https://github.com/notepad-plus-plus/old-releases/releases/tag/v4.x)
 2007-10-14
 
 Notepad++ v4.4 fixed bugs and added features (from v4.3) :
@@ -3423,7 +3423,7 @@ Included plugins :
 7. Light Explorer v1.4
 8. Hex editor v0.84
 
-### [4.3](http://download.notepad-plus-plus.org/repository/4.x/4.3/)
+### [4.3](https://github.com/notepad-plus-plus/old-releases/releases/tag/v4.x)
 2007-09-23
 
 Notepad++ v4.3 fixed bugs and added features (from v4.2.2) :
@@ -3452,7 +3452,7 @@ Included plugins :
 7. Light Explorer v1.4
 8. Hex editor v0.84
 
-### [4.2.2](http://download.notepad-plus-plus.org/repository/4.x/4.2.2/)
+### [4.2.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v4.x)
 2007-08-16
 
 v4.2.2 fixed bugs and added features (from v4.1.2) :
@@ -3481,7 +3481,7 @@ Plugins included in v4.2.2 :
 7. Light Explorer v1.4
 8. Hex editor v0.84
 
-### [4.1.2](http://download.notepad-plus-plus.org/repository/4.x/4.1.2/)
+### [4.1.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v4.x)
 2007-05-20
 
 v4.1.2 fixed bugs and added features (from v4.1.1) :
@@ -3494,7 +3494,7 @@ v4.1.2 fixed bugs and added features (from v4.1.1) :
 6.  Fix the bug of user defined keywords field in Style configurator.
 7.  Add URL "Notepad++ Home", "Notepad++ Project Page", "Online help" and "Forum" into menu.
 
-### [4.1.1](http://download.notepad-plus-plus.org/repository/4.x/4.1.1/)
+### [4.1.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v4.x)
 2007-05-13
 
 v4.1.1 fixed bugs and added features (from v4.1) :
@@ -3507,7 +3507,7 @@ v4.1.1 fixed bugs and added features (from v4.1) :
 6.  Fix Close button misplaced problem in Find dialog.
 7.  Change the plugin behaviour : different users can have different sets of plugins, besides the basic set. Notepad++ will load the plugins from %APPDATA%\Notepad++\plugins\ directory, in the case of absence of "doLocalConf.xml".
 
-### [4.1](http://download.notepad-plus-plus.org/repository/4.x/4.1/)
+### [4.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v4.x)
 2007-05-01
 
 v4.1 fixed bugs and added features (from v4.0.2) :
@@ -3528,7 +3528,7 @@ v4.1 fixed bugs and added features (from v4.0.2) :
 9.  Enhance the backup feature : in verbose mode, the file will be backed up in .\nppBackup directory.
 10. Update Scintilla component to v1.73
 
-### [4.0.2](http://download.notepad-plus-plus.org/repository/4.x/4.0.2/)
+### [4.0.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v4.x)
 2007-02-12
 
 v4.0.2 fixed bugs (from v4.0.1) :
@@ -3538,7 +3538,7 @@ v4.0.2 fixed bugs (from v4.0.1) :
 3.  Fix the crash issue while pressing close button in Windows dialog (menu "Window->windows...").
 4.  Fix the bug that the docked dialog can not be resized by dragging splitter under w98.
 
-### [4.0.1](http://download.notepad-plus-plus.org/repository/4.x/4.0.1/)
+### [4.0.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v4.x)
 2007-02-04
 
 v4.0.1 fixed bugs (from v4.0) :
@@ -3563,7 +3563,7 @@ Explorer Plugin 1.01 :
 HexEditor Plugin 0.6 :
 - Fix display problems and the extension recognition bug.
 
-### [4.0](http://download.notepad-plus-plus.org/repository/4.x/4.0/)
+### [4.0](https://github.com/notepad-plus-plus/old-releases/releases/tag/v4.x)
 2007-01-27
 
 v4.0 new features and fixed bugs (from v3.9) :

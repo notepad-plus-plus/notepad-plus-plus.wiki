@@ -11,9 +11,9 @@ Links to particular leading versions:
 - [1.x](Changes-v1-v3#1x)
 
 
-## [3.x](http://download.notepad-plus-plus.org/repository/3.x/)
+## [3.x](https://github.com/notepad-plus-plus/old-releases/releases/tag/v3.x)
 
-### [3.9](http://download.notepad-plus-plus.org/repository/3.x/3.9/)
+### [3.9](https://github.com/notepad-plus-plus/old-releases/releases/tag/v3.x)
 2006-10-03
 
 02:32 25/09/2006
@@ -33,7 +33,7 @@ v3.9 new features and fixed bugs (from v3.8) :
 11. Add Ada, Caml, AutoIt, KixTart, Matlab, Verilog language support.
 12. Add TeX folding support.
 
-### [3.8](http://download.notepad-plus-plus.org/repository/3.x/3.8/)
+### [3.8](https://github.com/notepad-plus-plus/old-releases/releases/tag/v3.x)
 2006-07-23
 
 14:18 23/07/2006
@@ -51,7 +51,7 @@ v3.8 new features and fixed bugs (from v3.7) :
 9.  Add Block comment/uncomment and Stream comment feature for User define language.
 10. Fix Macro recording bug : paste command is recorded 2 times.
 
-### [3.7](http://download.notepad-plus-plus.org/repository/3.x/3.7/)
+### [3.7](https://github.com/notepad-plus-plus/old-releases/releases/tag/v3.x)
 2006-06-17
 
 v3.7 new features and fixed bugs (from v3.6) :
@@ -65,7 +65,7 @@ v3.7 new features and fixed bugs (from v3.6) :
 7.  Add CURRENT_WORD and NPP_DIRECTORY in environment variables.
 8.  Fix the bug for New document setting.
 
-### [3.6](http://download.notepad-plus-plus.org/repository/3.x/3.6/)
+### [3.6](https://github.com/notepad-plus-plus/old-releases/releases/tag/v3.x)
 2006-05-13
 
 v3.6 new features and fixed bugs (from v3.5) :
@@ -78,7 +78,7 @@ v3.6 new features and fixed bugs (from v3.5) :
 6.  Make printing parameters customizable : colour, marges, headers and footers.
 7.  Fix the search with match case bug for non latin-1.
 
-### [3.5](http://download.notepad-plus-plus.org/repository/3.x/3.5/)
+### [3.5](https://github.com/notepad-plus-plus/old-releases/releases/tag/v3.x)
 2006-03-02
 
 v3.5 new features and fixed bugs (from v3.4) :
@@ -91,7 +91,7 @@ v3.5 new features and fixed bugs (from v3.4) :
 6.  Add the "incremental search" feature.
 7.  New toolbar feel & look (For the standard icons).
 
-### [3.4](http://download.notepad-plus-plus.org/repository/3.x/3.4/)
+### [3.4](https://github.com/notepad-plus-plus/old-releases/releases/tag/v3.x)
 2005-12-29
 
 v3.4 new features and fixed bugs (from v3.3) :
@@ -105,7 +105,7 @@ v3.4 new features and fixed bugs (from v3.3) :
 7.  Enhance HOME/END key in Wrap text mode.
 8.  Add Always on top feature.
 
-### [3.3](http://download.notepad-plus-plus.org/repository/3.x/3.3/)
+### [3.3](https://github.com/notepad-plus-plus/old-releases/releases/tag/v3.x)
 2005-11-14
 
 v3.3 new features and fixed bugs (from v3.2) :
@@ -121,7 +121,7 @@ v3.3 new features and fixed bugs (from v3.2) :
 9.  Add customizable styles for line number margin and fold margin.
 10. The shortcut (hot key) assignment for plugin command is supported.
 
-### [3.2](http://download.notepad-plus-plus.org/repository/3.x/3.2/)
+### [3.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v3.x)
 2005-09-03
 
 v3.2 new features and fixed bugs (from v3.1) :
@@ -138,7 +138,7 @@ v3.2 new features and fixed bugs (from v3.1) :
 10. Fix the bug that open multi-instance of Notepad++ while opening several files at the first launch.
 11. The extensions of User Defined Languages can override the ones of supported languages now.
 
-### [3.1](http://download.notepad-plus-plus.org/repository/3.x/3.1/)
+### [3.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v3.x)
 2005-07-17
 
 v3.1 new features and corrected bugs (from v3.0) :
@@ -158,7 +158,7 @@ v3.1 new features and corrected bugs (from v3.0) :
 13. Fix the bug that notepad++ open a file twice because of sensitive case distinction for the file path.
 14. Fix the bug for "Find in all opened document" crash problem under some systems.
 
-### [3.0](http://download.notepad-plus-plus.org/repository/3.x/3.0/)
+### [3.0](https://github.com/notepad-plus-plus/old-releases/releases/tag/v3.x)
 2005-06-02
 
 v3.0 new features and corrected bugs (from v2.9) :
@@ -179,10 +179,10 @@ v3.0 new features and corrected bugs (from v2.9) :
 14. Add shortcuts Alt+0 and Alt+Shift+0 for respectively "Fold all" and "Unfold all".
 
 
-## [2.x](http://download.notepad-plus-plus.org/repository/2.x/)
+## [2.x](https://github.com/notepad-plus-plus/old-releases/releases/tag/v2.x)
 
 
-### [2.9](http://download.notepad-plus-plus.org/repository/2.x/2.9/)
+### [2.9](https://github.com/notepad-plus-plus/old-releases/releases/tag/v2.x)
 2005-04-02
 
 v2.9 new features and corrected bugs (from v2.8) :
@@ -198,7 +198,7 @@ v2.9 new features and corrected bugs (from v2.8) :
 9.  fix a minor bug of restoring window position and size from previous session.
 10. Add a "clear" button to clear all marks in Find Dialog.
 
-### [2.8](http://download.notepad-plus-plus.org/repository/2.x/2.8/)
+### [2.8](https://github.com/notepad-plus-plus/old-releases/releases/tag/v2.x)
 2005-02-26
 
 v2.8 new features and corrected bugs (from v2.7) :
@@ -208,7 +208,7 @@ v2.8 new features and corrected bugs (from v2.7) :
 3.  The feature to minimize to system tray is added.
 4.  Block Comment features are added
 
-### [2.7](http://download.notepad-plus-plus.org/repository/2.x/2.7/)
+### [2.7](https://github.com/notepad-plus-plus/old-releases/releases/tag/v2.x)
 2005-01-26
 
 v2.7 new features and corrected bugs (from v2.6) :
@@ -229,7 +229,7 @@ v2.7 new features and corrected bugs (from v2.6) :
 14. Checking of Recent file list at launch time is able to disable now.
 15. The crash because of column mode selection is corrected.
 
-### [2.6](http://download.notepad-plus-plus.org/repository/2.x/2.6/)
+### [2.6](https://github.com/notepad-plus-plus/old-releases/releases/tag/v2.x)
 2004-11-29
 
 v2.6 new features and corrected bugs (from v2.5) :
@@ -252,7 +252,7 @@ v2.6 new features and corrected bugs (from v2.5) :
 16. A fixed bug : Replace all.
 17. Add the UI limit of language name for User Define Language Panel.
 
-### 2.5
+### [2.5](https://github.com/notepad-plus-plus/old-releases/releases/tag/v2.x)
 2004-11-02
 
 v2.5 new features and corrected bugs (from v2.4) :
@@ -274,7 +274,7 @@ v2.5 new features and corrected bugs (from v2.4) :
 15. Add the Display as UTF-8 menu entry.
 16. Correct an UTF-8 document display bug under Chinese/Korean/Japanese Windows.
 
-### [2.4](http://download.notepad-plus-plus.org/repository/2.x/2.4/)
+### [2.4](https://github.com/notepad-plus-plus/old-releases/releases/tag/v2.x)
 2004-09-26
 
 v2.4 new features and corrected bugs (from v2.3) :
@@ -289,7 +289,7 @@ v2.4 new features and corrected bugs (from v2.3) :
 8.  Add the feature to change the toolbar icons.
 9.  Add the Unicode encoding feature.
 
-### [2.3](http://download.notepad-plus-plus.org/repository/2.x/2.3/)
+### [2.3](https://github.com/notepad-plus-plus/old-releases/releases/tag/v2.x)
 2004-08-02
 
 v2.3 new features and corrected bugs (from v2.2) :
@@ -306,7 +306,7 @@ v2.3 new features and corrected bugs (from v2.2) :
 10.Add the ability to replace "the default source viewer"  for the iexplorer (optional in the installer)
 11. An auto-completion bug is corrected.
 
-### [2.2](http://download.notepad-plus-plus.org/repository/2.x/2.2/)
+### [2.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v2.x)
 2004-07-08
 
 v2.2 new features and corrected bugs (from v2.1) :
@@ -322,7 +322,7 @@ v2.2 new features and corrected bugs (from v2.1) :
 9.  Correct a minor bug for the Splitter window (no more context menu for the fix splitter).
 10. Add css.api file and some CSS keywords (Thanks to Caroline Guénette).
 
-### [2.1](http://download.notepad-plus-plus.org/repository/2.x/2.1/)
+### [2.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v2.x)
 2004-05-10
 
 v2.1 new features and corrected bugs (from v2.0) :
@@ -334,7 +334,7 @@ v2.1 new features and corrected bugs (from v2.0) :
 5.  Add Toggle fold all feature.
 6.  Fix the current line highlighting toggle display bug
 
-### [2.0](http://download.notepad-plus-plus.org/repository/2.x/2.0/)
+### [2.0](https://github.com/notepad-plus-plus/old-releases/releases/tag/v2.x)
 2004-04-22
 
 v2.0 new features and corrected bugs (from v1.9) :
@@ -351,9 +351,9 @@ v2.0 new features and corrected bugs (from v1.9) :
 10. The focus is always on edit control when Find Dialog appears..
 
 
-## [1.x](http://download.notepad-plus-plus.org/repository/1.x/)
+## [1.x](https://github.com/notepad-plus-plus/old-releases/releases/tag/v1.x)
 
-### [1.9](http://download.notepad-plus-plus.org/repository/1.x/1.9/)
+### [1.9](https://github.com/notepad-plus-plus/old-releases/releases/tag/v1.x)
 2004-04-07
 
 v1.9 new features and corrected bugs (from v1.8) :
@@ -364,7 +364,7 @@ v1.9 new features and corrected bugs (from v1.8) :
 4. Support now Unix and Mac format (before v 1.9 Notepad++ supported only read mode). The user can also convert his doc to the 2 other formats (Unix -> Mac / Dos, Dos -> Unix / Mac and Mac -> Dos / Unix).
 5. Launch problem under NT 4 is corrected
 
-### [1.8](http://download.notepad-plus-plus.org/repository/1.x/1.8/)
+### [1.8](https://github.com/notepad-plus-plus/old-releases/releases/tag/v1.x)
 2004-03-27
 
 v1.8 new features (from v1.7) :
@@ -374,7 +374,7 @@ v1.8 new features (from v1.7) :
 3. Objective-C is supported.
 4. Installer is added
 
-### [1.7](http://download.notepad-plus-plus.org/repository/1.x/1.7/)
+### [1.7](https://github.com/notepad-plus-plus/old-releases/releases/tag/v1.x)
 2004-03-07
 
 v1.7 new features and fixed bugs (from v1.6) :
@@ -383,7 +383,7 @@ v1.7 new features and fixed bugs (from v1.6) :
 2. Improve the asp language support
 3. Style Configurator is added. From now on Notepad++ is configurable completely!!!
 
-### [1.6](http://download.notepad-plus-plus.org/repository/1.x/1.6/)
+### [1.6](https://github.com/notepad-plus-plus/old-releases/releases/tag/v1.x)
 2004-02-11
 
 v1.6 new features and fixed bugs (from v1.5) :
@@ -397,7 +397,7 @@ v1.6 new features and fixed bugs (from v1.5) :
     b. display the insertion mode INS|OVR -  simple click on this zone will switch the alternative insertion mode (The same effect of key stroke Insert)
 6. Fixed bug : The focus wasn't restored after switching back to Notepad++.
 
-### [1.5](http://download.notepad-plus-plus.org/repository/1.x/1.5/)
+### [1.5](https://github.com/notepad-plus-plus/old-releases/releases/tag/v1.x)
 2004-01-18
 
 v1.5 new features and fixed bugs (from v1.4) :
@@ -409,7 +409,7 @@ v1.5 new features and fixed bugs (from v1.4) :
 5. fixed bug again : the Find text dialog didn't memorize the searched words.
 6. Syntax Highlighting of asp file is added.
 
-### [1.4](http://download.notepad-plus-plus.org/repository/1.x/1.4/)
+### [1.4](https://github.com/notepad-plus-plus/old-releases/releases/tag/v1.x)
 2004-01-11
 
 v1.4 change log (from v1.3) :
@@ -421,7 +421,7 @@ v1.4 change log (from v1.3) :
 5. Multi-user configuration system is done. From now on the personal GUI configuration and history are saved in the user directory. Also it's no more need to modify the user configuration file manually, Notepad++ memorizes automatically the current GUI configuration for the next session.
 6. An "pseudo" bug of find string is corrected. This "pseudo bug" is that if the user try to find a whatever string just after opening a file (without placing the caret), he will find nothing because the caret is at the end of file. The remedy is Notepad++ puts the caret at the beginning of the opened document.
 
-### [1.3](http://download.notepad-plus-plus.org/repository/1.x/1.3/)
+### [1.3](https://github.com/notepad-plus-plus/old-releases/releases/tag/v1.x)
 2004-01-03
 
 Notepad++ v1.3
@@ -433,7 +433,7 @@ from v1.2 :
 3. add doxygen syntax highlighting.
 4. add the new functionality of History (the list of the opened document)
 
-### [1.2](http://download.notepad-plus-plus.org/repository/1.x/1.2/)
+### [1.2](https://github.com/notepad-plus-plus/old-releases/releases/tag/v1.x)
 2003-12-27
 
 corrected bugs & new feature :
@@ -446,7 +446,7 @@ corrected bugs & new feature :
 6. Add new menu entry to support traditional Chinese codepage,
    so from now on N++ works under the Chinese windows system.
 
-### [1.1](http://download.notepad-plus-plus.org/repository/1.x/1.1/)
+### [1.1](https://github.com/notepad-plus-plus/old-releases/releases/tag/v1.x)
 2003-12-16
 
 Notepad++ v1.1 enhancements and bug-fixes (from v1.0 Bis) :
@@ -461,7 +461,7 @@ Notepad++ v1.0 Bis enhancements and bug-fixes (from v1.0) :
 1. A miniature bug for tool-bar display is corrected.
 2. Add 2 menu entries for the existing functions go to another view and clone to another view, and remove one invalid menu entry.
 
-### [1.0](http://download.notepad-plus-plus.org/repository/1.x/1.0/)
+### [1.0](https://github.com/notepad-plus-plus/old-releases/releases/tag/v1.x)
 2003-12-10
 
 Notepad++ v1.0 enhancements and bug-fixes (from v1.0 Beta) :

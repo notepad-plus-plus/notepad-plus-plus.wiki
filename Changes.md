@@ -11,9 +11,9 @@ Links to particular leading versions:
 - [1.x](Changes-v1-v3#1x)
 
 
-## [8.x](http://download.notepad-plus-plus.org/repository/8.x/)
+## [8.x](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/)
 
-### [8.9.4](http://download.notepad-plus-plus.org/repository/8.x/8.9.4/)
+### [8.9.4](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.9.4/)
 
 2026-04-26
 
@@ -56,12 +56,12 @@ Updater (Installer only):
 
 * WinGUp (for Notepad++) v5.4.1
 
-### [8.9.3](http://download.notepad-plus-plus.org/repository/8.x/8.9.3/)
+### [8.9.3](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.9.3/)
 
 2026-03-24
 
 **Notepad++ v8.9.3 regression fixes, bug-fixes & new improvements:**
- 
+
  1. Regression fix: a crash in User Defined Language. (Fix [#17520](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17520))
  2. Regression fix: installing (or removing) plugin re-opens Notepad++ with permanent admin privilege (Fix [#17540](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17540))
  3. Regression-fix: wrongly added parenthesis for some multi-bytes characters. (Fix [#17521](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17521), [#17802](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17802))
@@ -100,7 +100,7 @@ Updater (Installer only):
 * WinGUp (for Notepad++) v5.4.1
 
 
-### [8.9.2](http://download.notepad-plus-plus.org/repository/8.x/8.9.2/)
+### [8.9.2](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.9.2/)
 
 2026-02-16
 
@@ -129,7 +129,7 @@ Updater (Installer only):
 * WinGUp (for Notepad++) v5.3.9
 
 
-### [8.9.1](http://download.notepad-plus-plus.org/repository/8.x/8.9.1/)
+### [8.9.1](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.9.1/)
 
 2026-01-26
 
@@ -167,7 +167,7 @@ Updater (Installer only):
 * WinGUp (for Notepad++) v5.3.9
 
 
-### [8.9](http://download.notepad-plus-plus.org/repository/8.x/8.9/)
+### [8.9](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.9/)
 
 2025-12-27
 
@@ -199,7 +199,7 @@ Updater (Installer only):
 
 * WinGUp (for Notepad++) v5.3.9
 
-### [8.8.9](http://download.notepad-plus-plus.org/repository/8.x/8.8.9/)
+### [8.8.9](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.8.9/)
 
 2025-12-09
 
@@ -238,7 +238,7 @@ Updater (Installer only):
 * WinGUp (for Notepad++) v5.3.8
 
 
-### [8.8.8](http://download.notepad-plus-plus.org/repository/8.x/8.8.8/)
+### [8.8.8](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.8.8/)
 
 2025-11-08
 
@@ -271,7 +271,7 @@ Updater (Installer only):
 * WinGUp (for Notepad++) v5.3.7
 
 
-### [8.8.7](http://download.notepad-plus-plus.org/repository/8.x/8.8.7/)
+### [8.8.7](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.8.7/)
 
 2025-10-20
 
@@ -297,7 +297,7 @@ Updater (Installer only):
 * WinGUp (for Notepad++) v5.3.5
 
 
-### [8.8.6](http://download.notepad-plus-plus.org/repository/8.x/8.8.6/)
+### [8.8.6](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.8.6/)
 2025-10-07
 
 **Notepad++ release 8.8.6 virus scanner issue? Please check the following link:**
@@ -340,7 +340,7 @@ Updater (Installer only):
 * WinGUp (for Notepad++) v5.3.4
 
 
-### [8.8.5](http://download.notepad-plus-plus.org/repository/8.x/8.8.5/)
+### [8.8.5](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.8.5/)
 2025-08-13
 
 **Notepad++ release 8.8.5 virus scanner issue? Please check the following link:**
@@ -366,7 +366,7 @@ Updater (Installer only):
 
 * WinGUp (for Notepad++) v5.3.3
 
-### [8.8.4](http://download.notepad-plus-plus.org/repository/8.x/8.8.4/)
+### [8.8.4](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.8.4/)
 2025-08-12
 
 **Notepad++ release 8.8.4 virus scanner issue? Please check the following link:**
@@ -402,7 +402,7 @@ Updater (Installer only):
 * WinGUp (for Notepad++) v5.3.3
 
 
-### [8.8.3](http://download.notepad-plus-plus.org/repository/8.x/8.8.3/)
+### [8.8.3](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.8.3/)
 2025-07-09
 
 **Notepad++ release 8.8.3 virus scanner issue? Please check the following link:**
@@ -431,7 +431,7 @@ Updater (Installer only):
 * WinGUp (for Notepad++) v5.3.3
 
 
-### [8.8.2](http://download.notepad-plus-plus.org/repository/8.x/8.8.2/)
+### [8.8.2](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.8.2/)
 2025-06-30
 
 **Important Information**: Please see the notice at https://notepad-plus-plus.org/news/v882-fix-security-issue/ regarding the signing of the installer and virus/malware scanner false positives; more details can be found https://notepad-plus-plus.org/news/8.8.2-available-in-1-week-without-certificate/
@@ -479,7 +479,7 @@ Updater (Installer only):
 * WinGUp (for Notepad++) v5.3.3
 
 
-### [8.8.1](http://download.notepad-plus-plus.org/repository/8.x/8.8.1/)
+### [8.8.1](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.8.1/)
 2025-05-04
 
 **Notepad++ v8.8.1 regression-fixes, bug-fixes & new features:**
@@ -512,7 +512,7 @@ Updater (Installer only):
 
 * WinGUp (for Notepad++) v5.3.2
 
-### [8.8](http://download.notepad-plus-plus.org/repository/8.x/8.8/)
+### [8.8](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.8/)
 2025-04-28
 
 
@@ -556,7 +556,7 @@ Updater (Installer only):
 * WinGUp (for Notepad++) v5.3.1
 
 
-### [8.7.9](http://download.notepad-plus-plus.org/repository/8.x/8.7.9/)
+### [8.7.9](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.7.9/)
 2025-04-02
 
 **Notepad++ release 8.7.9 regression-fixes, bug-fixes & improvements:**
@@ -601,7 +601,7 @@ Updater (Installer only):
 * WinGUp (for Notepad++) v5.3.1
 
 
-### [8.7.8](http://download.notepad-plus-plus.org/repository/8.x/8.7.8/)
+### [8.7.8](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.7.8/)
 2025-03-07
 
 Notepad++ v8.7.8 regression-fixes, bug-fixes & enhancements:
@@ -638,7 +638,7 @@ Updater (Installer only):
 * WinGUp (for Notepad++) v5.3.1
 
 
-### [8.7.7](http://download.notepad-plus-plus.org/repository/8.x/8.7.7/)
+### [8.7.7](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.7.7/)
 2025-02-07
 
 Notepad++ v8.7.7 regression-fix from v8.7.6:
@@ -662,7 +662,7 @@ Updater (Installer only):
 * WinGUp (for Notepad++) v5.3.1
 
 
-### [8.7.6](http://download.notepad-plus-plus.org/repository/8.x/8.7.6/)
+### [8.7.6](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.7.6/)
 2025-01-27
 
 
@@ -700,7 +700,7 @@ Updater (Installer only):
 
 
 
-### [8.7.5](http://download.notepad-plus-plus.org/repository/8.x/8.7.5/)
+### [8.7.5](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.7.5/)
 2024-12-24
 
 
@@ -736,7 +736,7 @@ Updater (Installer only):
 
 * WinGUp (for Notepad++) v5.3.1
 
-### [8.7.4](http://download.notepad-plus-plus.org/repository/8.x/8.7.4/)
+### [8.7.4](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.7.4/)
 2024-12-04
 
 Notepad++ v8.7.4 regression-fix & bug-fixes:
@@ -760,7 +760,7 @@ Updater (Installer only):
 * WinGUp (for Notepad++) v5.3.1
 
 
-### [8.7.3](http://download.notepad-plus-plus.org/repository/8.x/8.7.3/)
+### [8.7.3](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.7.3/)
 2024-11-31
 
 Notepad++ v8.7.3 bug-fixes & new features :
@@ -788,7 +788,7 @@ Updater (Installer only):
 * WinGUp (for Notepad++) v5.3.1
 
 
-### [8.7.2](http://download.notepad-plus-plus.org/repository/8.x/8.7.2/)
+### [8.7.2](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.7.2/)
 2024-11-27
 
 **Notepad++ release 8.7.2 change log:**
@@ -815,7 +815,7 @@ Updater (Installer only):
 
 * WinGUp (for Notepad++) v5.3.1
 
-### [8.7.1](http://download.notepad-plus-plus.org/repository/8.x/8.7.1/)
+### [8.7.1](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.7.1/)
 2024-11-04
 
 Notepad++ v8.7.1 bug-fixes & new enhancements
@@ -849,7 +849,7 @@ Updater (Installer only):
 * WinGUp (for Notepad++) v5.3.1
 
 
-### [8.7](http://download.notepad-plus-plus.org/repository/8.x/8.7/)
+### [8.7](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.7/)
 2024-09-07
 
 Notepad++ v8.7 bug fixes & new enhancements:
@@ -897,7 +897,7 @@ Updater (Installer only):
 * WinGUp (for Notepad++) v5.3
 
 
-### [8.6.9](http://download.notepad-plus-plus.org/repository/8.x/8.6.9/)
+### [8.6.9](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.6.9/)
 2024-07-14
 
 Notepad++ v8.6.9 bug-fixes & new enhancements:
@@ -943,7 +943,7 @@ Updater (Installer only):
 
 * WinGUp (for Notepad++) v5.3
 
-### [8.6.8](http://download.notepad-plus-plus.org/repository/8.x/8.6.8/)
+### [8.6.8](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.6.8/)
 2024-06-04
 
 Notepad++ v8.6.8 bug-fixes & new enhancements:
@@ -974,7 +974,7 @@ Updater (Installer only):
 
 * WinGUp (for Notepad++) v5.2.9
 
-### [8.6.7](http://download.notepad-plus-plus.org/repository/8.x/8.6.7/)
+### [8.6.7](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.6.7/)
 2024-05-13
 
 Notepad++ v8.6.7  bug-fixes & new enhancements:
@@ -999,7 +999,7 @@ Updater (Installer only):
 
 * WinGUp (for Notepad++) v5.2.8
 
-### [8.6.6](http://download.notepad-plus-plus.org/repository/8.x/8.6.6/)
+### [8.6.6](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.6.6/)
 2024-05-10
 
 Notepad++ v8.6.6  bug-fixes & new enhancements:
@@ -1039,7 +1039,7 @@ Updater (Installer only):
 
 * WinGUp (for Notepad++) v5.2.8
 
-### [8.6.5](http://download.notepad-plus-plus.org/repository/8.x/8.6.5/)
+### [8.6.5](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.6.5/)
 2024-03-30
 
 Notepad++ v8.6.5 bug-fixes & new enhancements:
@@ -1077,7 +1077,7 @@ Updater (Installer only):
 
 * WinGUp (for Notepad++) v5.2.8
 
-### [8.6.4](http://download.notepad-plus-plus.org/repository/8.x/8.6.4/)
+### [8.6.4](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.6.4/)
 2024-02-20
 
 Notepad++ v8.6.4 regression-fix:
@@ -1097,7 +1097,7 @@ Updater (Installer only):
 
 * WinGUp (for Notepad++) v5.2.8
 
-### [8.6.3](http://download.notepad-plus-plus.org/repository/8.x/unstableVersions/8.6.3/) (unstable)
+### [8.6.3](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.6.3/) (unstable)
 2024-02-18
 
 Notepad++ v8.6.3 bug-fixes & new enhancements:
@@ -1126,7 +1126,7 @@ Updater (Installer only):
 
 * WinGUp (for Notepad++) v5.2.8
 
-### [8.6.2](http://download.notepad-plus-plus.org/repository/8.x/8.6.2/)
+### [8.6.2](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.6.2/)
 2024-01-14
 
 Notepad++ v8.6.2 fixed regressions:
@@ -1149,7 +1149,7 @@ Updater (Installer only):
 
 * WinGUp (for Notepad++) v5.2.7
 
-### [8.6.1](http://download.notepad-plus-plus.org/repository/8.x/8.6.1/)
+### [8.6.1](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.6.1/)
 2024-01-05
 
 Notepad++ v8.6.1 new features & bug-fixes:
@@ -1188,7 +1188,7 @@ Updater (Installer only):
 
 * WinGUp (for Notepad++) v5.2.7
 
-### [8.6](http://download.notepad-plus-plus.org/repository/8.x/8.6/)
+### [8.6](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.6/)
 2023-11-23
 
 Notepad++ v8.6 new features & bug-fixes:
@@ -1227,7 +1227,7 @@ Updater (Installer only):
 
 * WinGUp (for Notepad++) v5.2.7
 
-### [8.5.8](http://download.notepad-plus-plus.org/repository/8.x/8.5.8/)
+### [8.5.8](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.5.8/)
 2023-10-17
 
 Notepad++ v8.5.8 bug-fixes and new features:
@@ -1263,7 +1263,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.6
 
-### [8.5.7](http://download.notepad-plus-plus.org/repository/8.x/8.5.7/)
+### [8.5.7](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.5.7/)
 2023-09-07
 
 Notepad++ v8.5.7 bug-fixes and new features:
@@ -1292,7 +1292,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.6
 
-### [8.5.6](http://download.notepad-plus-plus.org/repository/8.x/8.5.6/)
+### [8.5.6](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.5.6/)
 2023-08-15
 
 Notepad++ v8.5.6 bug-fixes and new features:
@@ -1315,7 +1315,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.6
 
-### [8.5.5](http://download.notepad-plus-plus.org/repository/8.x/unstableVersions/8.5.5/) (unstable)
+### [8.5.5](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.5.5/) (unstable)
 2023-08-09
 
 Notepad++ v8.5.5 bug-fixes and new features:
@@ -1353,7 +1353,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.5
 
-### [8.5.4](http://download.notepad-plus-plus.org/repository/8.x/8.5.4/)
+### [8.5.4](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.5.4/)
 2023-06-18
 
 Notepad++ v8.5.4 bug-fixes and new features:
@@ -1388,7 +1388,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.5
 
-### [8.5.3](http://download.notepad-plus-plus.org/repository/8.x/8.5.3/)
+### [8.5.3](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.5.3/)
 2023-05-15
 
 Notepad++ v8.5.3 bug-fixes and new features:
@@ -1422,7 +1422,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.5
 
-### [8.5.2](http://download.notepad-plus-plus.org/repository/8.x/8.5.2/)
+### [8.5.2](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.5.2/)
 2023-04-06
 
 Notepad++ v8.5.2 bug-fixes and new features:
@@ -1454,7 +1454,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.5
 
-### [8.5.1](http://download.notepad-plus-plus.org/repository/8.x/8.5.1/)
+### [8.5.1](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.5.1/)
 2023-03-24
 
 Notepad++ v8.5.1 bug-fixes and new features:
@@ -1482,7 +1482,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.5
 
-### [8.5](http://download.notepad-plus-plus.org/repository/8.x/8.5/)
+### [8.5](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.5/)
 2023-03-06
 
 Notepad++ v8.5 bug-fixes and new features:
@@ -1525,7 +1525,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.5
 
-### [8.4.9](http://download.notepad-plus-plus.org/repository/8.x/8.4.9/)
+### [8.4.9](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.4.9/)
 2023-01-31
 
 Notepad++ v8.4.9 bug-fixes and new features:
@@ -1561,7 +1561,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.4
 
-### [8.4.8](http://download.notepad-plus-plus.org/repository/8.x/8.4.8/)
+### [8.4.8](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.4.8/)
 2022-12-25
 
 Notepad++ v8.4.8 bug-fixes and new features:
@@ -1604,7 +1604,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.4
 
-### [8.4.7](http://download.notepad-plus-plus.org/repository/8.x/8.4.7/)
+### [8.4.7](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.4.7/)
 2022-11-08
 
 Notepad++ v8.4.7 bug/regression-fixes and new features:
@@ -1639,7 +1639,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.4
 
-### [8.4.6](http://download.notepad-plus-plus.org/repository/8.x/8.4.6/)
+### [8.4.6](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.4.6/)
 2022-09-29
 
 Notepad++ v8.4.6 bug/regression-fixes and new features:
@@ -1670,7 +1670,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.4
 
-### [8.4.5](http://download.notepad-plus-plus.org/repository/8.x/8.4.5/)
+### [8.4.5](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.4.5/)
 2022-09-07
 
 Notepad++ v8.4.5 crash fixes, bug-fixes & new enhancement:
@@ -1703,7 +1703,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.3
 
-### [8.4.4](http://download.notepad-plus-plus.org/repository/8.x/8.4.4/)
+### [8.4.4](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.4.4/)
 2022-07-15
 
 Notepad++ v8.4.4 crash/regression-fixes and new enhancement:
@@ -1724,7 +1724,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.3
 
-### [8.4.3](http://download.notepad-plus-plus.org/repository/8.x/8.4.3/)
+### [8.4.3](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.4.3/)
 2022-07-08
 
 Notepad++ v8.4.3 crash/regression-fixes, bug-fixes & new enhancement:
@@ -1758,7 +1758,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.3
 
-### [8.4.2](http://download.notepad-plus-plus.org/repository/8.x/8.4.2/)
+### [8.4.2](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.4.2/)
 2022-06-03
 
 Notepad++ v8.4.2 crash-fixes, bug-fixes & new enhancement:
@@ -1787,7 +1787,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.3
 
-### [8.4.1](http://download.notepad-plus-plus.org/repository/8.x/8.4.1/)
+### [8.4.1](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.4.1/)
 2022-05-11
 
 Notepad++ v8.4.1 regression-fixes, bug-fixes & new enhancement:
@@ -1819,7 +1819,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.3
 
-### [8.4](http://download.notepad-plus-plus.org/repository/8.x/8.4/)
+### [8.4](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.4/)
 2022-04-26
 
 Notepad++ v8.4 new feature and bug-fixes:
@@ -1855,7 +1855,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.3
 
-### [8.3.3](http://download.notepad-plus-plus.org/repository/8.x/8.3.3/)
+### [8.3.3](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.3.3/)
 2022-03-15
 
 Notepad++ v8.3.3 regression-fix, bug-fixes and new enhancements:
@@ -1885,7 +1885,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.3
 
-### [8.3.2](http://download.notepad-plus-plus.org/repository/8.x/unstableVersions//8.3.2/) (unstable)
+### [8.3.2](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.3.2/) (unstable)
 2022-02-27
 
 Due to a critical regressions found in 8.3.2 release, please download [v8.3.3](https://github.com/notepad-plus-plus/notepad-plus-plus/wiki/Changes#833) in which the critical issues have been fixed.
@@ -1918,7 +1918,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.2
 
-### [8.3.1](http://download.notepad-plus-plus.org/repository/8.x/8.3.1/)
+### [8.3.1](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.3.1/)
 2022-02-15
 
 Notepad++ v8.3.1 regression-fixes, bug-fixes and enhancement:
@@ -1947,7 +1947,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.2
 
-### [8.3](http://download.notepad-plus-plus.org/repository/8.x/unstableVersions//8.3/) (unstable)
+### [8.3](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.3/) (unstable)
 2022-02-03
 
 Due to several critical regressions found in 8.3 release, please download [v8.3.1](https://github.com/notepad-plus-plus/notepad-plus-plus/wiki/Changes#831) in which these critical issues have been fixed.
@@ -1973,7 +1973,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.2
 
-### [8.2.1](http://download.notepad-plus-plus.org/repository/8.x/8.2.1/)
+### [8.2.1](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.2.1/)
 2022-01-24
 
 Notepad++ v8.2.1 new features and bug-fixes:
@@ -2002,7 +2002,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.2
 
-### [8.2](http://download.notepad-plus-plus.org/repository/8.x/8.2/)
+### [8.2](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.2/)
 2022-01-01
 
 Notepad++ v8.2 new features and bug-fixes:
@@ -2032,7 +2032,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.2
 
-### [8.1.9.3](http://download.notepad-plus-plus.org/repository/8.x/8.1.9.3/)
+### [8.1.9.3](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.1.9.3/)
 2021-12-08
 
 Notepad++ v8.1.9.3 bug-fixes and enhancement:
@@ -2056,7 +2056,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.2
 
-### [8.1.9.2](http://download.notepad-plus-plus.org/repository/8.x/8.1.9.2/)
+### [8.1.9.2](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.1.9.2/)
 2021-11-21
 
 Notepad++ v8.1.9.2 bug-fixes:
@@ -2081,7 +2081,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.2
 
-### [8.1.9.1](http://download.notepad-plus-plus.org/repository/8.x/unstableVersions/8.1.9.1/) (unstable)
+### [8.1.9.1](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.1.9.1/) (unstable)
 2021-11-13
 
 Due to a critical regression found in 8.1.9.1 release, please download [v8.1.9.2](https://github.com/notepad-plus-plus/notepad-plus-plus/wiki/Changes#8192) in which this critical issue has been fixed.
@@ -2108,7 +2108,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.2
 
-### [8.1.9](http://download.notepad-plus-plus.org/repository/8.x/unstableVersions/8.1.9/) (unstable)
+### [8.1.9](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.1.9/) (unstable)
 2021-10-22
 
 Due to a critical regressions found in 8.1.9 release, please download [v8.1.9.2](https://github.com/notepad-plus-plus/notepad-plus-plus/wiki/Changes#8192) in which the critical issues have been fixed.
@@ -2131,7 +2131,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.1
 
-### [8.1.8](http://download.notepad-plus-plus.org/repository/8.x/unstableVersions/8.1.8/) (unstable)
+### [8.1.8](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.1.8/) (unstable)
 2021-10-19
 
 Due to a critical regression found in 8.1.8 release, please download [v8.1.9.2](https://github.com/notepad-plus-plus/notepad-plus-plus/wiki/Changes#8192) in which this critical issue has been fixed.
@@ -2154,7 +2154,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.1
 
-### [8.1.7](http://download.notepad-plus-plus.org/repository/8.x/unstableVersions/8.1.7/) (unstable)
+### [8.1.7](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.1.7/) (unstable)
 2021-10-15
 
 Due to a critical regression found in 8.1.7 release, please download [v8.1.9.2](https://github.com/notepad-plus-plus/notepad-plus-plus/wiki/Changes#8192) in which this critical issue has been fixed.
@@ -2181,7 +2181,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.1
 
-### [8.1.6](http://download.notepad-plus-plus.org/repository/8.x/unstableVersions/8.1.6/) (unstable)
+### [8.1.6](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.1.6/) (unstable)
 2021-10-13
 
 Due to the empty file not being saved regression found in v8.1.6, please download [v8.1.9.2](https://github.com/notepad-plus-plus/notepad-plus-plus/wiki/Changes#8192) in which this critical issue has been fixed.
@@ -2212,7 +2212,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2.1
 
-### [8.1.5](http://download.notepad-plus-plus.org/repository/8.x/8.1.5/)
+### [8.1.5](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.1.5/)
 2021-09-27
 
 Notepad++ v8.1.5 new features, enhancements & bug-fixes:
@@ -2245,7 +2245,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2
 
-### [8.1.4](http://download.notepad-plus-plus.org/repository/8.x/8.1.4/)
+### [8.1.4](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.1.4/)
 2021-08-25
 
 Notepad++ v8.1.4 new features, enhancements & bug-fixes:
@@ -2274,7 +2274,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2
 
-### [8.1.3](http://download.notepad-plus-plus.org/repository/8.x/8.1.3/)
+### [8.1.3](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.1.3/)
 2021-08-13
 
 Notepad++ v8.1.3 new features, enhancements & bug-fixes:
@@ -2308,7 +2308,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2
 
-### [8.1.2](http://download.notepad-plus-plus.org/repository/8.x/8.1.2/)
+### [8.1.2](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.1.2/)
 2021-07-19
 
 Notepad++ v8.1.2 new features, enhancements & bug-fixes:
@@ -2337,7 +2337,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2
 
-### [8.1.1](http://download.notepad-plus-plus.org/repository/8.x/8.1.1/)
+### [8.1.1](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.1.1/)
 2021-07-04
 
 Notepad++ v8.1.1 bug-fixes:
@@ -2358,7 +2358,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2
 
-### [8.1](http://download.notepad-plus-plus.org/repository/8.x/8.1/)
+### [8.1](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.1/)
 2021-06-17
 
 Notepad++ v8.1 bug-fixes & enhancements:
@@ -2384,7 +2384,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.2
 
-### [8.0](http://download.notepad-plus-plus.org/repository/8.x/8.0/)
+### [8.0](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8/)
 2021-06-07
 
 Notepad++ v8 new features, enhancements & bug-fixes:

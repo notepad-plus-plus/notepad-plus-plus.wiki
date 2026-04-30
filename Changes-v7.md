@@ -11,9 +11,9 @@ Links to particular leading versions:
 - [1.x](Changes-v1-v3#1x)
 
 
-## [7.x](http://download.notepad-plus-plus.org/repository/7.x/)
+## [7.x](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/)
 
-### [7.9.5](http://download.notepad-plus-plus.org/repository/7.x/7.9.5/)
+### [7.9.5](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.9.5/)
 2021-03-23
 
 Notepad++ v7.9.5 bug-fixes:
@@ -32,7 +32,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.1.3
 
-### [7.9.4](http://download.notepad-plus-plus.org/repository/7.x/7.9.4/)
+### [7.9.4](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.9.4/)
 2021-03-15
 
 Notepad++ v7.9.4 Enhancements & bug-fixes:
@@ -62,7 +62,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.1.3
 
-### [7.9.3](http://download.notepad-plus-plus.org/repository/7.x/7.9.3/)
+### [7.9.3](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.9.3/)
 2021-02-15
 
 Notepad++ v7.9.3 Enhancements & bug-fixes:
@@ -102,7 +102,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.1.2
 
-### [7.9.2](http://download.notepad-plus-plus.org/repository/7.x/7.9.2/)
+### [7.9.2](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.9.2/)
 2021-01-01
 
 Notepad++ v7.9.2 Enhancements & bug-fixes:
@@ -160,7 +160,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.1.1
 
-### [7.9.1](http://download.notepad-plus-plus.org/repository/7.x/7.9.1/)
+### [7.9.1](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.9.1/)
 2020-11-02
 
 Notepad++ v7.9.1 Enhancements & bug-fixes:
@@ -205,7 +205,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.1.1
 
-### [7.9](http://download.notepad-plus-plus.org/repository/7.x/7.9/)
+### [7.9](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.9/)
 2020-09-28
 
 Notepad++ v7.9 Enhancements & bug-fixes:
@@ -249,7 +249,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.1.1
 
-### [7.8.9](http://download.notepad-plus-plus.org/repository/7.x/7.8.9/)
+### [7.8.9](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.8.9/)
 2020-07-16
 
 Notepad++ v7.8.9 Enhancements & bug-fixes:
@@ -274,7 +274,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.1.1
 
-### [7.8.8](http://download.notepad-plus-plus.org/repository/7.x/7.8.8/)
+### [7.8.8](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.8.8/)
 2020-06-28
 
 Notepad++ v7.8.8 Enhancements & bug-fixes:
@@ -303,7 +303,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.1.1
 
-### [7.8.7](http://download.notepad-plus-plus.org/repository/7.x/7.8.7/)
+### [7.8.7](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.8.7/)
 2020-06-08
 
 Notepad++ v7.8.7 Enhancements & bug-fixes:
@@ -342,7 +342,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.1.1
 
-### [7.8.6](http://download.notepad-plus-plus.org/repository/7.x/7.8.6/)
+### [7.8.6](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.8.6/)
 2020-04-20
 
 Notepad++ v7.8.6 Enhancement & bug-fixes:
@@ -365,7 +365,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.1.1
 
-### [7.8.5](http://download.notepad-plus-plus.org/repository/7.x/7.8.5/)
+### [7.8.5](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.8.5/)
 2020-03-06
 
 Notepad++ v7.8.5 Enhancement & bug-fixes:
@@ -389,7 +389,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.1.1
 
-### [7.8.4](http://download.notepad-plus-plus.org/repository/7.x/7.8.4/)
+### [7.8.4](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.8.4/)
 2020-01-30
 
 Notepad++ v7.8.4 bug-fixes:
@@ -407,7 +407,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.1.1
 
-### [7.8.3](http://download.notepad-plus-plus.org/repository/7.x/7.8.3/)
+### [7.8.3](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.8.3/)
 2020-01-16
 
 Notepad++ v7.8.3 enhancements and bug-fixes:
@@ -437,7 +437,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.1.1
 
-### [7.8.2](http://download.notepad-plus-plus.org/repository/7.x/7.8.2/)
+### [7.8.2](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.8.2/)
 2019-12-05
 
 Notepad++ v7.8.2 enhancements and bug-fixes:
@@ -466,7 +466,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.1.1
 
-### [7.8.1](http://download.notepad-plus-plus.org/repository/7.x/7.8.1/)
+### [7.8.1](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.8.1/)
 2019-10-29
 
 Notepad++ v7.8.1 enhancements and bug-fixes:
@@ -486,7 +486,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.1.1
 
-### [7.8](http://download.notepad-plus-plus.org/repository/7.x/7.8/)
+### [7.8](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.8/)
 2019-10-11
 
 Notepad++ v7.8 enhancements and bug-fixes:
@@ -534,7 +534,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.1
 
-### [7.7.1](http://download.notepad-plus-plus.org/repository/7.x/7.7.1/)
+### [7.7.1](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.7.1/)
 2019-06-20
 
 Notepad++ v7.7.1 enhancements and bug-fixes:
@@ -560,7 +560,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.1
 
-### [7.7](http://download.notepad-plus-plus.org/repository/7.x/7.7/)
+### [7.7](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.7/)
 2019-05-19
 
 Notepad++ v7.7 new features and bug-fixes:
@@ -586,7 +586,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.1
 
-### [7.6.6](http://download.notepad-plus-plus.org/repository/7.x/7.6.6/)
+### [7.6.6](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.6.6/)
 2019-04-04
 
 Notepad++ v7.6.6 bug-fix:
@@ -603,7 +603,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.1
 
-### [7.6.5](http://download.notepad-plus-plus.org/repository/7.x/unstableVersions/7.6.5/) (unstable)
+### [7.6.5](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.6.5/) (unstable)
 2019-03-31
 
 Notepad++ v7.6.5 new features and bug-fixes:
@@ -636,7 +636,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.1
 
-### [7.6.4](http://download.notepad-plus-plus.org/repository/7.x/7.6.4/)
+### [7.6.4](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.6.4/)
 2019-03-06
 
 Notepad++ v7.6.4 new features and bug-fixes:
@@ -672,7 +672,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.1
 
-### [7.6.3](http://download.notepad-plus-plus.org/repository/7.x/7.6.3/)
+### [7.6.3](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.6.3/)
 2019-01-27
 
 Notepad++ v7.6.3 new enhancements and bug-fixes:
@@ -699,7 +699,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.1
 
-### [7.6.2](http://download.notepad-plus-plus.org/repository/7.x/7.6.2/)
+### [7.6.2](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.6.2/)
 2019-01-01
 
 Notepad++ v7.6.2 Gilet Jaune (Yellow Vest) Edition
@@ -725,7 +725,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.1
 
-### [7.6.1](http://download.notepad-plus-plus.org/repository/7.x/7.6.1/)
+### [7.6.1](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.6.1/)
 2018-12-12
 
 Notepad++ v7.6.1 new enhancement and bug-fixes:
@@ -751,7 +751,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.0.5
 
-### [7.6](http://download.notepad-plus-plus.org/repository/7.x/7.6/)
+### [7.6](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.6/)
 2018-11-12
 
 Notepad++ v7.6 new feature and bug-fixes:
@@ -781,7 +781,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.0.4
 
-### [7.5.9](http://download.notepad-plus-plus.org/repository/7.x/7.5.9/)
+### [7.5.9](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.5.9/)
 2018-10-14
 
 Notepad++ v7.5.9 bug-fixes & enhancement:
@@ -811,7 +811,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.0.3
 
-### [7.5.8](http://download.notepad-plus-plus.org/repository/7.x/7.5.8/)
+### [7.5.8](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.5.8/)
 2018-07-23
 
 Notepad++ v7.5.8 bug-fixes:
@@ -833,7 +833,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.0.2
 
-### [7.5.7](http://download.notepad-plus-plus.org/repository/7.x/7.5.7/)
+### [7.5.7](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.5.7/)
 2018-06-30
 
 Notepad++ v7.5.7 bug-fixes:
@@ -859,7 +859,7 @@ Updater (Installer only):
 
 * WinGup (for Notepad++) v5.0.1
 
-### [7.5.6](http://download.notepad-plus-plus.org/repository/7.x/7.5.6/)
+### [7.5.6](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.5.6/)
 2018-03-18
 
 Notepad++ v7.5.6 enhancements & bug-fixes:
@@ -884,7 +884,7 @@ Updater (Installer only):
 
 * WinGup v4.2
 
-### [7.5.5](http://download.notepad-plus-plus.org/repository/7.x/7.5.5/)
+### [7.5.5](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.5.5/)
 2018-02-27
 
 Notepad++ 7.5.5 enhancements & bug-fixes:
@@ -913,7 +913,7 @@ Updater (Installer only):
 
 * WinGup v4.2
 
-### [7.5.4](http://download.notepad-plus-plus.org/repository/7.x/7.5.4/)
+### [7.5.4](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.5.4/)
 2017-12-31
 
 Notepad++ 7.5.4 enhancements & bug-fixes:
@@ -936,7 +936,7 @@ Updater (Installer only):
 
 * WinGup v4.2
 
-### [7.5.3](http://download.notepad-plus-plus.org/repository/7.x/7.5.3/)
+### [7.5.3](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.5.3/)
 2017-12-05
 
 Notepad++ 7.5.3 bug-fixes:
@@ -956,7 +956,7 @@ Updater (Installer only):
 
 * WinGup v4.2
 
-### [7.5.2](http://download.notepad-plus-plus.org/repository/7.x/7.5.2/)
+### [7.5.2](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.5.2/)
 2017-11-27
 
 Notepad++ 7.5.2 new features/enhancements & bug-fixes:
@@ -983,7 +983,7 @@ Updater (Installer only):
 
 * WinGup v4.2
 
-### [7.5.1](http://download.notepad-plus-plus.org/repository/7.x/7.5.1/)
+### [7.5.1](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.5.1/)
 2017-08-29
 
 Notepad++ 7.5.1 new features/enhancements & bug-fixes:
@@ -1010,7 +1010,7 @@ Updater (Installer only):
 
 * WinGup v4.1
 
-### [7.5](http://download.notepad-plus-plus.org/repository/7.x/7.5/)
+### [7.5](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.5/)
 2017-08-15
 
 Notepad++ 7.5 new features/enhancements & bug-fixes:
@@ -1042,7 +1042,7 @@ Updater (Installer only):
 
 * WinGup v4.1
 
-### [7.4.2](http://download.notepad-plus-plus.org/repository/7.x/7.4.2/)
+### [7.4.2](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.4.2/)
 2017-06-18
 
 Notepad++ 7.4.2 new features/enhancements & bug-fixes:
@@ -1065,7 +1065,7 @@ Updater (Installer only):
 
 * WinGup v4.1
 
-### [7.4.1](http://download.notepad-plus-plus.org/repository/7.x/unstableVersions/7.4.1/) (unstable)
+### [7.4.1](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.4.1/) (unstable)
 2017-06-18
 
 Notepad++ v7.4.1 bug-fixes:
@@ -1086,7 +1086,7 @@ Updater (Installer only):
 
 * WinGup v4.1
 
-### [7.4](http://download.notepad-plus-plus.org/repository/7.x/unstableVersions/7.4/) (unstable)
+### [7.4](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.4/) (unstable)
 2017-05-14
 
 Notepad++ 7.4 new features/enhancements & bug-fixes:
@@ -1122,7 +1122,7 @@ Updater (Installer only):
 
 * WinGup v4.1
 
-### [7.3.3](http://download.notepad-plus-plus.org/repository/7.x/7.3.3/)
+### [7.3.3](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.3.3/)
 2017-03-08
 
 Notepad++ 7.3.3 bug-fixes & enhancements:
@@ -1149,7 +1149,7 @@ Updater (Installer only):
 
 * WinGup v4.1
 
-### [7.3.2](http://download.notepad-plus-plus.org/repository/7.x/7.3.2/)
+### [7.3.2](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.3.2/)
 2017-02-13
 
 Notepad++ 7.3.2 bug-fixes & enhancements:
@@ -1179,7 +1179,7 @@ Updater (Installer only):
 
 * WinGup v4.1
 
-### [7.3.1](http://download.notepad-plus-plus.org/repository/7.x/7.3.1/)
+### [7.3.1](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.3.1/)
 2017-01-17
 
 Notepad++ 7.3.1 bug-fix & enhancement:
@@ -1200,7 +1200,7 @@ Updater (Installer only):
 
 * WinGup v4.1
 
-### [7.3](http://download.notepad-plus-plus.org/repository/7.x/7.3/)
+### [7.3](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.3/)
 2017-01-01
 
 Notepad++ 7.3 new feature & bug-fixes:
@@ -1222,7 +1222,7 @@ Updater (Installer only):
 
 * WinGup v4.1
 
-### [7.2.2](http://download.notepad-plus-plus.org/repository/7.x/7.2.2/)
+### [7.2.2](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.2.2/)
 2016-11-27
 
 Notepad++ 7.2.2 bug-fixes:
@@ -1242,7 +1242,7 @@ Updater (Installer only):
 
 * WinGup v4.1
 
-### [7.2.1](http://download.notepad-plus-plus.org/repository/7.x/7.2.1/)
+### [7.2.1](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.2.1/)
 2016-11-20
 
 Notepad++ 7.2.1 bug-fixes:
@@ -1264,7 +1264,7 @@ Updater (Installer only):
 
 * WinGup v4.1
 
-### [7.2](http://download.notepad-plus-plus.org/repository/7.x/7.2/)
+### [7.2](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.2/)
 2016-11-02
 
 Notepad++ 7.2 enhancements and bug-fixes:
@@ -1288,7 +1288,7 @@ Updater (Installer only):
 
 * WinGup v4.1
 
-### [7.1](http://download.notepad-plus-plus.org/repository/7.x/7.1/)
+### [7.1](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7.1/)
 2016-10-16
 
 Notepad++ 7.1 enhancements and bug-fixes:
@@ -1320,7 +1320,7 @@ Updater (Installer only):
 
 * WinGup v4.1
 
-### [7.0](http://download.notepad-plus-plus.org/repository/7.x/7.0/)
+### [7.0](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v7/)
 2016-09-21
 
 Notepad++ 7 new features and bug-fixes:
