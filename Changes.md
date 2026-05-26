@@ -13,6 +13,80 @@ Links to particular leading versions:
 
 ## [8.x](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/)
 
+### [8.9.6.1](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.9.6.1/)
+
+2026-05-26
+
+**Notepad++ v8.9.6.1 vulnerability fixes:**
+
+ 1. Fix bad formed COPYDATASTRUCT makes Notepad++ crash ([CVE-2026-48770](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-r39g-3mcw-xcg2)).
+ 2. Fix arbitrary code execution vulnerability via config.xml ([CVE-2026-48778](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-7hm3-wp5q-ccv9)).
+ 3. Fix arbitrary code execution vulnerability via shortcuts.xml ([CVE-2026-48778](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-7hm3-wp5q-ccv9)).
+
+
+Included plugins:
+
+ 1.  NppExport v0.4
+ 2.  Converter v4.7
+ 3.  Mime Tool v3.1
+
+
+Updater (Installer only):
+
+* WinGUp (for Notepad++) v5.4.1
+
+
+### [8.9.6](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.9.6/)
+
+2026-05-21
+
+**Notepad++ v8.9.6 regression fixes, bug-fixes:**
+
+1. Fix vulnerability (CVE-2026-46710) of v8.9.4 & v8.9.5 installer. (Implement [commit](https://github.com/notepad-plus-plus/notepad-plus-plus/commit/1d4aabe2102d982667ead2dd974bee5e0b1f2d9c))
+2. Fix x86 installer regression of not showing installation entry in "Unstall a program" of Control Panel. (Fix [community discussion](https://community.notepad-plus-plus.org/topic/27531/notepad-release-8.9.5/4?_=1778972557613))
+3. Fix x86 installer regression where context menu not installed or uninstalled correctly. (Fix [community discussion](https://community.notepad-plus-plus.org/topic/27531/notepad-release-8.9.5/12?_=1779121076054))
+4. Fix UAC prompt display regression ("Notepad++ installer" instead of "Notepad++") for Notepad++ v8.9.5. (Fix [GitHub comment](https://github.com/notepad-plus-plus/notepad-plus-plus/commit/e49ab3219ed48f1c7cbc61c60c50d031e607821a#r185469222))
+5. Fix incorrect bevaviour when saving dirty read-only files. (Fix [#17956](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17956))
+6. Fix regression where saving a UDL file removed XML declaration. (Fix [GitHub comment](https://github.com/notepad-plus-plus/notepad-plus-plus/commit/e338f80ef7399b519be20e10f480cb7d31a9fc9b#commitcomment-185005094))
+
+Included plugins:
+
+ 1.  NppExport v0.4
+ 2.  Converter v4.7
+ 3.  Mime Tool v3.1
+
+
+Updater (Installer only):
+
+* WinGUp (for Notepad++) v5.4.1
+
+### [8.9.5](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.9.5/)
+
+2026-05-11
+
+**Notepad++ v8.9.5 regression fixes, bug-fixes & new improvements:**
+
+1. Fix updating issue where using v8.9.4 32-bits installer creates duplicate "Uninstall a program" entries. (Fix [#17979](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17979))
+2. Fix v8.9.4 64-bits installer error message caused by MSIX on Win10. (Fix [installer regression](https://community.notepad-plus-plus.org/topic/27512/notepad-release-8-9-4/4?_=1777481529353))
+3. Fix regression in UDL xml file EOL parsing issue. (Fix [#18022](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18022))
+4. Update Scintilla to 5.6.2 & Lexilla to 5.4.9. (Implement [#18011](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18011))
+5. Add option to synchronize zoom level across views. (Fix [#17862](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17862))
+6. Fix MSI installer writting language info to HKCU instead of HKLM. (Fix [MSI issue](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/2326#issuecomment-4291838308))
+7. Fix imported UDLs not appearing in the language menu without restarting Notepad++. (Fix [#17909](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17909))
+8. Make "(?)" tooltip in preferences & Find in Files dialogs persitant & reduce display delay. (Fix [#17995](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17995), [#16961](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16961))
+9. Fix visual glitch in Mark dialog when in reduced mode. (Fix [#17983](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17983))
+
+Included plugins:
+
+ 1.  NppExport v0.4
+ 2.  Converter v4.7
+ 3.  Mime Tool v3.1
+
+
+Updater (Installer only):
+
+* WinGUp (for Notepad++) v5.4.1
+
 ### [8.9.4](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.9.4/)
 
 2026-04-26
