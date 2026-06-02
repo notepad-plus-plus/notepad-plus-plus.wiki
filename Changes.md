@@ -13,6 +13,28 @@ Links to particular leading versions:
 
 ## [8.x](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/)
 
+### [8.9.6.2](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.9.6.2/)
+
+2026-05-31
+
+**Notepad++ v8.9.6.2 vulnerability fix:**
+
+ 1. Fix a bypass scenario in the previously fixed vulnerability (CVE-2026-48800) that was not fully addressed. (Implement [commit](https://github.com/notepad-plus-plus/notepad-plus-plus/commit/ea1508855e9c4528f6198ce9d345f13cb759ebf4))
+
+
+Included plugins:
+
+ 1.  NppExport v0.4
+ 2.  Converter v4.7
+ 3.  Mime Tool v3.1
+
+
+Updater (Installer only):
+
+* WinGUp (for Notepad++) v5.4.1
+
+
+
 ### [8.9.6.1](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.9.6.1/)
 
 2026-05-26
