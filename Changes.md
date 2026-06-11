@@ -13,6 +13,29 @@ Links to particular leading versions:
 
 ## [8.x](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/)
 
+### [8.9.6.4](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.9.6.4/)
+
+2026-06-03
+
+**Notepad++ v8.9.6.4 vulnerability fix, regression-fix & bug-fix:**
+
+1. Fix TOCTOU (Time-of-check to time-of-use) issue in HMAC implementation. (Fix [TOCTOU](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-qm4c-qg8p-qfcr))
+2. Fix MSI installer regression that leaves old version entry in Add/Remove Programs. (Fix [#18071](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18071))
+3. Fix "Open Containing Folder in Explorer" launching extra explorer processes. (Fix [#17941](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17941))
+
+
+Included plugins:
+
+ 1.  NppExport v0.4
+ 2.  Converter v4.7
+ 3.  Mime Tool v3.1
+
+
+Updater (Installer only):
+
+* WinGUp (for Notepad++) v5.4.1
+
+
 ### [8.9.6.2](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.9.6.2/)
 
 2026-05-31
