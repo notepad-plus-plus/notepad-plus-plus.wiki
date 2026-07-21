@@ -13,6 +13,52 @@ Links to particular leading versions:
 
 ## [8.x](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/)
 
+### [8.9.7](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.9.7/)
+
+2026-07-13
+
+
+**Notepad++ v8.9.7 vulnerability fix, regression-fix, bug-fix & new features:**
+
+ 1. Vulnerability: Fix Stack Buffer Overflow in expandNppEnvironmentStrs. (Fix [CVE-2026-54758](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-gv94-327x-2gc5))
+ 2. Vulnerability: Enhance loading session.xml security by normalizing the file paths. (Fix [CVE-2026-52886](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-rqfm-pw34-r7j6))
+ 3. Vulnerability: Fix updater (WinGUp) path traversal (Zip Slip) issue.  (Fix [CVE-2026-57233](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-hjxw-84rf-wg5r))
+ 4. Vulnerability: Fix shortcuts.xml macro HMAC bypass issue. (Fix [CVE ID not assigned yet](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-f4rj-vqq4-wvg4))
+ 5. Vulnerability: Improve robustness of Powershell command in installer. (Fix [CVE ID not assigned yet](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-gp2r-262h-9hgf))
+ 6. Fix "Find in Files" unresponsive issue. (Fix [#11774](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/11774))
+ 7. Fix regression where opening relative paths as file & in Explorer didn't work. (Fix [#18114](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18114))
+ 8. Fix disappearing or duplicated file items in Folder as Workspace. (Fix [#10710](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/10710), [#15831](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15831), [#16053](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16053), [#16197](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16197), [#18091](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18091))
+ 9. Fix freeze caused by directory symbolic links in Folder as Workspace root. (Fix [#1566](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/1566), [#18171](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18171))
+10. Update to Scintilla 5.6.4 & Lexilla 5.5.1. (Implement [#18193](https://github.com/notepad-plus-plus/notepad-plus-plus/pull/18193))
+11. Fix undo in cloned document not scrolling to undone change in original document. (Fix [#17913](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17913))
+12. Fix crash issue caused by LexBaan. (Fix [#18186](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18186))
+13. Make XML CDATA color different from the enclosed elements. (Fix [#18122](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18122))
+14. Update pugixml to v1.16. (Implement [#18147](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18147))
+15. Remember Folder as Workspace expand/collapse state across sessions. (Fix [#4057](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/4057), [#5979](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/5979))
+16. Add "Count" option to improve Incremental Search performance. (Fix [#11613](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/11613))
+17. Add "nth of count" information to Incremental Search. (Fix [#11899](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/11899))
+18. Improve "Count" performance in Incremental Search. (Implement [#18185](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18185), [##18201](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/#18201), [#18209](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18209))
+19. Add full ANSI EscapeSequence lexing. (Fix [#17120](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/17120), [#18065](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18065))
+20. Fix plugin toolbar icon not scaling correctly on high DPI displays. (Fix [#16723](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16723))
+21. Fix incorrectly disabled Paste command. (Fix [#18118](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18118))
+22. Add "Print FormFeed as Page Break" option. (Fix [#18059](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18059))
+23. Make message boxes dark via task dialogs. (Implement [#18132](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18132))
+24. Enhance color picker to remember custom colors across sessions. (Fix [#4782](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/4782))
+25. Ensure searchResult stays last after styles XML merge. (Fix [issue](https://github.com/notepad-plus-plus/notepad-plus-plus/pull/17299#issuecomment-4826979782))
+26. Update PHP keywords / auto-completion. (Implement [#18175](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18175))
+27. Update CSS keywords / auto-completion. (Fix [#13555](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/13555))
+28. Fix truncted INS/OVR indicator on Status bar. (Fix [#18142](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18142))
+
+Included plugins:
+
+ 1.  NppExport v0.4
+ 2.  Converter v4.7
+ 3.  Mime Tool v3.1
+
+Updater (Installer only):
+
+* WinGUp (for Notepad++) v5.4.2
+
 ### [8.9.6.4](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.9.6.4/)
 
 2026-06-03
