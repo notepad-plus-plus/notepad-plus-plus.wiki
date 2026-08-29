@@ -13,6 +13,53 @@ Links to particular leading versions:
 
 ## [8.x](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/)
 
+### [8.9.8](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.9.8/)
+
+2026-08-22
+
+**Notepad++ v8.9.8 vulnerability fix, bug-fixes & new features:**
+
+ 1. Vulnerabilty: Fix an eventual crash while loading UDL. [CVE ID not assigned yet](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-5h8p-vvcf-xq8p)
+ 2. Vulnerabilty: Fix an eventual crash when loading a UTF-16 file. [CVE ID not assigned yet](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-8jjh-4rq6-r2h8)
+ 3. Vulnerabilty: Fix out-of-bounds array write. [CVE ID not assigned yet](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-h2wq-6x75-h8q2)
+ 4. Vulnerabilty: Fix authenticode verification bypass. [CVE ID not assigned yet](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-cx87-7hhq-m2j3)
+ 5. Vulnerabilty: Fix a TOCTOU issue in the Notepad++ Updater (WinGUp). [CVE ID not assigned yet](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-hrvm-8rjc-v44x)
+ 6. Vulnerabilty: Fix session backup path-traversal allowing deletiion outside backup directory. [CVE ID not assigned yet](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-hgmx-cr7v-p3c7)
+ 7. Vulnerabilty: Fix potential exposure of Windows login info (SMB/NTLM) via UNC path. [CVE ID not assigned yet 1](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-fw3m-3qpq-pvr8), [CVE ID not assigned yet 2](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-qmmp-22w3-mcwm), [CVE ID not assigned yet 3](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-rv8g-c295-pwcg), [CVE ID not assigned yet 4](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-7w2m-5769-p4q3)
+ 8. Vulnerabilty: Fix shortcuts.xml HMAC bypass via the "Run a Macro Multiple Times". [CVE ID not assigned yet](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-759j-g8j4-867p)
+ 9. Vulnerabilty: Fix Null pointer in NPPM_SAVESESSION handler causing crash. [CVE ID not assigned yet](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-j85c-6wc9-p98p)
+10. Vulnerabilty: Fix stack buffer overflow caused by overlong session paths. [CVE ID not assigned yet](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-pxgg-96p2-c3hx)
+11. Vulnerabilty: Fix Folder as Workspace "Run by system" target hijacking issue. [CVE ID not assigned yet](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-w5xq-frjg-w4cw)
+12. Vulnerabilty: Fix install-path injection possibility with PowerShell. [CVE ID not assigned yet](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-97rx-3h53-4cfj)
+13. Vulnerabilty: Fix lower IL (Integrity Level) process sends WM_COMMAND to higher IL Notepad++. [CVE ID not assigned yet](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-grw6-cw7j-3qfg)
+14. Vulnerabilty: Fix Notepad++ UIPI Bypass via WM_COPYDATA. [CVE ID not assigned yet](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-pg39-63h5-cx35)
+15. Fix crash in WM_COPYDATA COPYDATA_PARAMS for invalid payload. (Fix [#18207](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18207))
+16. Fix crash in API NPPM_ALLOCATE* calls. (Fix [#18222](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18222))
+17. Add an option to allow loading symlinks in Folder as Workspace. (Fix [#18226](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18226))
+18. Regression: Fix loading session for alone subview and doc/tab with untitle name. (Fix [#18294](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18294))
+19. Fix CJK IME issues in Save As dialog. (Fix [#11582](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/11582), [#15431](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/15431), [#16772](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/16772), [#12225](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/12225), [#12366](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/12366))
+20. Update to Scintilla 5.6.6 & Lexilla 5.5.3. (Implement [#18290](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18290))
+21. Add plugin deactivation capability. (Fix [#18206](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18206))
+22. Add "-monitoringMode" command line argument to open files with monitoring enabled. (Fix [#18188](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18188))
+23. Fix Proxy Settings issue in portable mode. (Fix [#13382](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/13382))
+24. Fix langs.xml model update not not applying file extension fields. (Fix [#18220](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18220))
+25. Fix luminosity slider in ChooseColor not visible in dark mode. (Fix [#12451](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/12451))
+26. Fix empty sub-menus in compact language menu. (Fix [#18202](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18202))
+27. Fix Search Results vertical scrolling not matching with OS mouse settings. (Implement [#18194](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18194))
+28. Use modern question mark icon in dark message box. (Fix [Repported in comment](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/10171#issuecomment-4988491539))
+29. Format count numbers using current locale separators when needed. (Fix [#18190](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18190))
+
+Included plugins:
+
+ 1.  NppExport v0.4
+ 2.  Converter v4.7
+ 3.  Mime Tool v3.1
+
+
+Updater (Installer only):
+
+* WinGUp (for Notepad++) v5.4.3
+
 ### [8.9.7](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.9.7/)
 
 2026-07-13
