@@ -13,6 +13,42 @@ Links to particular leading versions:
 
 ## [8.x](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/)
 
+### [8.9.8.1](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.9.8.1/)
+
+2026-09-24
+
+**Notepad++ v8.9.8.1 vulnerability fixes, regression fix & bug-fixes:**
+
+ 1. Vulnerability: Fix crash caused by "Open file" & "Search on Internet" commands. [CVE ID not assigned yet](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-3hx4-x297-6752)
+ 2. Vulnerability: Fix Function List array out-of-bounds risks when parsing functions. [CVE ID not assigned yet](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-9rr8-6vjg-gj52)
+ 3. Vulnerability: Fix UAC operations performed without verifying the caller. [CVE ID not assigned yet](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-phqq-x4c2-7c2q)
+ 4. Vulnerability: Fix incomplete UNC detection allowing NTLM leak bypass. [CVE ID not assigned yet](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-gr8w-74qx-pc2v)
+ 5. Vulnerability: Fix crash of NPPM API when invalid value passed as argument. [CVE ID not assigned yet](https://github.com/notepad-plus-plus/notepad-plus-plus/security/advisories/GHSA-8wmf-7r8c-wf2w)
+ 6. Regression: Fix failure to open files via Notepad++ symlink paths. (Fix [#18314](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18314))
+ 7. Fix a crash after canceling UAC saving operation. (Fix [commit](https://github.com/notepad-plus-plus/notepad-plus-plus/commit/d68c048c59ad414fa5420bc4cdfd6edf9e6d12d2))
+ 8. Fix Network Path Warning dialog usability problem. (Fix [#18319 (comment)](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18319#issuecomment-5751250291))
+ 9. Fix symlinks setting for Folder as Workspace not remembered across sessions. (Fix [#18367](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18367))
+10. Fix continous validation of the same server when loading network path files. (Fix [#18319](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18319))
+11. Fix UDL line comments not being correctely detected. (Fix [#9193](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9193), [#18141](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18141))
+12. Fix Unicode text alternation in clipboard by Notepad++ encoding conversion. (Fix [#18356](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18356))
+13. Fix incorrect paste behaviour in column mode. (Fix [#18355](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18355))
+14. Fix visual glitch in the UDL dialog when main window uses vertical tabs. (Fix [#18335](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18335))
+15. Fix GDI leaks of tab context menu. (Fix [#18297](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18297))
+16. Fix inaccurate display information in PluginAdmin "Updates" tab. (Fix [#18312](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/18312))
+
+
+Included plugins:
+
+ 1.  NppExport v0.4
+ 2.  Converter v4.7
+ 3.  Mime Tool v3.1
+
+
+Updater (Installer only):
+
+* WinGUp (for Notepad++) v5.4.3
+
+
 ### [8.9.8](https://github.com/notepad-plus-plus/notepad-plus-plus/releases/tag/v8.9.8/)
 
 2026-08-22
