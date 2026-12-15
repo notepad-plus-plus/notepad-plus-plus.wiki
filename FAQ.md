@@ -80,9 +80,9 @@ Keep in mind that the above solutions introduce an additional layer, which may r
 
 References: [9816](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/9816), [7548](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/7548), [6151](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/6151), [5162](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/5162), [332](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/332),  [108](https://github.com/notepad-plus-plus/notepad-plus-plus/issues/108).
 
-### Requests for "Partnerships" for systems other than MS Windows family ###
+### Requests for "Partnerships" using the Notepad++ name or logo ###
 
-Notepad++ is a [registered trademark](https://data.inpi.fr/marques/FR5133202).  The Notepad++ logo is part of the brand identity for Notepad++, so permission is not granted to use that logo on derivative software.
+Notepad++ is a [registered trademark](https://data.inpi.fr/marques/FR5133202).  The Notepad++ logo is part of the brand identity for Notepad++.
 
 Permission is **not** granted for anyone to publish any software using the name "Notepad++", including derivative names such as "Notepad++ for Linux" or "Notepad++ for MacOS" or similar, by anyone who is not the trademark holder.  Please do not ask for a "partnership" or "collaboration" or other "permission" for you to maintain a fork or derivative copy of Notepad++ using the Notepad++ name, whether it's for Windows, Linux, MacOS, Android, iOS, any other operating system, or any combination of operating systems.  The Notepad++ name and logo are reserved for the official application, and permission will not be granted for others to use it for their derivative or inspired products.
 
